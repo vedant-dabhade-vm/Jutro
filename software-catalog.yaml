@@ -1,0 +1,19 @@
+ServiceId: AID-sandbox-jutro-app-docs-learning-missions
+ServiceName: sandbox-jutro-app-docs-learning-missions
+ServiceStatus: Active
+RepoUrl: 'https://github.com/gwre-pdo/JUT-sandbox-jutro-app-docs-learning-missions'
+JiraProjectKey: JUT
+CIUrl: none
+DepartmentCode: 260
+ApplicationOwner: Jutro
+PodOwner: gdynia,jurata
+BusinessOwner: 'Ben Chang'
+Type: 'web app'
+ProductFamily: app-platform
+ReleaseCadence: none
+AppInCloudOrSelfManaged: SelfManaged
+Exposure: internal
+GwreApplicationsDependentOn: Jutro
+BusinessRisk: low
+SecurityRisk: low
+EmergencyContact: 'https://guidewire.pagerduty.com/users/PTNZWYK'

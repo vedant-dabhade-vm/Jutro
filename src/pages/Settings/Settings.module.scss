@@ -1,0 +1,12 @@
+.settingsContainer {
+  display: flex;
+  max-width: 100%;
+  padding: 0;
+  flex-flow: column wrap;
+  gap: var(--GW-LAYOUT-6) 0;
+
+  .flexContainer {
+    gap: var(--GW-LAYOUT-6);
+    flex-flow: column;
+  }
+}

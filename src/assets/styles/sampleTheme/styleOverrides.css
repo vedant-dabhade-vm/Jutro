@@ -1,0 +1,25 @@
+/* hide shadow on toggle field buttons */
+/* .jut__ToggleField__toggle .jut__ToggleField__toggleButton,
+.jut__ToggleField__toggle .jut__ToggleField__toggleButton:hover,
+.jut__ToggleField__toggle .jut__ToggleField__toggleButton:active,
+.jut__ToggleField__toggle .jut__ToggleField__toggleButton:active:focus {
+    box-shadow: none;
+} */
+
+/* hide the numbers inside the remaining steps */
+/* .jut__ProgressStep__progressStep:not(.jut__ProgressStep__visited) .jut__ProgressStep__progressMarker i {
+  color: transparent;
+} */
+
+/* hide the remaining step names */
+/* .jut__ProgressStep__title {
+  color: transparent;
+} */
+
+/* uncomment for background image */
+/* .jut__AppFloorPlan__main {
+  background-image: url('/images/jutro.png');
+  background-repeat: repeat;
+  background-position: -85px 0px;
+  background-size: contain;
+} */
