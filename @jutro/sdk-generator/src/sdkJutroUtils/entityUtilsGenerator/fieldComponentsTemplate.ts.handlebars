@@ -1,0 +1,207 @@
+import React from 'react';
+import { {{#each usedJutroInternalImports}}{{this}}{{#unless @last}}, {{/unless}}{{/each}} } from '@jutro/sdk-internal';
+{{#if hasRootImports}}
+import { {{#each usedJutroRootImports}}{{this}}{{#unless @last}}, {{/unless}}{{/each}} } from '@jutro/components';
+{{/if}}
+{{#if hasNewImports}}
+import { {{#each usedJutroNewImports}}{{this}}{{#unless @last}}, {{/unless}}{{/each}} } from '@jutro/components/new';
+{{/if}}
+
+import { use{{ entityName }} } from './index';
+
+{{#each fieldComponents}}
+{{#if uiData.isTextUI}}
+export const {{#if isField}}Field_{{/if}}{{#if isTerm}}Term_{{/if}}{{#if isScheduledItemProperty}}ItemProp_{{/if}}{{ fieldName }} = ({ showSchemaValidationErrors: showErrorsField, textInputProps, textAreaProps, overrideProps, dangerouslySetClassName } : TextFieldProps) : JSX.Element => {
+    const { {{#if isField}}fields{{/if}}{{#if isTerm}}terms{{/if}}{{#if isScheduledItemProperty}}scheduledItemProperties{{/if}}, showSchemaValidationErrors: showErrorsEntity } = use{{ ../entityName }}();
+    const { {{ fieldName }}: {{ fieldName }}Field } = {{#if isField}}fields{{/if}}{{#if isTerm}}terms{{/if}}{{#if isScheduledItemProperty}}scheduledItemProperties{{/if}};
+    const { state, setState, errors, required, disabled, label, readOnly, maxLength } = {{ fieldName }}Field;
+
+    const calculatedProps : TextInputProps & TextAreaProps = {
+        value: state || "",
+        onChange: (e, newValue) => setState(newValue ?? undefined{{#if uiData.isRequiredField}} as unknown as string{{/if}}),
+        readOnly,
+        required,
+        disabled,
+        label: label || "",
+        ...((showErrorsField ?? showErrorsEntity) && { stateMessages: {error: errors.map(error => error.message)} })
+    };
+
+    if (maxLength && maxLength > 255) {
+        return <TextArea {...calculatedProps} {...textAreaProps} {...overrideProps} {...(dangerouslySetClassName && {className: dangerouslySetClassName})} />
+    }
+
+    return <TextInput {...calculatedProps} {...textInputProps} {...overrideProps} {...(dangerouslySetClassName && {className: dangerouslySetClassName})} />
+}
+{{/if}}
+{{#if uiData.isNumberUI}}
+export const {{#if isField}}Field_{{/if}}{{#if isTerm}}Term_{{/if}}{{#if isScheduledItemProperty}}ItemProp_{{/if}}{{ fieldName }} = ({ showSchemaValidationErrors: showErrorsField, numberInputProps, overrideProps, dangerouslySetClassName } : NumberFieldProps) : JSX.Element => {
+    const { {{#if isField}}fields{{/if}}{{#if isTerm}}terms{{/if}}{{#if isScheduledItemProperty}}scheduledItemProperties{{/if}}, showSchemaValidationErrors: showErrorsEntity } = use{{ ../entityName }}();
+    const { {{ fieldName }}: {{ fieldName }}Field } = {{#if isField}}fields{{/if}}{{#if isTerm}}terms{{/if}}{{#if isScheduledItemProperty}}scheduledItemProperties{{/if}};
+    const { state, setState, errors, required, disabled, label, readOnly } = {{ fieldName }}Field;
+
+    const calculatedProps : NumberInputProps = {
+        {{#if uiData.castToString}}
+        value: state ? Number(state) : null,
+        onChange: (e, newValue) => setState(newValue?.toString() ?? undefined{{#if uiData.isRequiredField}} as unknown as string{{/if}}),
+        {{else}}
+        value: state ?? null,
+        onChange: (e, newValue) => setState(newValue ?? undefined{{#if uiData.isRequiredField}} as unknown as number{{/if}}),
+        {{/if}}
+        readOnly,
+        required,
+        disabled,
+        label: label || "",
+        ...((showErrorsField ?? showErrorsEntity) && { stateMessages: {error: errors.map(error => error.message)} })
+    };
+        
+    return <NumberInput {...calculatedProps} {...numberInputProps} {...overrideProps} {...(dangerouslySetClassName && {className: dangerouslySetClassName})} />
+}
+{{/if}}
+{{#if uiData.isDateUI}}
+export const {{#if isField}}Field_{{/if}}{{#if isTerm}}Term_{{/if}}{{#if isScheduledItemProperty}}ItemProp_{{/if}}{{ fieldName }} = ({ showSchemaValidationErrors: showErrorsField, datePickerProps, overrideProps, dangerouslySetClassName } : DateFieldProps) : JSX.Element => {
+    const { {{#if isField}}fields{{/if}}{{#if isTerm}}terms{{/if}}{{#if isScheduledItemProperty}}scheduledItemProperties{{/if}}, showSchemaValidationErrors: showErrorsEntity } = use{{ ../entityName }}();
+    const { {{ fieldName }}: {{ fieldName }}Field } = {{#if isField}}fields{{/if}}{{#if isTerm}}terms{{/if}}{{#if isScheduledItemProperty}}scheduledItemProperties{{/if}};
+    const { state, setState, errors, required, disabled, label, readOnly } = {{ fieldName }}Field;
+    const { datePickerState, onChange } = useDateState(state ?? undefined, setState{{#if uiData.isRequiredField}} as React.Dispatch<React.SetStateAction<string | undefined>>{{/if}});
+
+    const calculatedProps : DatePickerProps = {
+        value: datePickerState,
+        onChange: (e, newValue) => onChange(newValue ?? undefined),
+        readOnly,
+        required,
+        disabled,
+        label: label || "",
+        ...((showErrorsField ?? showErrorsEntity) && { stateMessages: {error: errors.map(error => error.message)} })
+    };
+
+    return <DatePicker {...calculatedProps} {...datePickerProps} {...overrideProps} {...(dangerouslySetClassName && {className: dangerouslySetClassName})} />
+}
+{{/if}}
+{{#if uiData.isDateTimeUI}}
+export const {{#if isField}}Field_{{/if}}{{#if isTerm}}Term_{{/if}}{{#if isScheduledItemProperty}}ItemProp_{{/if}}{{ fieldName }} = ({ showSchemaValidationErrors: showErrorsField, datePickerProps, timePickerProps, overrideProps, dangerouslySetClassName } : DateTimeFieldProps) : JSX.Element => {
+    const { {{#if isField}}fields{{/if}}{{#if isTerm}}terms{{/if}}{{#if isScheduledItemProperty}}scheduledItemProperties{{/if}}, showSchemaValidationErrors: showErrorsEntity } = use{{ ../entityName }}();
+    const { {{ fieldName }}: {{ fieldName }}Field } = {{#if isField}}fields{{/if}}{{#if isTerm}}terms{{/if}}{{#if isScheduledItemProperty}}scheduledItemProperties{{/if}};
+    const { state, setState, errors, required, disabled, label, readOnly } = {{ fieldName }}Field;
+    const { datePickerState, timePickerState, onChange } = useDateTimeState(state ?? undefined, setState{{#if uiData.isRequiredField}} as React.Dispatch<React.SetStateAction<string | undefined>>{{/if}});
+
+    const calculatedDateProps : DatePickerProps = {
+        value: datePickerState,
+        onChange: (e, newValue) => onChange(newValue ?? undefined, timePickerState),
+        readOnly,
+        required,
+        disabled,
+        label: label || "",
+        ...((showErrorsField ?? showErrorsEntity) && { stateMessages: {error: errors.map(error => error.message)} })
+    };
+
+    const calculatedTimeProps : TimePickerProps = {
+        value: timePickerState,
+        onChange: (e, newValue) => onChange(datePickerState, newValue ?? undefined),
+        readOnly,
+        required,
+        disabled,
+        label: label || "",
+        ...((showErrorsField ?? showErrorsEntity) && { stateMessages: {error: errors.map(error => error.message)} })
+    };
+
+    return (
+        <>
+            <DatePicker {...calculatedDateProps} {...datePickerProps} {...overrideProps} {...(dangerouslySetClassName && {className: dangerouslySetClassName})} />
+            <TimePicker {...calculatedTimeProps} {...timePickerProps} {...overrideProps} {...(dangerouslySetClassName && {className: dangerouslySetClassName})} />
+        </>
+    )
+}
+{{/if}}
+{{#if uiData.isBooleanUI}}
+export const {{#if isField}}Field_{{/if}}{{#if isTerm}}Term_{{/if}}{{#if isScheduledItemProperty}}ItemProp_{{/if}}{{ fieldName }} = ({ showSchemaValidationErrors: showErrorsField, toggleButtonGroupProps, overrideProps, dangerouslySetClassName } : BooleanFieldProps) : JSX.Element => {
+    const { {{#if isField}}fields{{/if}}{{#if isTerm}}terms{{/if}}{{#if isScheduledItemProperty}}scheduledItemProperties{{/if}}, showSchemaValidationErrors: showErrorsEntity } = use{{ ../entityName }}();
+    const { {{ fieldName }}: {{ fieldName }}Field } = {{#if isField}}fields{{/if}}{{#if isTerm}}terms{{/if}}{{#if isScheduledItemProperty}}scheduledItemProperties{{/if}};
+    const { state, setState, errors, required, disabled, label } = {{ fieldName }}Field;
+
+    const calculatedProps : ToggleButtonGroupProps = {
+        value: state === true ? "yes" : state === false ? "no" : null,
+        onChange: (e, newValue) => setState(newValue === "yes" ? true : false),
+        required,
+        disabled,
+        label: label || "",
+        ...((showErrorsField ?? showErrorsEntity) && { stateMessages: {error: errors.map(error => error.message)} }),
+        children: (
+            [
+                <ToggleButton value="yes" label="Yes" />,
+                <ToggleButton value="no" label="No" />
+            ]
+        )
+    };
+
+    return (
+        <ToggleButtonGroup {...calculatedProps} {...toggleButtonGroupProps} {...overrideProps} {...(dangerouslySetClassName && {className: dangerouslySetClassName})} />
+    )
+}
+{{/if}}
+{{#if uiData.isSelectUI}}
+export const {{#if isField}}Field_{{/if}}{{#if isTerm}}Term_{{/if}}{{#if isScheduledItemProperty}}ItemProp_{{/if}}{{ fieldName }} = ({ showSchemaValidationErrors: showErrorsField, selectProps, overrideProps, dangerouslySetClassName } : SelectFieldProps) : JSX.Element => {
+    const { {{#if isField}}fields{{/if}}{{#if isTerm}}terms{{/if}}{{#if isScheduledItemProperty}}scheduledItemProperties{{/if}}, showSchemaValidationErrors: showErrorsEntity } = use{{ ../entityName }}();
+    const { {{ fieldName }}: {{ fieldName }}Field } = {{#if isField}}fields{{/if}}{{#if isTerm}}terms{{/if}}{{#if isScheduledItemProperty}}scheduledItemProperties{{/if}};
+    const { state, setState, errors, fieldSchema, required, disabled, label, readOnly } = {{ fieldName }}Field;
+    const choices = getChoices(fieldSchema);
+    {{#if uiData.castToTypeKey}}
+    const selectedChoice = choices.find(choice => choice.code === state?.code);
+    {{else}}
+    const selectedChoice = choices.find(choice => choice.code === state);
+    {{/if}}
+
+    const calculatedProps : SelectProps = {
+        value: selectedChoice ? { id: selectedChoice.code, label: selectedChoice.name ?? selectedChoice.description ?? selectedChoice.code } : null, {{#if uiData.isRequiredField}}//@ts-ignore-next-line{{/if}}
+        {{#if uiData.castToTypeKey}}
+        onChange: (e, newValue) => setState(newValue ? { code: newValue.id } : undefined),
+        {{else}}
+        onChange: (e, newValue) => setState(newValue?.id ?? ""),
+        {{/if}}
+        readOnly,
+        required,
+        disabled,
+        label: label || "",
+        showPlaceholderAsOption: true,
+        placeholder: {
+            defaultMessage: 'Select an option',
+            id: 'jutro.select.placeholder',
+        },
+        ...((showErrorsField ?? showErrorsEntity) && { stateMessages: {error: errors.map(error => error.message)} }),
+        children: (choices.map(({ code, name, description }) => (
+            <SelectOption key={`option_${code}`} value=\{{id: code, label: name ?? description ?? code}} />
+        )))
+    };
+
+    return (
+        <Select {...calculatedProps} {...selectProps} {...overrideProps} {...(dangerouslySetClassName && {className: dangerouslySetClassName})} />
+    )
+}
+{{/if}}
+{{#if uiData.isMonetaryAmountUI}}
+export const {{#if isField}}Field_{{/if}}{{#if isTerm}}Term_{{/if}}{{#if isScheduledItemProperty}}ItemProp_{{/if}}{{ fieldName }} = ({ showSchemaValidationErrors: showErrorsField, currencyInputProps, overrideProps, dangerouslySetClassName } : MonetaryAmountFieldProps) : JSX.Element => {
+    const { {{#if isField}}fields{{/if}}{{#if isTerm}}terms{{/if}}{{#if isScheduledItemProperty}}scheduledItemProperties{{/if}}, showSchemaValidationErrors: showErrorsEntity } = use{{ ../entityName }}();
+    const { {{ fieldName }}: {{ fieldName }}Field } = {{#if isField}}fields{{/if}}{{#if isTerm}}terms{{/if}}{{#if isScheduledItemProperty}}scheduledItemProperties{{/if}};
+    const { state, setState, errors, required, disabled, label, readOnly } = {{ fieldName }}Field;
+
+    const calculatedProps : CurrencyInputProps = {
+        value: { amount: state?.amount ? Number(state.amount) : null, currency: 'USD' }, {{#if uiData.isRequiredField}}//@ts-ignore-next-line{{/if}}
+        onChange: (e, newValue) => setState(newValue?.amount ? { amount: String(newValue.amount), currency: 'USD' } : undefined), 
+        availableCurrencies: ['USD'], 
+        readOnly,
+        required,
+        disabled,
+        label: label || "",
+        ...((showErrorsField ?? showErrorsEntity) && { stateMessages: {error: errors.map(error => error.message)} })
+    };
+
+    return <CurrencyInput {...calculatedProps} {...currencyInputProps} {...overrideProps} {...(dangerouslySetClassName && {className: dangerouslySetClassName})} />
+}
+{{/if}}
+
+{{/each}}
+
+export const fieldsList = [
+    {{#each fieldComponents}}
+    { fieldName: '{{ fieldName }}', FieldComponent: {{#if isField}}Field_{{/if}}{{#if isTerm}}Term_{{/if}}{{#if isScheduledItemProperty}}ItemProp_{{/if}}{{ fieldName }} }{{#unless @last}},{{/unless}}
+    {{/each}}
+];

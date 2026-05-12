@@ -1,0 +1,30 @@
+.dayGrid {
+  gap: var(--JDS-DATE-PICKER-CALENDAR-DAY-CONTENT-GAP-INTERNAL) var(--JDS-DATE-PICKER-CALENDAR-DAY-ROW-GAP-INTERNAL);
+  padding: var(--JDS-DATE-PICKER-CALENDAR-DAY-CONTENT-PADDING-INTERNAL);
+  justify-items: center;
+}
+
+.dayName {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--JDS-DATE-PICKER-ELEMENTS-HEIGHT-INTERNAL);
+  font-weight: var(--JDS-FONT-LABEL-MEDIUM-STRONG-FONT-WEIGHT-INTERNAL);
+}
+
+.headerButtons {
+  display: flex;
+  gap: var(--JDS-SPACE-2-INTERNAL);
+}
+
+.headerButton {
+  background-color: transparent;
+}
+
+.monthAndYearAnnouncer {
+  pointer-events: none;
+  opacity: 0;
+  position: absolute;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../../src/components/fields/date/calendars/utils/styles/GenericDateCalendar.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EAEA;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA%22,%22file%22:%22GenericDateCalendar.module.css%22%7D */

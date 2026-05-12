@@ -1,0 +1,63 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.countryDropdown {
+  position: relative;
+  display: flex;
+  outline: none;
+  height: 100%;
+  align-items: center;
+  background-color: transparent;
+  padding: var(--JDS-INPUT-FIELD-PADDING-INTERNAL);
+  padding-right: 0;
+  border: none;
+  border-radius: var(--JDS-INPUT-FIELD-BORDER-RADIUS-INTERNAL) 0 0 var(--JDS-INPUT-FIELD-BORDER-RADIUS-INTERNAL);
+  cursor: pointer;
+  gap: var(--JDS-SPACE-3-INTERNAL);
+  box-sizing: content-box;
+  color: var(--JDS-INPUT-FIELD-COUNTRY-DROPDOWN-TEXT-COLOR, var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT-INTERNAL));
+  font-family: var(--JDS-INPUT-FIELD-COUNTRY-DROPDOWN-FONT-FAMILY, var(--JDS-FONT-LABEL-MEDIUM-FONT-FAMILY-INTERNAL));
+  font-size: var(--JDS-INPUT-FIELD-COUNTRY-DROPDOWN-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE-INTERNAL));
+  font-weight: var(--JDS-INPUT-FIELD-COUNTRY-DROPDOWN-FONT-WEIGHT, var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT-INTERNAL));
+  line-height: var(--JDS-INPUT-FIELD-COUNTRY-DROPDOWN-LINE-HEIGHT, var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT-INTERNAL));
+  text-decoration: var(--JDS-INPUT-FIELD-COUNTRY-DROPDOWN-TEXT-DECORATION, var(--JDS-FONT-LABEL-MEDIUM-TEXT-DECORATION-INTERNAL));
+  letter-spacing: var(--JDS-INPUT-FIELD-COUNTRY-DROPDOWN-LETTER-SPACING, var(--JDS-FONT-LABEL-MEDIUM-LETTER-SPACING-INTERNAL));
+}
+.countryDropdown:focus, .countryDropdown[data-headlessui-state=open] {
+  box-shadow: var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL);
+  border-color: var(--JDS-COLOR-BORDER-FOCUS-INTERNAL);
+  border-width: var(--JDS-INPUT-FIELD-BORDER-WIDTH-FOCUS-INTERNAL);
+  border-style: solid;
+  margin: 0 -1px;
+}
+.countryDropdown[disabled] {
+  cursor: not-allowed;
+}
+
+.icon {
+  transition: transform var(--JDS-DURATION-MODERATE-INTERNAL);
+}
+
+.iconOpen {
+  transform: rotate(180deg);
+}
+
+.selectedCountry {
+  display: flex;
+  align-items: center;
+  position: relative;
+  gap: var(--JDS-SPACE-1-INTERNAL);
+}
+
+.flagContainer {
+  min-width: 24px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.error:focus, .error[data-headlessui-state=open] {
+  box-shadow: var(--JDS-FOCUS-SHADOW-ERROR-INTERNAL);
+  border-color: var(--JDS-COLOR-BORDER-ERROR-INTERNAL);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/components/fields/PhoneInput/CountryDropdown.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACUA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EAEA;EACA;EACA;EACA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;;AAKA;EAEE;EACA;EACA;EACA;EACA;;AAGF;EACE;;;AAIJ;EACE;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;;;AAIA;EAEE;EACA%22,%22file%22:%22CountryDropdown.module.css%22%7D */

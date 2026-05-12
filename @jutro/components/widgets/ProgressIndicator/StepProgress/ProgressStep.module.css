@@ -1,0 +1,265 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.progressStep {
+  flex-basis: 100%;
+  justify-content: center;
+  align-items: center;
+  color: var(--JDS-PROGRESS-STEP-COLOR, var(--GW-BORDER-COLOR));
+  flex-direction: column;
+  outline: none;
+  position: relative;
+}
+.progressStep:last-child .afterConnector {
+  display: none;
+}
+.progressStep.visited .title {
+  color: var(--JDS-PROGRESS-STEP-LABEL-COMPLETED-COLOR-TEXT, var(--GW-PROGRESS-STEP-COLOR-TEXT));
+}
+.progressStep.visited .progressMarker {
+  height: var(--JDS-PROGRESS-STEP-NODE-COMPLETED-SIZE, var(--GW-PROGRESS-STEP-MARKER-SIZE));
+  width: var(--JDS-PROGRESS-STEP-NODE-COMPLETED-SIZE, var(--GW-PROGRESS-STEP-MARKER-SIZE));
+  background-color: var(--JDS-PROGRESS-STEP-NODE-COMPLETED-COLOR-BACKGROUND, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  color: var(--JDS-PROGRESS-STEP-NODE-COMPLETED-ICON-COLOR-ICON, var(--GW-PROGRESS-BARS-COMPLETE-ICON-COLOR));
+  border-width: var(--JDS-PROGRESS-STEP-NODE-COMPLETED-BORDER-WIDTH, 0);
+  border-color: var(--JDS-PROGRESS-STEP-NODE-COMPLETED-COLOR-BORDER, var(--GW-PROGRESS-BARS-LEFT-COLOR));
+  border-radius: var(--JDS-PROGRESS-STEP-NODE-COMPLETED-BORDER-RADIUS, var(--GW-BORDER-RADIUS-FULL));
+}
+.progressStep.visited:hover .title {
+  color: var(--JDS-PROGRESS-STEP-LABEL-COMPLETED-COLOR-TEXT-HOVER, var(--GW-PROGRESS-STEP-COLOR-TEXT-HOVER));
+}
+.progressStep.visited:hover .progressMarker {
+  background-color: var(--JDS-PROGRESS-STEP-NODE-COMPLETED-COLOR-BACKGROUND-HOVER, var(--GW-PROGRESS-BARS-COMPLETE-COLOR-HOVER));
+  color: var(--JDS-PROGRESS-STEP-NODE-COMPLETED-ICON-COLOR-ICON-HOVER, var(--GW-PROGRESS-BARS-COMPLETE-ICON-COLOR));
+}
+.progressStep.visited:active .title {
+  color: var(--JDS-PROGRESS-STEP-LABEL-COMPLETED-COLOR-TEXT-ACTIVE, var(--GW-PROGRESS-STEP-COLOR-TEXT));
+}
+.progressStep.visited:active .progressMarker {
+  background-color: var(--JDS-PROGRESS-STEP-NODE-COMPLETED-COLOR-BACKGROUND-ACTIVE, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  color: var(--JDS-PROGRESS-STEP-NODE-COMPLETED-ICON-COLOR-ICON-ACTIVE, var(--GW-PROGRESS-BARS-COMPLETE-ICON-COLOR));
+}
+.progressStep.visited:active:hover .title {
+  color: var(--JDS-PROGRESS-STEP-LABEL-COMPLETED-COLOR-TEXT-ACTIVE, var(--GW-PROGRESS-STEP-COLOR-TEXT-HOVER));
+}
+.progressStep.visited:active:hover .progressMarker {
+  background-color: var(--JDS-PROGRESS-STEP-NODE-COMPLETED-COLOR-BACKGROUND-ACTIVE, var(--GW-PROGRESS-BARS-COMPLETE-COLOR-HOVER));
+  color: var(--JDS-PROGRESS-STEP-NODE-COMPLETED-COLOR-ICON-ACTIVE, var(--GW-PROGRESS-BARS-COMPLETE-ICON-COLOR));
+}
+.progressStep.active .title {
+  color: var(--JDS-PROGRESS-STEP-LABEL-CURRENT-COLOR-TEXT, var(--GW-PROGRESS-STEP-COLOR-TEXT));
+}
+.progressStep.active .progressMarker {
+  height: var(--JDS-PROGRESS-STEP-NODE-CURRENT-SIZE, var(--GW-PROGRESS-STEP-MARKER-SIZE));
+  width: var(--JDS-PROGRESS-STEP-NODE-CURRENT-SIZE, var(--GW-PROGRESS-STEP-MARKER-SIZE));
+  background-color: var(--JDS-PROGRESS-STEP-NODE-CURRENT-COLOR-BACKGROUND, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  color: var(--JDS-PROGRESS-STEP-NODE-CURRENT-INNER-COLOR-BACKGROUND, var(--GW-PROGRESS-BARS-COMPLETE-ICON-COLOR));
+  border-color: var(--JDS-PROGRESS-STEP-NODE-CURRENT-COLOR-BORDER, var(--GW-PROGRESS-BARS-LEFT-COLOR));
+  border-radius: var(--JDS-PROGRESS-STEP-NODE-CURRENT-BORDER-RADIUS, var(--GW-BORDER-RADIUS-FULL));
+  border-width: var(--JDS-PROGRESS-STEP-NODE-CURRENT-BORDER-WIDTH, 0);
+}
+.progressStep.active:hover .title {
+  color: var(--JDS-PROGRESS-STEP-LABEL-CURRENT-COLOR-TEXT-HOVER, var(--GW-PROGRESS-STEP-COLOR-TEXT-HOVER));
+}
+.progressStep.active:hover .progressMarker {
+  background-color: var(--JDS-PROGRESS-STEP-NODE-CURRENT-COLOR-BACKGROUND-HOVER, var(--GW-PROGRESS-BARS-COMPLETE-COLOR-HOVER));
+}
+.progressStep.active:hover .circle {
+  background-color: var(--JDS-PROGRESS-STEP-NODE-CURRENT-INNER-COLOR-BACKGROUND-HOVER, var(--GW-PROGRESS-BARS-COMPLETE-ICON-COLOR));
+}
+.progressStep.active:focus .title {
+  color: var(--JDS-PROGRESS-STEP-LABEL-CURRENT-COLOR-TEXT-HOVER, var(--GW-PROGRESS-BARS-LEFT-COLOR-FOCUS));
+}
+.progressStep.active:active .title {
+  color: var(--JDS-PROGRESS-STEP-LABEL-CURRENT-COLOR-TEXT-ACTIVE, var(--GW-PROGRESS-STEP-COLOR-TEXT));
+}
+.progressStep.active:active .progressMarker {
+  background-color: var(--JDS-PROGRESS-STEP-NODE-CURRENT-COLOR-BACKGROUND-ACTIVE, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+}
+.progressStep.active:active .circle {
+  background-color: var(--JDS-PROGRESS-STEP-NODE-CURRENT-INNER-COLOR-BACKGROUND-ACTIVE, var(--GW-PROGRESS-BARS-COMPLETE-ICON-COLOR));
+}
+.progressStep.active:active:hover .title {
+  color: var(--JDS-PROGRESS-STEP-LABEL-CURRENT-COLOR-TEXT-ACTIVE, var(--GW-PROGRESS-STEP-COLOR-TEXT-HOVER));
+}
+.progressStep.active:active:hover .progressMarker {
+  background-color: var(--JDS-PROGRESS-STEP-NODE-CURRENT-COLOR-BACKGROUND-ACTIVE, var(--GW-PROGRESS-BARS-COMPLETE-COLOR-HOVER));
+}
+.progressStep.visited .markersConnector {
+  border-color: var(--JDS-PROGRESS-STEP-STATUS-COLOR-BACKGROUND, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  border-width: var(--JDS-PROGRESS-STEP-STATUS-THICKNESS, var(--GW-BORDER-WIDTH));
+  top: calc(50% - (var(--JDS-PROGRESS-STEP-STATUS-THICKNESS, var(--GW-BORDER-WIDTH))) / 2);
+}
+.progressStep.visited .afterConnector {
+  border-radius: var(--JDS-PROGRESS-STEP-STATUS-BORDER-RADIUS, 1px);
+}
+.progressStep:hover {
+  cursor: pointer;
+}
+.progressStep:hover .title {
+  text-decoration: underline;
+  color: var(--JDS-PROGRESS-STEP-LABEL-NEXT-COLOR-TEXT-HOVER, var(--GW-PROGRESS-BARS-LEFT-COLOR));
+}
+.progressStep:hover .progressMarker {
+  background-color: var(--JDS-PROGRESS-STEP-NODE-NEXT-COLOR-BACKGROUND-HOVER, transparent);
+  color: var(--JDS-PROGRESS-STEP-NODE-NEXT-COLOR-TEXT-HOVER, var(--GW-PROGRESS-BARS-LEFT-COLOR-HOVER));
+  border-color: var(--JDS-PROGRESS-STEP-NODE-NEXT-COLOR-BORDER-HOVER, var(--GW-PROGRESS-BARS-LEFT-COLOR-HOVER));
+}
+.progressStep:focus .progressMarker {
+  box-shadow: var(--JDS-PROGRESS-STEP-ICON-SHADOW-FOCUS, var(--JDS-FOCUS-SHADOW-REGULAR, 0 0 0 2px var(--JDS-UTILITY-COLOR-SHADOW-FOCUS-REGULAR, var(--GW-FOCUS-COLOR-LIGHT))));
+  outline: none;
+  border-color: var(--JDS-PROGRESS-STEP-NODE-NEXT-COLOR-BORDER-HOVER, var(--GW-PROGRESS-BARS-LEFT-COLOR-FOCUS));
+}
+.progressStep:focus .title {
+  text-decoration: underline;
+  color: var(--JDS-PROGRESS-STEP-LABEL-NEXT-COLOR-TEXT-HOVER, var(--GW-PROGRESS-BARS-LEFT-COLOR-FOCUS));
+}
+.progressStep:active .title {
+  color: var(--JDS-PROGRESS-STEP-LABEL-NEXT-COLOR-TEXT-ACTIVE, var(--GW-PROGRESS-BARS-LEFT-COLOR));
+}
+.progressStep:active .progressMarker {
+  background-color: var(--JDS-PROGRESS-STEP-NODE-NEXT-COLOR-BACKGROUND-ACTIVE, transparent);
+  color: var(--JDS-PROGRESS-STEP-NODE-NEXT-COLOR-TEXT-ACTIVE, var(--GW-PROGRESS-BARS-LEFT-COLOR));
+  border-color: var(--JDS-PROGRESS-STEP-NODE-NEXT-COLOR-BORDER-ACTIVE, inherit);
+}
+.progressStep:active:hover .progressMarker {
+  color: var(--JDS-PROGRESS-STEP-NODE-NEXT-COLOR-TEXT-ACTIVE, var(--GW-PROGRESS-BARS-LEFT-COLOR-HOVER));
+}
+.progressStep .progressMarker {
+  height: var(--JDS-PROGRESS-STEP-NODE-NEXT-SIZE, var(--GW-PROGRESS-STEP-MARKER-SIZE));
+  width: var(--JDS-PROGRESS-STEP-NODE-NEXT-SIZE, var(--GW-PROGRESS-STEP-MARKER-SIZE));
+  border-radius: var(--JDS-PROGRESS-STEP-NODE-NEXT-BORDER-RADIUS, var(--GW-BORDER-RADIUS-FULL));
+  padding: var(--JDS-PROGRESS-STEP-NODE-PADDING, 0);
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-width: var(--JDS-PROGRESS-STEP-NODE-NEXT-BORDER-WIDTH, 1px);
+  border-style: solid;
+  border-color: var(--JDS-PROGRESS-STEP-NODE-NEXT-COLOR-BORDER, var(--GW-PROGRESS-BARS-LEFT-COLOR));
+  color: var(--JDS-PROGRESS-STEP-NODE-NEXT-COLOR-TEXT, var(--GW-PROGRESS-BARS-LEFT-COLOR));
+  background-color: var(--JDS-PROGRESS-STEP-NODE-NEXT-COLOR-BACKGROUND, transparent);
+}
+
+.markerWrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.progressStepDisabled {
+  opacity: var(--JDS-PROGRESS-STEP-NODE-OPACITY-DISABLED, var(--JDS-OPACITY-DISABLED, var(--GW-OPACITY-DISABLED)));
+  cursor: not-allowed;
+}
+
+.progressMarkerOverlay {
+  display: inline-flex;
+  align-items: center;
+  outline: none;
+}
+
+.title {
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: var(--JDS-PROGRESS-STEP-LABEL-PADDING, 0 var(--JDS-SPACE-1, var(--GW-SPACING-1)));
+  word-wrap: break-word;
+  text-align: center;
+  bottom: 0;
+  color: var(--JDS-PROGRESS-STEP-LABEL-NEXT-COLOR-TEXT, var(--GW-PROGRESS-BARS-LEFT-COLOR));
+  font-size: var(--JDS-PROGRESS-STEP-LABEL-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE, var(--GW-FONT-SIZE-LABEL)));
+  line-height: var(--JDS-PROGRESS-STEP-LABEL-LINE-HEIGHT, var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT, var(--GW-LINE-HEIGHT-LABEL)));
+}
+:not(.vertical).progressStep .title {
+  margin-top: var(--JDS-PROGRESS-STEP-NODE-LABEL-GAP, 0);
+}
+
+.titleDisabled {
+  opacity: var(--JDS-PROGRESS-STEP-LABEL-OPACITY-DISABLED, var(--JDS-OPACITY-DISABLED, var(--GW-OPACITY-DISABLED)));
+  cursor: not-allowed;
+}
+
+.markersConnector {
+  position: absolute;
+  border-top: var(--JDS-PROGRESS-STEP-TRACK-THICKNESS, var(--GW-BORDER-WIDTH)) solid var(--JDS-PROGRESS-STEP-TRACK-COLOR-BACKGROUND, var(--GW-PROGRESS-BARS-LEFT-BAR-COLOR));
+  top: calc(50% - (var(--JDS-PROGRESS-STEP-TRACK-THICKNESS, var(--GW-BORDER-WIDTH))) / 2);
+}
+
+.afterConnector {
+  --jds-progress-step-bar-gap: calc(
+    var(--JDS-PROGRESS-STEP-NODE-CURRENT-SIZE) / 2 +
+      var(--JDS-PROGRESS-STEP-NODE-BAR-GAP)
+  );
+  left: 50%;
+  right: -50%;
+  margin: 0 var(--jds-progress-step-bar-gap, var(--GW-SPACING-6));
+  border-radius: var(--JDS-PROGRESS-STEP-TRACK-BORDER-RADIUS, 1px);
+}
+
+.vertical.progressStep {
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: row;
+  display: flex;
+}
+.vertical.progressStep:first-child .afterConnector {
+  padding-top: 1px;
+}
+.vertical.progressStep .markerWrapper {
+  width: initial;
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  justify-content: flex-start;
+}
+.vertical.progressStep .title {
+  position: static;
+  margin-left: var(--JDS-PROGRESS-STEP-VERTICAL-NODE-LABEL-GAP, var(--GW-SPACING-2));
+  transform: initial;
+  text-align: left;
+}
+.vertical.progressStep .markersConnector {
+  position: static;
+  border: none;
+  width: var(--JDS-PROGRESS-STEP-VERTICAL-TRACK-THICKNESS, 0.125rem);
+  height: var(--JDS-PROGRESS-STEP-VERTICAL-TRACK-LENGTH, 0.5rem);
+  background: var(--JDS-PROGRESS-STEP-VERTICAL-TRACK-NEXT-COLOR-BACKGROUND, var(--GW-PROGRESS-BARS-LEFT-BAR-COLOR));
+  border-radius: var(--JDS-PROGRESS-STEP-VERTICAL-TRACK-BORDER-RADIUS, 1px);
+}
+.vertical.progressStep .afterConnector {
+  margin: var(--JDS-PROGRESS-STEP-VERTICAL-NODE-BAR-GAP, var(--GW-SPACING-1)) auto;
+  flex: 1;
+  padding-bottom: var(---JDS-PROGRESS-STEP-VERTICAL-TRACK-LENGTH, 0.5rem);
+}
+.vertical.progressStep .afterConnector::after {
+  content: "";
+  position: absolute;
+  background: var(--JDS-PROGRESS-STEP-VERTICAL-TRACK-NEXT-COLOR-BACKGROUND, var(--GW-PROGRESS-BARS-LEFT-BAR-COLOR));
+  border-radius: var(--JDS-PROGRESS-STEP-VERTICAL-TRACK-BORDER-RADIUS, 1px);
+  width: 100%;
+}
+.vertical.progressStep.active .markersConnector {
+  background: var(--JDS-PROGRESS-STEP-VERTICAL-TRACK-CURRENT-COLOR-BACKGROUND, var(--GW-PROGRESS-BARS-LEFT-BAR-COLOR));
+}
+.vertical.progressStep.visited .markersConnector {
+  background: var(--JDS-PROGRESS-STEP-VERTICAL-TRACK-COMPLETED-COLOR-BACKGROUND, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  border-radius: var(--JDS-PROGRESS-STEP-VERTICAL-TRACK-BORDER-RADIUS, 1px);
+}
+
+@media (max-width: 580px) {
+  .progressStep:not(.vertical) {
+    position: static;
+  }
+  .progressStep:not(.vertical) .title {
+    display: none;
+  }
+}
+.circle {
+  background-color: var(--JDS-PROGRESS-STEP-NODE-CURRENT-INNER-COLOR-BACKGROUND, var(--GW-PROGRESS-BARS-COMPLETE-ICON-COLOR));
+  width: var(--JDS-PROGRESS-STEP-NODE-CURRENT-INNER-SIZE, calc(var(--JDS-PROGRESS-STEP-NODE-CURRENT-SIZE, var(--GW-PROGRESS-STEP-MARKER-SIZE)) - 2 * var(--GW-PROGRESS-STEP-CURRENT-MARKER-RING-WIDTH)));
+  height: var(--JDS-PROGRESS-STEP-NODE-CURRENT-INNER-SIZE, calc(var(--JDS-PROGRESS-STEP-NODE-CURRENT-SIZE, var(--GW-PROGRESS-STEP-MARKER-SIZE)) - 2 * var(--GW-PROGRESS-STEP-CURRENT-MARKER-RING-WIDTH)));
+  border-radius: var(--JDS-PROGRESS-STEP-NODE-CURRENT-INNER-BORDER-RADIUS, var(--JDS-BORDER-RADIUS-ROUND, var(--GW-BORDER-RADIUS-FULL)));
+  position: absolute;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/widgets/ProgressIndicator/StepProgress/ProgressStep.module.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/breakpoints-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACaA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;;AAGA;EACE;;AAIA;EACE;;AAMF;EACE;EAIA;EAIA;EAIA;EAIA;EACA;EAIA;;AAOA;EACE;;AAMF;EACE;EAIA;;AAQF;EACE;;AAMF;EACE;EAIA;;AAQF;EACE;;AAMF;EACE;EAIA;;AASJ;EACE;;AAMF;EACE;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;;AAIA;EACE;;AAMF;EACE;;AAMF;EACE;;AAOJ;EACE;;AAOA;EACE;;AAMF;EACE;;AAMF;EACE;;AAQF;EACE;;AAMF;EACE;;AAQN;EACE;EAIA;EAIA;;AAMF;EACE;;AAGF;EACE;;AAEA;EACE;EACA;;AAMF;EACE;EAIA;EAIA;;AAQF;EACE;EAWA;EACA;;AAMF;EACE;EACA;;AAQF;EACE;;AAMF;EACE;EAIA;EAIA;;AAQF;EACE;;AAOJ;EACE;EAIA;EAIA;EAIA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EAIA;EAIA;;;AAOJ;EACE;EACA;EACA;EACA;;;AAGF;EACE;EAIA;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;EACA;EACA;EAIA;EACA;EACA;EACA;EAIA;EAIA;;AAKA;EACE;;;AAIJ;EACE;EAIA;;;AAGF;EACE;EACA;EAMA;;;AAKF;EACE;AAAA;AAAA;AAAA;EAKA;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA;;AAGA;EACE;;AAGF;EACE;EACA;EACA;EACA;EACA;;AAGF;EACE;EACA;EAIA;EACA;;AAGF;EACE;EACA;EACA;EACA;EACA;EAIA;;AAGF;EACE;EAEA;EACA;;AAEA;EACE;EACA;EACA;EAIA;EACA;;AAIJ;EACE;;AAMF;EACE;EAIA;;;ACheA;EDqeF;IACE;;EAEA;IACE;;;AAKN;EAQE;EAIA;EACA;EACA;EAIA%22,%22file%22:%22ProgressStep.module.css%22%7D */

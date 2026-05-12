@@ -1,0 +1,23 @@
+{
+  "name": "@jutro/translations",
+  "description": "Provides display key translations",
+  "main": "index.js",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "devDependencies": {
+    "@jutro/cli-platform": "10.10.10"
+  },
+  "peerDependencies": {
+    "core-js": "3.39.0"
+  },
+  "scripts": {
+    "i18n": "npm run i18n:generate",
+    "i18n:generate": "jutro generate:i18n"
+  },
+  "sideEffects": false,
+  "engines": {}
+}

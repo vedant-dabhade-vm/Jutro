@@ -1,0 +1,28 @@
+.toggleButton {
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT, var(--GW-FIELD-COMPONENT-COLOR));
+  background-color: var(--JDS-INPUT-FIELD-COLOR-BACKGROUND, var(--GW-FIELD-COMPONENT-BACKGROUND-COLOR));
+  border: 1px solid var(--GW-BORDER-COLOR);
+  border-radius: var(--GW-BORDER-RADIUS);
+  font-weight: 400;
+  padding-left: var(--GW-SPACING-4);
+  padding-right: var(--GW-SPACING-4);
+}
+.toggleButton::after {
+  display: block;
+  content: "";
+  width: 5px;
+  height: 5px;
+  border: 1px solid currentcolor;
+  border-width: 1px 1px 0 0;
+  transform: translateY(-1px) rotate(135deg);
+  margin-left: var(--GW-SPACING-3);
+}
+.toggleButton:hover, .toggleButton:active, .toggleButton:active:hover, .toggleButton:active:focus:hover {
+  background-color: var(--JDS-INPUT-FIELD-COLOR-BACKGROUND, var(--GW-FIELD-COMPONENT-BACKGROUND-COLOR));
+}
+
+.hideDropdownIndicator::after {
+  display: none;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../src/widgets/LanguageSelector/LanguageSelector.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EAIA;EAIA;EACA;EACA;EACA;EACA;;AAEA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAGF;EAIE;;;AAQF;EACE%22,%22file%22:%22LanguageSelector.module.css%22%7D */

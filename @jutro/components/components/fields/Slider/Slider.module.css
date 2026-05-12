@@ -1,0 +1,114 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.wrapper {
+  display: flex;
+  align-items: center;
+  column-gap: var(--JDS-SLIDER-GAP-INTERNAL);
+  min-height: var(--JDS-SLIDER-MIN-HEIGHT-INTERNAL);
+  color: var(--JDS-SLIDER-RANGE-COLOR-TEXT-INTERNAL);
+  user-select: none;
+}
+
+.disabled {
+  cursor: not-allowed;
+  opacity: var(--JDS-SLIDER-OPACITY-DISABLED, var(--JDS-OPACITY-DISABLED-INTERNAL));
+}
+.disabled.track {
+  cursor: not-allowed;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+}
+
+.track {
+  height: var(--JDS-SLIDER-TRACK-THICKNESS-INTERNAL);
+  background-color: var(--JDS-SLIDER-TRACK-COLOR-BACKGROUND-INTERNAL);
+  cursor: pointer;
+}
+
+.progress {
+  position: absolute;
+  height: var(--JDS-SLIDER-FILLED-TRACK-THICKNESS-INTERNAL);
+  background-color: var(--JDS-SLIDER-FILLED-TRACK-COLOR-BACKGROUND-INTERNAL);
+  transition: left 0.75ms ease-in-out;
+}
+
+.progressRange {
+  cursor: default;
+}
+
+.handle {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--JDS-SLIDER-HANDLE-WIDTH-INTERNAL);
+  height: var(--JDS-SLIDER-HANDLE-HEIGHT-INTERNAL);
+  box-shadow: var(--JDS-SLIDER-HANDLE-SHADOW-INTERNAL);
+  border-radius: var(--JDS-SLIDER-HANDLE-BORDER-RADIUS-INTERNAL);
+  border-width: var(--JDS-SLIDER-HANDLE-BORDER-WIDTH-INTERNAL);
+  border-color: var(--JDS-SLIDER-HANDLE-COLOR-BORDER-INTERNAL);
+  border-style: solid;
+  background-color: var(--JDS-SLIDER-HANDLE-COLOR-BACKGROUND-INTERNAL);
+  cursor: grab;
+  pointer-events: auto;
+  transition: left 0.75ms ease-in-out;
+  z-index: 1;
+}
+.handle:hover {
+  background-color: var(--JDS-SLIDER-HANDLE-COLOR-BACKGROUND-HOVER-INTERNAL);
+  border-color: var(--JDS-SLIDER-HANDLE-COLOR-BORDER-HOVER-INTERNAL);
+  border-width: var(--JDS-SLIDER-HANDLE-BORDER-WIDTH-HOVER-INTERNAL);
+}
+.handle:hover:focus {
+  border-width: var(--JDS-SLIDER-HANDLE-BORDER-WIDTH-FOCUS-HOVER-INTERNAL);
+  border-color: var(--JDS-SLIDER-HANDLE-COLOR-BORDER-FOCUS-HOVER-INTERNAL);
+}
+.handle:active {
+  background-color: var(--JDS-SLIDER-HANDLE-COLOR-BACKGROUND-ACTIVE-INTERNAL);
+  border-color: var(--JDS-SLIDER-HANDLE-COLOR-BORDER-ACTIVE-INTERNAL);
+  border-width: var(--JDS-SLIDER-HANDLE-BORDER-WIDTH-ACTIVE-INTERNAL);
+  cursor: grabbing;
+}
+.handle:active:focus {
+  border-width: var(--JDS-SLIDER-HANDLE-BORDER-WIDTH-FOCUS-ACTIVE-INTERNAL);
+  border-color: var(--JDS-SLIDER-HANDLE-COLOR-BORDER-FOCUS-ACTIVE-INTERNAL);
+}
+.handle:focus {
+  outline: none;
+  box-shadow: var(--JDS-SLIDER-HANDLE-SHADOW-FOCUS, var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL));
+  border-width: var(--JDS-SLIDER-HANDLE-BORDER-WIDTH-FOCUS-INTERNAL);
+  border-color: var(--JDS-SLIDER-HANDLE-COLOR-BORDER-FOCUS-INTERNAL);
+}
+
+.handleDisabled {
+  pointer-events: none;
+  user-select: none;
+}
+
+.value {
+  transform: translateY(100%);
+  color: var(--JDS-SLIDER-HANDLE-CURRENT-VALUE-COLOR-TEXT-INTERNAL);
+  box-shadow: none;
+  cursor: none;
+  pointer-events: none;
+  user-select: none;
+  outline-style: none;
+}
+
+.visuallyHidden {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/components/fields/Slider/Slider.module.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACKA;EACE;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA;;AAKA;EACE;;;AAIJ;EACE;EACA;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;EACA;EACA;;AAGF;EACE;EACA;;AAGF;EACE;EACA;EACA;EACA;;AAGF;EACE;EACA;;AAGF;EACE;EACA;EAIA;EACA;;;AAIJ;EACE;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;EACA;;;AAGF;ECtFE;EACA;EACA;EACA;EACA;EACA;EACA;EACA%22,%22file%22:%22Slider.module.css%22%7D */

@@ -1,0 +1,32 @@
+.wrapper {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.container {
+  display: flex;
+  gap: var(--JDS-INPUT-FIELD-COMPOUND-FIELD-GAP-INTERNAL);
+}
+
+.input {
+  width: 56px;
+}
+.input.error:not(.disabled) input {
+  border-color: var(--JDS-COLOR-BORDER-ERROR-INTERNAL);
+}
+.input.error:not(.disabled) input:focus, .input.error:not(.disabled) input:focus-within {
+  box-shadow: var(--JDS-FOCUS-SHADOW-ERROR-INTERNAL);
+  border-color: var(--JDS-COLOR-BORDER-ERROR-INTERNAL);
+}
+
+.month,
+.day {
+  width: var(--JDS-DATE-PICKER-DATE-INPUT-FIELD-MONTH-DAY-WIDTH-INTERNAL);
+}
+
+.year {
+  width: var(--JDS-DATE-PICKER-DATE-INPUT-FIELD-YEAR-WIDTH-INTERNAL);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../src/components/fields/date/DateInput/DateInput.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EACA;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;;AAEA;EACE;;AAEA;EAEE;EACA;;;AAKN;AAAA;EAEE;;;AAGF;EACE%22,%22file%22:%22DateInput.module.css%22%7D */

@@ -1,0 +1,51 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.node {
+  display: flex;
+  justify-content: normal;
+  align-items: center;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.node:hover:not(.disabled) {
+  background: var(--GW-TREE-VIEW-NODE-BACKGROUND-COLOR-HOVER);
+  color: var(--GW-TREE-VIEW-NODE-COLOR-HOVER);
+}
+.node.disabled {
+  opacity: var(--GW-OPACITY-DISABLED);
+  cursor: not-allowed;
+}
+:focus > .node:not(.disabled) {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT);
+  border: var(--GW-TREE-VIEW-NODE-BORDER);
+}
+
+.nodeWrapper {
+  list-style-type: none;
+}
+.nodeWrapper:focus-visible {
+  outline: none;
+}
+
+.selected {
+  background-color: var(--GW-TREE-VIEW-NODE-BACKGROUND-COLOR-SELECTED);
+  color: var(--GW-TREE-VIEW-NODE-COLOR-SELECTED);
+}
+
+.icon {
+  transition: transform var(--GW-ANIMATION-DURATION);
+  transform-origin: center;
+  flex: 0 0 auto;
+}
+
+.iconExpanded {
+  transform: rotate(90deg);
+}
+
+.iconHidden {
+  visibility: hidden;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../src/TreeView/TreeNode.module.scss%22,%22../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;EACA;EACA;EACA;EACA;;AAEA;EACE;EACA;;AAGF;EACE;EACA;;AAGF;ECPA;EAKE,YAPU;EDYV;;;AAIJ;EACE;;AAEA;EACE;;;AAIJ;EACE;EACA;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE%22,%22file%22:%22TreeNode.module.css%22%7D */

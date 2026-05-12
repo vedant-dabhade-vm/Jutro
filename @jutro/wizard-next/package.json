@@ -1,0 +1,35 @@
+{
+  "name": "@jutro/wizard-next",
+  "description": "Provides wizard components for React",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@jutro/components": "10.10.10",
+    "@jutro/layout": "10.10.10",
+    "@jutro/locale": "10.10.10",
+    "@jutro/platform": "10.10.10",
+    "@jutro/prop-types": "10.10.10",
+    "@jutro/router": "10.10.10",
+    "@jutro/theme": "10.10.10",
+    "@jutro/uiconfig": "10.10.10",
+    "classnames": "2.5.1",
+    "lodash": "4.17.21",
+    "prop-types": "15.8.1",
+    "uuid": "9.0.1"
+  },
+  "peerDependencies": {
+    "core-js": "3.39.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-intl": "6.8.6",
+    "react-router-dom": "5.3.4",
+    "react-transition-group": "4.4.5"
+  },
+  "sideEffects": false,
+  "engines": {},
+  "module": "./index.js"
+}

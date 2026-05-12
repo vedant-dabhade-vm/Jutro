@@ -33,8 +33,6 @@ src/assets/build.json
 .env.development.local
 .env.test.local
 .env.production.local
-.env
-.env.production
 
 npm-debug.log*
 lerna-debug.log*
@@ -44,6 +42,3 @@ yarn-error.log*
 .idea
 
 .jutro
-/@jutro
-/@gwr
-/@digitalsdk

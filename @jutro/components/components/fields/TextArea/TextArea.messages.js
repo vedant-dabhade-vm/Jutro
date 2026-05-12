@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({characterLimit:{id:"jutro-components.fields.TextArea.characterLimit",defaultMessage:"You have reached the maximum number of characters"},remainingCharacters:{id:"jutro-components.fields.TextArea.remainingCharacters",defaultMessage:"You have {remainingCharacters} characters remaining"}});

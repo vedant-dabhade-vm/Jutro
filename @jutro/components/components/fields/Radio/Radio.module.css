@@ -1,0 +1,180 @@
+.wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--JDS-LABEL-GAP-SIDE-INTERNAL);
+  width: fit-content;
+  padding: 0;
+  cursor: pointer;
+}
+
+.radio {
+  position: relative;
+  padding: calc((var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT-INTERNAL) - var(--JDS-RADIO-SELECTOR-SIZE-INTERNAL)) / 2) 0;
+}
+
+.input {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  z-index: 1;
+  cursor: pointer;
+}
+.input:disabled {
+  pointer-events: none;
+}
+
+.outerRadio {
+  width: var(--JDS-RADIO-SELECTOR-SIZE-INTERNAL);
+  height: var(--JDS-RADIO-SELECTOR-SIZE-INTERNAL);
+  margin: 0;
+  border-width: var(--JDS-RADIO-SELECTOR-BORDER-WIDTH-INTERNAL);
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-INTERNAL);
+  border-radius: var(--JDS-RADIO-SELECTOR-BORDER-RADIUS-INTERNAL);
+  border-style: solid;
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-INTERNAL);
+}
+.input:focus + .outerRadio {
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-FOCUS, var(--JDS-COLOR-BORDER-FOCUS-INTERNAL));
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-FOCUS, var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-INTERNAL));
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-FOCUS, var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL));
+}
+.input:focus:hover + .outerRadio {
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-FOCUS-HOVER, var(--JDS-RADIO-SELECTOR-SHADOW-FOCUS, var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL)));
+}
+.input:focus:active + .outerRadio {
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-FOCUS-ACTIVE, var(--JDS-RADIO-SELECTOR-SHADOW-FOCUS, var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL)));
+}
+.input:hover + .outerRadio {
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-HOVER-INTERNAL);
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-HOVER-INTERNAL);
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-HOVER);
+}
+.input:active + .outerRadio {
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-ACTIVE-INTERNAL, var(--JDS-COLOR-BORDER-FOCUS-INTERNAL));
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-ACTIVE-INTERNAL);
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-ACTIVE);
+}
+.input:checked + .outerRadio {
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-SELECTED-INTERNAL);
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-SELECTED-INTERNAL);
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED);
+}
+.input:checked:focus + .outerRadio {
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-SELECTED-FOCUS, var(--JDS-RADIO-SELECTOR-COLOR-BORDER-SELECTED-INTERNAL));
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-SELECTED-FOCUS, var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-SELECTED-INTERNAL));
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED-FOCUS, var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL));
+}
+.input:checked:focus:hover + .outerRadio {
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED-FOCUS-HOVER, var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED-FOCUS, var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL)));
+}
+.input:checked:focus:active + .outerRadio {
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED-FOCUS-ACTIVE, var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED-FOCUS, var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL)));
+}
+.input:checked:hover + .outerRadio {
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-SELECTED-HOVER-INTERNAL);
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-SELECTED-HOVER-INTERNAL);
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED-HOVER);
+}
+.input:checked:active + .outerRadio {
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-SELECTED-ACTIVE-INTERNAL);
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-SELECTED-ACTIVE-INTERNAL);
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED-ACTIVE);
+}
+.input + .outerRadio.invalid {
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-ERROR-INTERNAL);
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-ERROR, var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-INTERNAL));
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-ERROR);
+}
+.input:focus + .outerRadio.invalid {
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-ERROR-FOCUS, var(--JDS-RADIO-SELECTOR-COLOR-BORDER-ERROR-INTERNAL));
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-ERROR-FOCUS, var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-INTERNAL));
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-ERROR-FOCUS, var(--JDS-FOCUS-SHADOW-ERROR-INTERNAL));
+}
+.input:focus:hover + .outerRadio.invalid {
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-ERROR-FOCUS-HOVER, var(--JDS-RADIO-SELECTOR-SHADOW-ERROR-FOCUS, var(--JDS-FOCUS-SHADOW-ERROR-INTERNAL)));
+}
+.input:focus:active + .outerRadio.invalid {
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-ERROR-FOCUS-ACTIVE, var(--JDS-RADIO-SELECTOR-SHADOW-ERROR-FOCUS, var(--JDS-FOCUS-SHADOW-ERROR-INTERNAL)));
+}
+.input:hover + .outerRadio.invalid {
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-ERROR-HOVER, var(--JDS-RADIO-SELECTOR-COLOR-BORDER-ERROR-INTERNAL));
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-ERROR-HOVER);
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-ERROR-HOVER);
+}
+.input:active + .outerRadio.invalid {
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-ERROR-ACTIVE, var(--JDS-RADIO-SELECTOR-COLOR-BORDER-ERROR-INTERNAL));
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-ERROR-ACTIVE, var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-ACTIVE-INTERNAL));
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-ERROR-ACTIVE);
+}
+.input:checked + .outerRadio.invalid {
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-SELECTED-ERROR, var(--JDS-RADIO-SELECTOR-COLOR-BORDER-ERROR-INTERNAL));
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-SELECTED-ERROR, var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-SELECTED-ERROR-INTERNAL));
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED-ERROR);
+}
+.input:checked:focus + .outerRadio.invalid {
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-SELECTED-ERROR-FOCUS, var(--JDS-RADIO-SELECTOR-COLOR-BORDER-ERROR-INTERNAL));
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-SELECTED-ERROR-FOCUS, var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-SELECTED-ERROR-INTERNAL));
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED-ERROR-FOCUS, var(--JDS-FOCUS-SHADOW-ERROR-INTERNAL));
+}
+.input:checked:focus:hover + .outerRadio.invalid {
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED-ERROR-FOCUS-HOVER, var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED-ERROR-FOCUS, var(--JDS-FOCUS-SHADOW-ERROR-INTERNAL)));
+}
+.input:checked:focus:active + .outerRadio.invalid {
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED-ERROR-FOCUS-ACTIVE, var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED-ERROR-FOCUS, var(--JDS-FOCUS-SHADOW-ERROR-INTERNAL)));
+}
+.input:checked:hover + .outerRadio.invalid {
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-SELECTED-ERROR-HOVER, var(--JDS-RADIO-SELECTOR-COLOR-BORDER-ERROR-INTERNAL));
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-SELECTED-ERROR-HOVER, var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-SELECTED-ERROR-INTERNAL));
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED-ERROR-HOVER);
+}
+.input:checked:active + .outerRadio.invalid {
+  border-color: var(--JDS-RADIO-SELECTOR-COLOR-BORDER-SELECTED-ERROR-ACTIVE, var(--JDS-RADIO-SELECTOR-COLOR-BORDER-ERROR-INTERNAL));
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-SELECTED-ERROR-ACTIVE, var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-SELECTED-ERROR-INTERNAL));
+  box-shadow: var(--JDS-RADIO-SELECTOR-SHADOW-SELECTED-ERROR-ACTIVE);
+}
+.input:disabled + .outerRadio {
+  pointer-events: none;
+}
+
+.innerRadio {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: var(--JDS-RADIO-SELECTOR-INNER-SIZE-SELECTED-INTERNAL);
+  height: var(--JDS-RADIO-SELECTOR-INNER-SIZE-SELECTED-INTERNAL);
+  border-radius: var(--JDS-RADIO-SELECTOR-BORDER-RADIUS-INTERNAL);
+  background-color: var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-INTERNAL);
+  cursor: pointer;
+}
+.input:focus ~ .innerRadio {
+  background-color: var(--JDS-RADIO-SELECTOR-INNER-COLOR-BACKGROUND-FOCUS, var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-INTERNAL));
+}
+.input:hover ~ .innerRadio {
+  background-color: var(--JDS-RADIO-SELECTOR-INNER-COLOR-BACKGROUND-HOVER, var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-HOVER-INTERNAL));
+}
+.input:active ~ .innerRadio {
+  background-color: var(--JDS-RADIO-SELECTOR-INNER-COLOR-BACKGROUND-ACTIVE, var(--JDS-RADIO-SELECTOR-COLOR-BACKGROUND-ACTIVE-INTERNAL));
+}
+.input:checked ~ .innerRadio {
+  background-color: var(--JDS-RADIO-SELECTOR-INNER-COLOR-BACKGROUND-SELECTED-INTERNAL);
+}
+.input:checked:focus ~ .innerRadio {
+  background-color: var(--JDS-RADIO-SELECTOR-INNER-COLOR-BACKGROUND-SELECTED-FOCUS, var(--JDS-RADIO-SELECTOR-INNER-COLOR-BACKGROUND-SELECTED-INTERNAL));
+}
+.input:checked:hover ~ .innerRadio {
+  background-color: var(--JDS-RADIO-SELECTOR-INNER-COLOR-BACKGROUND-SELECTED-HOVER-INTERNAL);
+}
+.input:checked:active ~ .innerRadio {
+  background-color: var(--JDS-RADIO-SELECTOR-INNER-COLOR-BACKGROUND-SELECTED-ACTIVE-INTERNAL);
+}
+
+.disabled {
+  cursor: not-allowed;
+}
+.disabled .radio {
+  opacity: var(--JDS-OPACITY-DISABLED-INTERNAL);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../src/components/fields/Radio/Radio.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AA+CA;EACE;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA;;;AAUF;EACE;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;;;AAIJ;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;EAIA;EAIA;;AAMF;EACE;;AASF;EACE;;AASF;EACE;EACA;EACA;;AAGF;EACE;EAIA;EAGA;;AAGF;EACE;EACA;EAGA;;AAGF;EACE;EAIA;EAIA;;AAMF;EACE;;AASF;EACE;;AASF;EACE;EAGA;EAGA;;AAGF;EACE;EAGA;EAGA;;AAGF;EACE;EACA;EAIA;;AAGF;EACE;EAIA;EAIA;;AAMF;EACE;;AASF;EACE;;AASF;EACE;EAIA;EACA;;AAGF;EACE;EAIA;EAIA;;AAGF;EACE;EAIA;EAIA;;AAGF;EACE;EAIA;EAIA;;AAMF;EACE;;AASF;EACE;;AASF;EACE;EAIA;EAIA;;AAGF;EACE;EAIA;EAIA;;AAGF;EACE;;;AAIJ;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;;AAMF;EACE;;AAMF;EACE;;AAMF;EACE;;AAKF;EACE;;AAMF;EACE;;AAKF;EACE;;;AAMJ;EACE;;AAEA;EACE%22,%22file%22:%22Radio.module.css%22%7D */

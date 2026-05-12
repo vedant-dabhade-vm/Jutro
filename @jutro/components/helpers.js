@@ -1,0 +1,1 @@
+import"core-js/modules/web.dom-collections.iterator.js";import{publish}from"@jutro/events";export function trackMethod(callback,topic,payload){return function(){if("true"!==process.env.JUTRO_DISABLE_AUTO_EVENTS_PUBLISHING&&publish(topic,payload),callback)return callback(...arguments)}}

@@ -1,0 +1,1 @@
+export const getValidationMessageStyle=messageList=>messageList?Array.isArray(messageList)&&messageList.length?messageList.every((entry=>"warning"===(null==entry?void 0:entry.type)))?"warning":"invalid":"warning"===(null==messageList?void 0:messageList.type)?"warning":"invalid":"invalid";

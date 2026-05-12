@@ -1,0 +1,110 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.toggle .toggleButton {
+  height: var(--JDS-INPUT-FIELD-HEIGHT, var(--GW-FIELD-COMPONENT-HEIGHT));
+  color: var(--JDS-TOGGLE-FIELD-COLOR-TEXT, var(--GW-TOGGLE-FIELD-COLOR));
+  width: auto;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  font-weight: var(--GW-FONT-WEIGHT-REGULAR);
+  flex: 1 0 0;
+  transition: all var(--GW-ANIMATION-DURATION);
+  background: var(--JDS-INPUT-FIELD-COLOR-BACKGROUND, var(--GW-FIELD-COMPONENT-BACKGROUND-COLOR));
+  white-space: nowrap;
+  border: 1px solid var(--GW-BORDER-COLOR);
+}
+.toggle .toggleButton:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT);
+  color: var(--JDS-SELECTOR-COLOR-BORDER-FOCUS, var(--GW-SELECTOR-COLOR-FOCUS));
+  background-image: none;
+}
+.toggle .toggleButton.left:focus, .toggle .toggleButton.middle:focus, .toggle .toggleButton.right:focus {
+  z-index: 10;
+  border: 1px solid var(--JDS-COLOR-BORDER-FOCUS, var(--GW-FIELD-COMPONENT-BORDER-COLOR-FOCUS));
+}
+.toggle .toggleButton.left, .toggle .toggleButton.left:focus {
+  border-radius: var(--GW-BORDER-RADIUS) 0 0 var(--GW-BORDER-RADIUS);
+}
+.toggle .toggleButton.middle, .toggle .toggleButton.middle:focus {
+  border-radius: 0;
+}
+.toggle .toggleButton.right, .toggle .toggleButton.right:focus {
+  border-radius: 0 var(--GW-BORDER-RADIUS) var(--GW-BORDER-RADIUS) 0;
+}
+.toggle .toggleButton:hover {
+  box-shadow: var(--GW-SHADOW-2);
+  background: var(--JDS-SELECTOR-COLOR-BACKGROUND-HOVER, var(--GW-SELECTOR-BACKGROUND-COLOR-HOVER));
+}
+.toggle .toggleButton:hover:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT);
+}
+.toggle .toggleButton:active:not([aria-disabled]), .toggle .toggleButton:active:focus:not([aria-disabled]) {
+  box-shadow: var(--GW-SHADOW-2);
+  background: var(--JDS-SELECTOR-COLOR-BACKGROUND-ACTIVE, var(--GW-SELECTOR-BACKGROUND-COLOR-ACTIVE));
+}
+.toggle .toggleButton.active:not([aria-disabled]), .toggle .toggleButton.active:focus:not([aria-disabled]) {
+  color: var(--JDS-SELECTOR-COLOR-TEXT-SELECTED, var(--GW-SELECTOR-SELECTED-COLOR));
+  background: var(--JDS-SELECTOR-COLOR-BACKGROUND-SELECTED, var(--GW-SELECTOR-SELECTED-BACKGROUND-COLOR));
+  font-weight: var(--JDS-FONT-TOGGLE-BUTTON-LABEL-SELECTED-FONT-WEIGHT, var(--GW-FONT-WEIGHT-SEMI-BOLD));
+}
+.toggle .toggleButton.active.activeKeypress:not([aria-disabled]), .toggle .toggleButton.active:active:not([aria-disabled]) {
+  border-color: var(--JDS-INPUT-FIELD-COLOR-BACKGROUND, var(--GW-FIELD-COMPONENT-BACKGROUND-COLOR));
+}
+.toggle .toggleButton[disabled], .toggle .toggleButton:global(.disabled) {
+  opacity: var(--GW-OPACITY-DISABLED);
+  box-shadow: 0 0 0 1px var(--GW-BORDER-COLOR);
+  color: var(--JDS-TOGGLE-FIELD-COLOR-TEXT, var(--GW-TOGGLE-FIELD-COLOR));
+  background: var(--JDS-INPUT-FIELD-COLOR-BACKGROUND, var(--GW-FIELD-COMPONENT-BACKGROUND-COLOR));
+  cursor: not-allowed;
+}
+.toggle .toggleButton[disabled].active, .toggle .toggleButton:global(.disabled).active {
+  color: var(--JDS-SELECTOR-COLOR-TEXT-SELECTED, var(--GW-SELECTOR-SELECTED-COLOR));
+  background: var(--JDS-SELECTOR-COLOR-BACKGROUND-SELECTED, var(--GW-SELECTOR-SELECTED-BACKGROUND-COLOR));
+}
+.toggle .toggleButton[disabled][aria-disabled]:focus, .toggle .toggleButton:global(.disabled)[aria-disabled]:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT);
+}
+.toggle .toggleButton + .toggleButton {
+  border-left-style: none;
+}
+
+.content {
+  width: 100%;
+  display: inline-flex;
+}
+
+.rightIcon {
+  margin-left: var(--GW-SPACING-3);
+  pointer-events: none;
+}
+
+.leftIcon {
+  margin-right: var(--GW-SPACING-3);
+  pointer-events: none;
+}
+
+.icon-gw-error {
+  color: var(--GW-COLOR-ERROR);
+}
+
+.icon-gw-info {
+  color: var(--GW-COLOR-INFO);
+}
+
+.icon-gw-warning {
+  color: var(--GW-COLOR-WARNING);
+}
+
+.icon-gw-check-circle {
+  color: var(--GW-COLOR-SUCCESS);
+}
+
+.iconChecked {
+  color: var(--JDS-SELECTOR-COLOR-TEXT-SELECTED, var(--GW-SELECTOR-SELECTED-COLOR));
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/widgets/inputs/ToggleField/ToggleField.module.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACGE;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EAIA;EACA;;ACfF;EAUA;EAKE,YAPU;EDUR;EAIA;;AAGF;EAGE;EACA;;AAOF;EAEE;;AAGF;EAEE;;AAGF;EAEE;;AAGF;EACE;EACA;;ACrDJ;EAUA;EAKE,YAPU;;ADuDR;EACE;EACA;;AASF;EACE;EAIA;EAIA;;AAUA;EACE;;AAQN;EAEE;EACA;EACA;EACA;EAIA;;AAEA;EACE;EAIA;;ACtHN;EAUA;EAKE,YAPU;;AD0HZ;EACE;;;AAIJ;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;;;AAGF;EACE;;;AAGF;EACE;;;AAGF;EACE;;;AAGF;EACE%22,%22file%22:%22ToggleField.module.css%22%7D */

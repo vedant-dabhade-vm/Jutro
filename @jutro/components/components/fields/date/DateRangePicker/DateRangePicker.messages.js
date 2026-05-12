@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({chooseStartDate:{id:"jutro-components.fields.DatePicker.chooseStartDate",defaultMessage:"Choose Start Date"},chooseEndDate:{id:"jutro-components.fields.DatePicker.chooseEndDate",defaultMessage:"Choose End Date"}});

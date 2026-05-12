@@ -1,0 +1,58 @@
+{{#each this.coverages}}
+    const {{this.coverageName}}Data = entityData?.{{this.coverageName}};
+{{/each}}
+    
+{{#each this.coverages}}
+    {{#if this.hasRules}}
+    const {{this.coverageName}}Schema = get{{this.coverageName}}_CoverageSchema(disableNestedRules === true ? {
+        entityData: {{this.coverageName}}Data, 
+        disableNestedRules: true
+    }: {
+        entityData: {{this.coverageName}}Data,
+        job: {
+            data: props.job.data,
+            pathToEntity: `${props.job.pathToEntity}.{{this.coverageName}}`
+        },
+    });
+    {{else}}
+    const {{this.coverageName}}Schema = get{{this.coverageName}}_CoverageSchema({entityData: {{this.coverageName}}Data})
+    {{/if}}
+{{/each}}
+
+    const coverages = {
+{{#each this.coverages}}
+        {{this.coverageName}}: {{this.coverageName}}Schema,
+{{/each}}
+    }
+
+    const schemaWithCoverages = {
+    ...schema,
+    definitions: {
+        ...schema.definitions,
+{{#each this.coverages}}
+        {{this.coverageName}}_Coverage: {{this.coverageName}}Schema.schema,
+{{/each}}
+        }
+    }
+
+    const validate: ValidationFunction = () => validateFunction(
+        entityData{{#if this.isAnyRules}}, 
+        schemaWithCoverages, 
+        [
+            {{#each this.coverages}}
+                {{#if this.hasRules}}
+            '{{this.coverageName}}_Coverage',
+                {{/if}}
+            {{/each}}
+            {{#each this.referencesWithRules}}
+            '{{this}}',
+            {{/each}}
+        ]
+        {{/if}} 
+    );
+
+    return {
+        schema: applyLanguageToSchema(schemaWithCoverages, language),
+        coverages,
+        validate
+    }

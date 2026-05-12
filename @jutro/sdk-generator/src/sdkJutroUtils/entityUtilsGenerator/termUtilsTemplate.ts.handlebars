@@ -1,0 +1,95 @@
+import { Dispatch, SetStateAction, useMemo } from 'react';
+import type { DynamicSchemaError, JSONSchemaCoverage, JSONSchemaField, JSONSchemaTerm } from '@digitalsdk/internal';
+import { getTermErrors, isDisabled, getLabel, isReadOnly, isRequired, getTitle, getMaxLength, getMinLength } from '@jutro/sdk-internal';
+
+import type { {{ entityName }} } from '{{ entitySdkPath }}';
+
+{{#each entityTerms}}
+type Type_{{ termName }} = NonNullable<NonNullable<{{ ../entityName }}['terms']>['{{ termName }}']>;
+{{/each}}
+
+export type TermUtilsType = {
+    {{#each entityTerms}}
+    {{ termName }}: {
+        state?: Type_{{ termName }}['{{ valuePropField }}'];
+        setState: Dispatch<SetStateAction<Type_{{ termName }}['{{ valuePropField }}']>>;
+        errors: DynamicSchemaError[];
+        fieldSchema: JSONSchemaField;
+        termSchema: JSONSchemaTerm;
+        disabled: boolean;
+        label: string | undefined;
+        readOnly: boolean;
+        required: boolean;
+        title: string | undefined;
+        maxLength: number | undefined;
+        minLength: number | undefined;
+    };
+    {{/each}}
+}
+
+export const useTerms = ({
+    state,
+    setState,
+    entityErrors,
+    coverageSchema,
+}: {
+    state: {{ entityName }};
+    setState: Dispatch<SetStateAction<{{ entityName }}>>;
+    entityErrors: DynamicSchemaError[];
+    coverageSchema: JSONSchemaCoverage;
+}): TermUtilsType => {
+    const termsSchema = coverageSchema?.properties?.terms;
+
+    {{#each entityTerms}}
+    const {{ termName }}Schema = termsSchema?.properties?.{{ termName }} as JSONSchemaTerm;
+    const {{ termName }}ValuePropFieldSchema = {{ termName }}Schema?.properties?.{{ valuePropField }} as JSONSchemaField;
+    const {{ termName }}State = useMemo(() => state?.terms?.{{ termName }}?.{{ valuePropField }}, [state?.terms?.{{ termName }}?.{{ valuePropField }}]);
+    const {{ termName }}SetState = useMemo(() => (setFieldStateParam: SetStateAction<Type_{{ termName }}['{{ valuePropField }}']>) => {
+        setState(prevState => {
+            const value = typeof setFieldStateParam === 'function'
+                ? setFieldStateParam(prevState.terms?.{{ termName }}?.{{ valuePropField }})
+                : setFieldStateParam;
+            return {
+                ...prevState,
+                terms: {
+                    ...prevState.terms,
+                    {{ termName }}: {
+                        ...prevState.terms?.{{ termName }},
+                        {{ valuePropField }}: value,
+                    },
+                },
+            };
+        });
+    }, [setState]);
+    const {{ termName }}Errors = useMemo(() => getTermErrors('{{ valuePropField }}', '{{ termName }}', entityErrors), [entityErrors]);
+    const {{ termName }}Disabled = useMemo(() => isDisabled(termsSchema, '{{ termName }}'), [termsSchema]);
+    const {{ termName }}Required = useMemo(() => isRequired(termsSchema, '{{ termName }}'), [termsSchema]);
+    const {{ termName }}Label = useMemo(() => getLabel({{ termName }}Schema), [{{ termName }}Schema]);
+    const {{ termName }}Title = useMemo(() => getTitle({{ termName }}Schema), [{{ termName }}Schema]);
+    const {{ termName }}ReadOnly = useMemo(() => isReadOnly({{ termName }}ValuePropFieldSchema), [{{ termName }}ValuePropFieldSchema]);
+    const {{ termName }}MaxLength = useMemo(() => getMaxLength({{ termName }}ValuePropFieldSchema), [{{ termName }}ValuePropFieldSchema]);
+    const {{ termName }}MinLength = useMemo(() => getMinLength({{ termName }}ValuePropFieldSchema), [{{ termName }}ValuePropFieldSchema]);
+    const {{ termName }} = useMemo(() => ({
+        state: {{ termName }}State,
+        setState: {{ termName }}SetState,
+        errors: {{ termName }}Errors,
+        fieldSchema: {{ termName }}ValuePropFieldSchema,
+        termSchema: {{ termName }}Schema,
+        disabled: {{ termName }}Disabled,
+        required: {{ termName }}Required,
+        label: {{ termName }}Label,
+        title: {{ termName }}Title,
+        readOnly: {{ termName }}ReadOnly,
+        maxLength: {{ termName }}MaxLength,
+        minLength: {{ termName }}MinLength,
+    }),[{{ termName }}State, {{ termName }}SetState, {{ termName }}Errors, {{ termName }}ValuePropFieldSchema, {{ termName }}Schema, {{ termName }}Disabled, {{ termName }}Required, {{ termName }}Label, {{ termName }}Title, {{ termName }}ReadOnly, {{ termName }}MaxLength, {{ termName }}MinLength]);
+    
+    {{/each}}
+    const terms = useMemo(() => ({
+        {{#each entityTerms}}
+        {{ termName }},
+        {{/each}}
+    }),[{{#each entityTerms}}{{ termName }}{{#unless @last}}, {{/unless}}{{/each}}]);
+
+    return terms;
+};

@@ -1,0 +1,1 @@
+import{Wizard,WizardEditorConfig,WizardPage,WizardPageEditorConfig}from"./__editor__/Wizard.editor";export const EditorConfigurations={WizardPageEditorConfig:WizardPageEditorConfig,WizardEditorConfig:WizardEditorConfig};export{WizardPage,Wizard};

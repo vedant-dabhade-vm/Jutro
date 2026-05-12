@@ -1,0 +1,113 @@
+.select {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  overflow-x: hidden;
+  gap: var(--JDS-INPUT-FIELD-GAP-INTERNAL);
+  height: auto;
+  min-height: var(--JDS-INPUT-FIELD-HEIGHT-INTERNAL);
+}
+
+.input {
+  align-items: center;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  outline: none;
+  cursor: pointer;
+  font-family: var(--JDS-INPUT-FIELD-FONT-FAMILY, var(--JDS-FONT-LABEL-MEDIUM-FONT-FAMILY-INTERNAL));
+  font-size: var(--JDS-INPUT-FIELD-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE-INTERNAL));
+  font-weight: var(--JDS-INPUT-FIELD-FONT-WEIGHT, var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT-INTERNAL));
+  line-height: var(--JDS-INPUT-FIELD-LINE-HEIGHT, var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT-INTERNAL));
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR, var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT-INTERNAL));
+  text-decoration: var(--JDS-INPUT-FIELD-TEXT-DECORATION, var(--JDS-FONT-LABEL-MEDIUM-TEXT-DECORATION-INTERNAL));
+  text-transform: var(--JDS-INPUT-FIELD-TEXT-CASE, var(--JDS-FONT-LABEL-MEDIUM-TEXT-CASE-INTERNAL));
+  letter-spacing: var(--JDS-INPUT-FIELD-TEXT-LETTER-SPACING, var(--JDS-FONT-LABEL-MEDIUM-LETTER-SPACING-INTERNAL));
+}
+
+.inputReadOnly {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.placeholder {
+  color: var(--JDS-INPUT-FIELD-PLACEHOLDER-COLOR-TEXT-INTERNAL);
+  font-family: var(--JDS-INPUT-FIELD-PLACEHOLDER-FONT-FAMILY);
+  font-size: var(--JDS-INPUT-FIELD-PLACEHOLDER-FONT-SIZE);
+  font-weight: var(--JDS-INPUT-FIELD-PLACEHOLDER-FONT-WEIGHT);
+  line-height: var(--JDS-INPUT-FIELD-PLACEHOLDER-LINE-HEIGHT);
+  text-decoration: var(--JDS-INPUT-FIELD-PLACEHOLDER-TEXT-DECORATION);
+  text-transform: var(--JDS-INPUT-FIELD-PLACEHOLDER-TEXT-CASE);
+  letter-spacing: var(--JDS-INPUT-FIELD-PLACEHOLDER-TEXT-LETTER-SPACING);
+}
+
+.readOnly {
+  cursor: text;
+}
+
+.disabled {
+  cursor: not-allowed;
+}
+
+.icon {
+  transition: transform var(--JDS-DURATION-MODERATE-INTERNAL);
+  transform: rotate(0deg);
+}
+
+.iconOpen {
+  transform: rotate(180deg);
+}
+
+.inputContainer {
+  min-width: 0;
+  display: flex;
+}
+
+.valueContainer {
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Value(s) styles */
+.valueSingle {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  text-align: left;
+}
+
+.buttonHidden {
+  display: none;
+}
+
+.optionEmpty {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+
+.noResults {
+  color: var(--JDS-DROPDOWN-LIST-ITEM-PLACEHOLDER-COLOR-TEXT-INTERNAL);
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  height: var(--JDS-DROPDOWN-LIST-ITEM-HEIGHT-INTERNAL);
+}
+
+.a11yText {
+  border: 0;
+  clip: rect(1px, 1px, 1px, 1px);
+  height: 1px;
+  width: 1px;
+  position: absolute;
+  overflow: hidden;
+  padding: 0;
+  white-space: nowrap;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../src/components/fields/dropdowns/Dropdowns.module.scss%22,%22../../../../src/components/styles/granularityMixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAEA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EC8BA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;;;ADrDF;EACE;EACA;EACA;;;AAGF;EC+JE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;ADlKF;EACE;;;AAGF;EACE;;;AAGF;EACE;EACA;;;AAGF;EACE;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;EACA;;;AAGF;AAEA;EACE;EACA;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA%22,%22file%22:%22Dropdowns.module.css%22%7D */

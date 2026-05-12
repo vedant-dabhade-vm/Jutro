@@ -1,0 +1,25 @@
+{{#templateConfig}}
+{
+    "filename": "{{ upperFirst name }}/{{upperFirst name}}.tsx"
+}
+{{/templateConfig}}
+
+import React, { useContext } from 'react';
+import { TranslatorContext } from '@jutro/locale';
+
+import styles from './{{upperFirst name}}.module.scss';
+import messages from './{{upperFirst name}}.messages';
+
+type {{upperFirst name}}Props = {
+    title?: string;
+};
+
+export const {{upperFirst name}}: React.FC<{{upperFirst name}}Props> = ({ title }) => {
+    const translator = useContext(TranslatorContext);
+
+    return (
+        <div className={styles.{{~lowerFirst name~}}} title={title}>
+            {translator(messages.label)}
+        </div>
+    );
+};

@@ -1,0 +1,28 @@
+{
+    "extends": "../../tsconfig.json",
+    "compilerOptions": {
+        "noEmit": false,
+        "declaration": true,
+        "rootDir": ".",
+        "baseUrl": "./src",
+        "composite": true,
+        "outDir": "dist",
+        "tsBuildInfoFile": "dist/tsconfig.tsbuildinfo",
+        "noImplicitAny": false,
+        "resolveJsonModule": true,
+        "module": "NodeNext",
+        "target": "es6",
+        "esModuleInterop": true,
+        "moduleResolution": "Node"
+    },
+    "include": ["./src", "./**/*.json"],
+    "exclude": [
+        "**/__tests__/**",
+        "**/__stories__/**",
+        "**/*-test.*",
+        "**/*.stories.*",
+        "**/__mocks__/**",
+        "**/__local_mocks__/**",
+        "**/dist/**"
+    ]
+}

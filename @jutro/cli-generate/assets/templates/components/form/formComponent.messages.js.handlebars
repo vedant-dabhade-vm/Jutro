@@ -1,0 +1,27 @@
+{{#templateConfig}}
+{
+    "filename": "{{ upperFirst name }}/{{upperFirst name}}.messages.ts"
+}
+{{/templateConfig}}
+
+import { defineMessages } from 'react-intl';
+
+export default defineMessages({
+    genericSuccessMessage: {
+        id: 'jutro-app.components.{{ upperFirst name }}.genericSuccessMessage',
+        defaultMessage: 'Good news 😊',
+    },
+    genericErrorMessage: {
+        id: 'jutro-app.components.{{ upperFirst name }}.genericErrorMessage',
+        defaultMessage: 'Bad news 😥',
+    },
+    formSavedSuccessfully: {
+        id: 'jutro-app.components.{{ upperFirst name }}.formSavedSuccessfully',
+        defaultMessage:
+            'You did a good job filling this form and it has been saved!',
+    },
+    formValidationError: {
+        id: 'jutro-app.components.{{ upperFirst name }}.formValidationError',
+        defaultMessage: 'Some form fields have errors, please fix them.',
+    },
+});

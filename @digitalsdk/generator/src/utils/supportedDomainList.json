@@ -1,0 +1,13 @@
+{
+    "PC": [
+        "account",
+        "policy",
+        "job",
+        "productdefinition",
+        "common",
+        "composite"
+    ],
+    "CC": ["claim", "common", "composite"],
+    "BC": ["billing", "common", "composite"],
+    "CM": ["contact", "common"]
+}

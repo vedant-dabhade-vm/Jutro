@@ -1,0 +1,109 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.floorPlan {
+  min-height: 100vh;
+  display: grid;
+  grid-template: auto auto minmax(0, 1fr) auto/auto;
+  grid-template-areas: "header" "subheader" "content" "footer";
+  grid-gap: 0;
+}
+.floorPlan.scrollContent {
+  height: 100vh;
+  overflow: hidden;
+}
+.floorPlan.scrollContent .mainContent {
+  overflow-y: auto;
+}
+
+.header {
+  grid-area: header;
+  color: var(--JDS-HEADER-COLOR-TEXT, var(--GW-HEADER-COLOR));
+}
+
+.subHeader {
+  grid-area: subheader;
+  z-index: var(--GW-Z-INDEX-2);
+}
+
+.leftSide {
+  grid-area: nav;
+  background-color: var(--GW-BACKGROUND-COLOR);
+  z-index: var(--GW-Z-INDEX-1);
+}
+
+.mainContent {
+  grid-area: main;
+  display: grid;
+  align-content: flex-start;
+  grid-template-columns: minmax(0, 1fr);
+}
+.mainContent:focus {
+  outline: none;
+}
+
+.canvas {
+  padding: 0;
+}
+
+.content {
+  grid-area: content;
+  display: grid;
+  grid-template: auto/auto minmax(0, 1fr) auto;
+  grid-template-areas: "nav main side";
+  grid-gap: 0;
+}
+
+.default {
+  padding: var(--GW-LAYOUT-5) calc(var(--GW-LAYOUT-4) * 7);
+}
+.default.leftNav, .default.rightNav {
+  padding: var(--GW-LAYOUT-5) var(--GW-LAYOUT-6);
+}
+@media (max-width: 768px) {
+  .default {
+    padding: var(--GW-LAYOUT-5) var(--GW-LAYOUT-2);
+  }
+}
+
+.center {
+  padding: var(--GW-LAYOUT-5) 0;
+  grid-template-columns: var(--JDS-LAYOUT-PAGE-CONTENT-AREA-MAX-WIDTH, var(--GW-CONTENT-MAX-WIDTH));
+  justify-content: center;
+}
+@media (max-width: 768px) {
+  .center {
+    padding: var(--GW-LAYOUT-5) var(--GW-LAYOUT-2);
+    grid-template-columns: auto 1fr auto;
+  }
+}
+
+.rightSide {
+  grid-area: side;
+  background-color: var(--GW-BACKGROUND-COLOR);
+  display: grid;
+  grid-gap: var(--GW-SPACING-4);
+  justify-items: end;
+  z-index: var(--GW-Z-INDEX-1);
+}
+
+.footer {
+  grid-area: footer;
+  padding: var(--GW-SPACING-4) var(--GW-SPACING-6);
+  font-size: var(--GW-FONT-SIZE-BODY);
+  color: var(--GW-FOOTER-COLOR);
+  background-color: var(--GW-FOOTER-BACKGROUND-COLOR);
+  z-index: var(--GW-Z-INDEX-2);
+}
+@media (max-width: 1024px) {
+  .footer {
+    padding: var(--GW-SPACING-4) var(--GW-SPACING-5);
+  }
+}
+@media (max-width: 580px) {
+  .footer {
+    padding: var(--GW-SPACING-4) var(--GW-SPACING-3);
+  }
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../src/AppFloorPlan.module.scss%22,%22../../../node_modules/@jutro/theme/assets/sass/mixins/breakpoints-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;EACA;EACA;EACA,qBACE;EAIF;;AAEA;EACE;EACA;;AAEA;EACE;;;AAKN;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA;;AAEA;EACE;;;AAIJ;EACE;;;AAGF;EACE;EACA;EACA;EACA;EACA;;;AAGF;EACE;;AAEA;EAEE;;ACrBA;EDgBJ;IASI;;;;AAIJ;EACE;EACA;EAIA;;ACnCE;ED6BJ;IASI;IACA;;;;AAIJ;EACE;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;;AC1DE;EDoDJ;IASI;;;AC7DA;EDoDJ;IAaI%22,%22file%22:%22AppFloorPlan.module.css%22%7D */

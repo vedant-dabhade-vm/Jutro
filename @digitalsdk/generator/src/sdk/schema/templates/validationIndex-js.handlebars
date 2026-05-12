@@ -1,0 +1,25 @@
+/* eslint-disable */
+import { validateDynamicSchemas, formatValidationErrors } from '@digitalsdk/internal';
+import {
+{{#each schemaNames}}
+    {{this}} as Validate{{this}},
+{{/each}}
+} from './validationFunctions';
+
+{{#each schemaNames}}
+export const {{this}} = (data, schema, referencedSchemasWithRules) => {    
+    const baseSchemaValid = Validate{{this}}(data);
+    const baseSchemaErrors = Validate{{this}}.errors;
+
+    const { isValid: ruleSchemaValid, errors: ruleSchemaErrors } = schema ? validateDynamicSchemas( data, schema, referencedSchemasWithRules ) : { isValid: true, errors: [] };
+
+    const isValid = baseSchemaValid && ruleSchemaValid;
+    
+    const errors = formatValidationErrors([
+        ...(baseSchemaErrors ?? []),
+        ...(ruleSchemaErrors ?? [])
+    ]);
+    
+    return { isValid, errors }
+};
+{{/each}}

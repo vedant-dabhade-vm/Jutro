@@ -1,0 +1,1 @@
+import{useEffect,useRef}from"react";export const useForwardRef=(ref,initialValue)=>{const targetRef=useRef(initialValue);return useEffect((()=>{ref&&("function"==typeof ref?ref(targetRef.current):ref.current=targetRef.current)}),[ref]),targetRef};

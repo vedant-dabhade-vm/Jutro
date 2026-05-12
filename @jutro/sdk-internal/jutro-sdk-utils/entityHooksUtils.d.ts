@@ -1,0 +1,11 @@
+import { DynamicSchemaError, JSONSchemaField, JSONSchemaTerm, JSONSchemaWithFields, JSONSchemaWithTerms } from '@digitalsdk/internal';
+export declare const isRequired: (rootSchema: JSONSchemaWithFields | JSONSchemaWithTerms | undefined, propertyKey: string) => boolean;
+export declare const getLabel: (fieldSchema: JSONSchemaField | JSONSchemaTerm | undefined) => string | undefined;
+export declare const getTitle: (fieldSchema: JSONSchemaField | JSONSchemaTerm | undefined) => string | undefined;
+export declare const getMaxLength: (fieldSchema: JSONSchemaField | undefined) => number | undefined;
+export declare const getMinLength: (fieldSchema: JSONSchemaField | undefined) => number | undefined;
+export declare const isReadOnly: (fieldSchema: JSONSchemaField | undefined) => boolean;
+export declare const isDisabled: (rootSchema: JSONSchemaWithFields | JSONSchemaWithTerms | undefined, propertyKey: string) => boolean;
+export declare const getFieldErrors: (fieldName: string, errors?: DynamicSchemaError[]) => DynamicSchemaError[];
+export declare const getTermErrors: (valuePropertyField: string, termName: string, errors?: DynamicSchemaError[]) => DynamicSchemaError[];
+export declare const getScheduledItemPropertyErrors: (valuePropertyField: string, propertyName: string, errors?: DynamicSchemaError[]) => DynamicSchemaError[];

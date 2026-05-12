@@ -1,0 +1,1 @@
+export const getMonthName=(language,month,format)=>{const formatter=new Intl.DateTimeFormat(language,{month:format,timeZone:"UTC"}),date=new Date(2017,month,0);return formatter.format(date)};

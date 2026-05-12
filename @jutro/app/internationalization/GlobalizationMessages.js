@@ -1,0 +1,1 @@
+import React from"react";import{useLanguage}from"@jutro/locale";import{MessagesLoader}from"./MessagesLoader";export const GlobalizationMessages=_ref=>{let loaders=_ref.loaders,onLoad=_ref.onLoad;const language=useLanguage().language;return React.createElement(MessagesLoader,{loaders:loaders,onLoad:onLoad,language:language})};

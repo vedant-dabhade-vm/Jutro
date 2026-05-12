@@ -1,0 +1,10 @@
+{{!-- {{Common js docs partial found in templates/common/jsDocs-partial.ts.handlebars}} --}}
+{{> jsDocsPartial }}
+{{!-- {{Common method partial found in templates/common/method-partial.ts.handlebars}} --}}
+{{> methodPartial }} {
+        const { backendUrl, restService } = getSdkConfig();
+        const apiBaseUrl = getApiBaseUrl(backendUrl);
+        const deleteUrl = `${apiBaseUrl}{{methodUrl}}`;
+        
+        return apiDelete(restService, deleteUrl, {{#if optsParams}}opts{{else}}undefined{{/if}}, restService.anonymousTokenStorage?.getAccessToken());
+    }

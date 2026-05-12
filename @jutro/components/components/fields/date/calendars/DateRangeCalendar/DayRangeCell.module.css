@@ -1,0 +1,21 @@
+.range {
+  background-color: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-RANGE-COLOR-BACKGROUND-SELECTED-INTERNAL);
+  border-radius: var(--JDS-DATE-PICKER-CALENDAR-DAY-RANGE-BORDER-RADIUS-INTERNAL);
+  font-weight: var(--JDS-FONT-LABEL-MEDIUM-STRONG-FONT-WEIGHT-INTERNAL);
+}
+.range:hover {
+  background-color: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-RANGE-COLOR-BACKGROUND-SELECTED-HOVER-INTERNAL);
+}
+.range:active {
+  background-color: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-RANGE-COLOR-BACKGROUND-SELECTED-ACTIVE-INTERNAL);
+}
+
+.rangeStart {
+  border-radius: var(--JDS-DATE-PICKER-CALENDAR-DAY-RANGE-START-BORDER-RADIUS-INTERNAL);
+}
+
+.rangeEnd {
+  border-radius: var(--JDS-DATE-PICKER-CALENDAR-DAY-RANGE-END-BORDER-RADIUS-INTERNAL);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../src/components/fields/date/calendars/DateRangeCalendar/DayRangeCell.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EAGA;EAGA;;AAEA;EACE;;AAKF;EACE;;;AAMJ;EACE;;;AAKF;EACE%22,%22file%22:%22DayRangeCell.module.css%22%7D */

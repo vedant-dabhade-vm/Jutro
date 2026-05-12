@@ -1,0 +1,23 @@
+/* eslint-disable @typescript-eslint/no-non-null-assertion */
+/* eslint-disable camelcase */
+import type { {{schemaTsType}} } from '@digitalsdk/internal';
+{{#if refs.length}}
+   {{#each refs}}
+import { 
+    {{this.name}}Schema,
+} from {{#if this.isEditionSchema}}'./{{this.name}}'{{else}}'../../../../../schemas/{{this.name}}'{{/if}};
+  {{/each}}
+{{/if}}
+
+export const {{key}}Schema = {{{json definition}}} as {{schemaTsType}};
+
+export const {{key}} = {
+    ...{{key}}Schema,
+    {{#if refs.length}}
+    definitions: {
+        {{#each refs}}
+        {{this.referenceName}}: {{this.name}}Schema,
+        {{/each}}
+    }
+    {{/if}}
+}

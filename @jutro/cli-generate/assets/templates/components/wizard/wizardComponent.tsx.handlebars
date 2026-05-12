@@ -1,0 +1,83 @@
+{{#templateConfig}}
+{
+    "filename": "{{upperFirst name}}/{{upperFirst name}}.tsx"
+}
+{{/templateConfig}}
+
+import { Wizard } from '@jutro/wizard-next';
+import React, { useCallback, useState, useMemo } from 'react';
+import { withRouter } from 'react-router-dom';
+import uiMetadata from './{{upperFirst name}}.metadata.json5';
+import { {{upperFirst name}}Context } from './{{upperFirst name}}Context';
+import { {{upperFirst name}}Page } from './{{upperFirst name}}Page';
+import styles from './{{upperFirst name}}.module.scss';
+
+type {{upperFirst name}}Props = {
+    match?: {
+        path: string;
+        url: string;
+    };
+    location?: {
+        key?: string;
+        hash: string;
+        pathname: string;
+        search: string;
+        state: unknown;
+    };
+};
+
+const {{upperFirst name}}Internal = ({
+    match,
+    location,
+}: {{upperFirst name}}Props): JSX.Element => {
+    const [formData, setFormData] = useState({});
+    const [valid, setValid] = useState(false);
+
+    // @ts-ignore-next-line
+    const { flow, wizardProps } = uiMetadata['key.{{toLower name}}.wizard'];
+    const steps = flow.map((step: string) => uiMetadata[step]);
+
+    const localComponentMap = {
+        {{upperFirst name}}Page,
+    };
+
+    const onValidationChange = useCallback(
+        isValid => {
+            setValid(isValid);
+        },
+        [setValid]
+    );
+
+    const callbackMap = {
+        // eslint-disable-next-line no-console
+        onCancelWizard: () => console.log('canceling'),
+        onStartWizard: ({ message }: { message: string }) =>
+            // eslint-disable-next-line no-console
+            console.log(message),
+        onFinishWizard: ({ message }: { message: string }) =>
+            // eslint-disable-next-line no-console
+            console.log(message),
+    };
+
+    const contextValue = useMemo(
+        () => ({ formData, setFormData, valid, onValidationChange }),
+        [formData, onValidationChange, valid]
+    );
+
+    return (
+        <{{upperFirst name}}Context.Provider value={contextValue}>
+            <Wizard
+                baseRoute={match?.path}
+                basePath={match?.url}
+                callbackMap={callbackMap}
+                className={styles.wizard}
+                componentMap={localComponentMap}
+                location={location}
+                steps={steps}
+                {...wizardProps}
+            />
+        </{{upperFirst name}}Context.Provider>
+    );
+};
+
+export const {{upperFirst name}} = withRouter({{upperFirst name}}Internal);

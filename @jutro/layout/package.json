@@ -1,0 +1,29 @@
+{
+  "name": "@jutro/layout",
+  "description": "Provides layout support for React",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@jutro/logger": "10.10.10",
+    "@jutro/platform": "10.10.10",
+    "@jutro/prop-types": "10.10.10",
+    "@jutro/theme": "10.10.10",
+    "classnames": "2.5.1",
+    "lodash": "4.17.21",
+    "prop-types": "15.8.1",
+    "units-css": "0.4.0"
+  },
+  "peerDependencies": {
+    "core-js": "3.39.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-intl": "6.8.6"
+  },
+  "sideEffects": false,
+  "engines": {},
+  "module": "./index.js"
+}

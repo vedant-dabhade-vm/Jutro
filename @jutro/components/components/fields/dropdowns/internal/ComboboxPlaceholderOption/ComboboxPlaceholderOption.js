@@ -1,0 +1,1 @@
+import React from"react";import{ComboboxGenericOption}from"../../../internal/dropdowns/ComboboxGeneric/ComboboxGenericOption";export const ComboboxPlaceholderOption=_ref=>{let placeholder=_ref.placeholder;return React.createElement(ComboboxGenericOption,{value:null},placeholder)};

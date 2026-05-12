@@ -1,0 +1,1 @@
+import{publish}from"@jutro/events";import{eventTopicMap}from"../common";import{REQUEST_HANDLER_TYPE}from"../HttpRequestBuilder";export const analyticsHandler={[REQUEST_HANDLER_TYPE.TRACE]:(event,payload)=>{publish(eventTopicMap[event],payload)}};

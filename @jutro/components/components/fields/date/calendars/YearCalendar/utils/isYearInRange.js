@@ -1,0 +1,1 @@
+import{isYearAfter}from"../../../internal/utils/isDateAfter";import{isYearBefore}from"../../../internal/utils/isDateBefore";import{isJutroYear}from"../../../internal/utils/typeGuards";export const isYearInRange=(year,minYear,maxYear)=>!!isJutroYear(year)&&(!isYearBefore(year,minYear)&&!isYearAfter(year,maxYear));

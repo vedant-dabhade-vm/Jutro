@@ -1,0 +1,10 @@
+{{!-- {{Common js docs partial found in templates/common/jsDocs.ts.handlebars}} --}}
+{{> jsDocsPartial }}
+{{!-- {{Common method partial found in templates/common/method.ts.handlebars}} --}}
+{{> methodPartial }} {
+        const { backendUrl, restService } = getSdkConfig();
+        const apiBaseUrl = getApiBaseUrl(backendUrl);
+        const getListUrl = `${apiBaseUrl}{{methodUrl}}`;
+        
+        return apiGetList<{{responseInfo.type}}>(restService, getListUrl, opts, unwrapper, restService.anonymousTokenStorage?.getAccessToken());
+    }

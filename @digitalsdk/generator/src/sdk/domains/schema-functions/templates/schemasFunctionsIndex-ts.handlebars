@@ -1,0 +1,203 @@
+/* eslint-disable camelcase */
+import type { 
+    ValidationFunction,
+{{#each customSchemaTypes}}
+    {{this}}, 
+{{/each}}
+{{#if isAnyRules}}
+    {{#if isAnyProductSchemas}}
+    JobState
+    {{/if}} 
+{{/if}} 
+} from '@digitalsdk/internal'
+{{#if isAnyProductSchemas}}
+import { getEditionCodeForLine{{#if isMultiProductSchemas}}, getProductCodeForLine{{/if}} } from '../../sdkConfig';
+import type { 
+    JobLines
+} from '../../JobLines'
+{{/if}} 
+import { getSdkConfig } from '../../sdkConfig';
+{{#if isAnyRules}}
+import { applyRules } from '@digitalsdk/internal';
+{{/if}} 
+import { applyLanguageToSchema } from '@digitalsdk/internal';
+
+import { 
+{{#each definitions}}
+{{#if this.products.[0]}}
+  {{this.schemaName}} as {{this.products.[0]}}_{{this.schemaName}}_Schema,
+    {{else}}
+  {{this.schemaName}} as {{this.schemaName}}_Schema,
+{{/if}}
+{{/each}}
+} from "../../schema/schemas";
+
+import {
+{{#each definitions}}
+{{#if this.products.[0]}}
+  {{this.schemaName}} as Validate{{this.products.[0]}}_{{this.schemaName}}_Schema,
+  {{else}}
+  {{this.schemaName}} as Validate{{this.schemaName}}_Schema,
+{{/if}}
+{{/each}}
+} from "../../schema/validation"
+
+{{#each definitions}}
+{{#if this.editions.length}}
+    {{#each editions}}
+import { {{../schemaName}} as {{this.product}}_{{../schemaName}}_{{this.editionName}}_Schema } from "../../schema/products/{{this.product}}/{{this.editionName}}/schema/schemas/";
+    {{/each}}
+{{/if}}
+{{/each}}
+
+{{#each definitions}}
+{{#if this.editions.length}}
+    {{#each editions}}
+import { {{../schemaName}} as Validate{{this.product}}_{{../schemaName}}_{{this.editionName}}_Schema } from "../../schema/products/{{this.product}}/{{this.editionName}}/schema/validation";
+    {{/each}}
+{{/if}}
+{{/each}}
+
+{{#if typeNames.length}}
+import { 
+{{#each typeNames}}
+  {{this}},
+{{/each}}
+} from "../types";
+{{/if}}
+
+{{#each definitions}}
+
+ /**
+ * @param props
+{{#if this.isProductSchema}}
+    {{#if this.isAnyRules}}
+ * @param { {{this.typeName}} } props.entityData Optional. entityData is used by the returned validation function. entityData will also be used to evaluate dynamic rules (if not provided then job will be used to retrieve the data for simple dynamic rules).
+ * @param props.job
+ * @param {JobLines} job.data Optional object containing the entire job graph. If not provided then complex dynamic rules will not be processed
+ * @param {String} job.pathToEntity Optional string which provides a path from the root of the jobState to the data which matches the schema. Used to traverse jobState when applying complex dynamic rules
+    {{/if}}
+{{else}}
+    {{#if this.isAnyRules}}
+ * @param { {{this.typeName}} } props.entityData Optional. entityData is used by the returned validation function. entityData will also be used to evaluate dynamic rules.
+    {{else}}
+ * @param { {{this.typeName}} } props.entityData Optional. entityData is used by the returned validation function.
+     {{/if}}
+{{/if}}
+ * @return {schema: {{this.schemaTsType~}} } a schema with dynamic rules pre-applied
+ * @return {validate: ValidationFunction } a function that can be used to validate the entityData or job graph passed to the schema function
+ */
+export const get{{this.schemaName}}Schema = (props: 
+{{#if this.isProductSchema}}
+    {{#if this.isAnyRules}}
+        | {
+        {{#if this.coverages.length}}
+              entityData?: {
+                [coverageName: string]: Coverage;
+              };
+        {{else}}
+              entityData?: {{this.typeName}};
+        {{/if}}
+              disableNestedRules: true;
+          }
+        | {
+        {{#if this.coverages.length}}
+              entityData?: {
+                [coverageName: string]: Coverage;
+              };
+        {{else}}
+              entityData?: {{this.typeName}};
+        {{/if}}
+              job: {
+                  data: JobLines;
+                  pathToEntity: string;
+              };
+              disableNestedRules?: false;
+          }
+    {{else~}}
+          { 
+        {{#if this.coverages.length}}
+              entityData?: {
+                [coverageName: string]: Coverage;
+              };
+        {{else}}
+              entityData?: {{this.typeName}};
+        {{/if}}
+          }
+    {{/if~}}
+{{else~}}
+{ 
+    entityData?: {{this.typeName}};
+}
+{{/if~}}
+
+): { 
+    schema: {{this.schemaTsType}},
+    validate: ValidationFunction
+{{#if this.coverages.length}}
+    coverages: {
+        {{#each this.coverages}}
+        {{this.coverageName}} : {schema: JSONSchemaCoverage, validate: ValidationFunction},
+        {{/each}}
+    }
+{{/if}}
+} => {
+{{#if this.isProductSchema}}
+    {{#if this.isAnyRules}}
+    const { entityData, disableNestedRules } = props; 
+    {{else}}
+    const { entityData } = props; 
+    {{/if}}
+    const edition = getEditionCodeForLine('{{this.lineName}}');
+    {{#if (gt this.products.length 1)}}
+    const product = getProductCodeForLine('{{this.lineName}}');
+    {{/if}}
+{{else}}
+    const { entityData } = props; 
+{{/if}}
+{{#if this.isProductSchema}} 
+    {{#if (or this.baseSchemaHasRules this.editionsHaveRules) }}
+    const jobState = disableNestedRules === true ? undefined : props.job.data as JobState;
+    const pathToData = disableNestedRules === true ? undefined : props.job.pathToEntity;
+    {{/if}}
+{{/if}}
+{{#if this.isProductSchema}}
+    let schema: {{this.schemaTsType}};
+    let validateFunction: any;
+{{#if (gt this.products.length 1)}}
+    if(!product) {
+        {{> editionSwitch this}}
+
+    } else {
+        {{> editionMultiProductSwitch this}}
+    }
+{{else}}
+    {{> editionSwitch this}}
+{{/if}}
+
+    {{#unless this.coverages.length}}
+    const validate: ValidationFunction = () => validateFunction(entityData{{#if this.isAnyRules}}, schema, [{{#each this.referencesWithRules}}'{{this}}',{{/each}}]{{/if}});
+    {{/unless}}
+{{else if this.baseSchemaHasRules}}
+    const schema = applyRules({ schema: {{#if this.product}}{{this.products.[0]}}_{{this.schemaName}}{{else}}{{this.schemaName}}{{/if}}_Schema, data: entityData, referencedSchemasWithRules: [{{#each this.referencesWithRules}}'{{this}}',{{/each}}] }) as {{schemaTsType}};
+
+    const validate: ValidationFunction = () => Validate{{#if this.product}}{{this.products.[0]}}_{{this.schemaName}}{{else}}{{this.schemaName}}{{/if}}_Schema(entityData, schema, [{{#each this.referencesWithRules}}'{{this}}',{{/each}}]);
+{{else}}
+    const schema = {{#if this.product}}{{this.products.[0]}}_{{this.schemaName}}{{else}}{{this.schemaName}}{{/if}}_Schema;
+
+    const validate: ValidationFunction = () => Validate{{#if this.product}}_{{this.schemaName}}{{this.products.[0]}}{{else}}{{this.schemaName}}{{/if}}_Schema(entityData);
+{{/if}}
+
+    const {language} = getSdkConfig();
+
+{{#if this.coverages.length}}
+    {{> coverageGroup this}}
+{{else}}
+    
+    return {
+        schema: applyLanguageToSchema(schema, language) as {{this.schemaTsType}},
+        validate
+    };
+{{/if}}
+};
+{{/each}}

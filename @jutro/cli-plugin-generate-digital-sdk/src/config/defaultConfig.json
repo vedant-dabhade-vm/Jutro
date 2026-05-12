@@ -1,0 +1,10 @@
+{
+  "generators": [
+    {
+      "name": "PcSdk",
+      "disableSchemaGeneration": false,
+      "target": "PC",
+      "targetUrl": ""
+    }
+  ]
+}

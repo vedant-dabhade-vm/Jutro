@@ -1,0 +1,17 @@
+import { initSdk } from './sdkConfig'
+import { Target } from '@digitalsdk/internal';
+import type { InitSdkParamObjectJutro } from '@jutro/sdk-internal';
+import { getInitSdkParamObject } from '@jutro/sdk-internal';
+
+export const initSdkJutro = (initSdkParamObjectJutro?: InitSdkParamObjectJutro {{#if @root.defaultLanguage}} & { language?:  string | null } {{/if}}): void => {
+    const initSdkParamObject = getInitSdkParamObject({
+        backendTarget: Target.{{target}},
+        initSdkParamObjectJutro
+    });
+
+    {{#if @root.defaultLanguage}}
+    initSdk({...initSdkParamObject, language: initSdkParamObjectJutro?.language});
+    {{else}}
+    initSdk(initSdkParamObject);
+    {{/if}}
+};

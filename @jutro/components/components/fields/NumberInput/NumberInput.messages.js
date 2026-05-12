@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({increment:{id:"jutro-components.fields.NumberInput.increment",defaultMessage:"Increment value"},decrement:{id:"jutro-components.fields.NumberInput.decrement",defaultMessage:"Decrement value"}});

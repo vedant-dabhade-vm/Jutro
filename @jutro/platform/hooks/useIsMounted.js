@@ -1,0 +1,1 @@
+import{useEffect,useRef}from"react";export const useIsMounted=()=>{const isMountedRef=useRef(!1);return useEffect((()=>(isMountedRef.current=!0,()=>{isMountedRef.current=!1})),[]),isMountedRef};

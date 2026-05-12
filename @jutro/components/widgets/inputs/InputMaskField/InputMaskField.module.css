@@ -1,0 +1,26 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.inputMask:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT);
+  border-color: var(--JDS-COLOR-BORDER-FOCUS, var(--GW-FIELD-COMPONENT-BORDER-COLOR-FOCUS));
+}
+.inputMask:global(.invalid) {
+  border-color: var(--GW-COLOR-ERROR);
+  color: var(--GW-COLOR-ERROR);
+}
+.inputMask:global(.warning) {
+  color: var(--GW-COLOR-WARNING);
+  border-color: var(--GW-COLOR-WARNING);
+}
+
+.empty, .empty:global(.invalid) {
+  color: var(--GW-FIELD-COMPONENT-COLOR-EMPTY);
+}
+
+.labpreviewBorder {
+  border: 2px solid var(--GW-COLOR-ERROR);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22,%22../../../../src/widgets/inputs/InputMaskField/InputMaskField.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEE;EAUA;EAKE,YAPU;ECNV;;AAMF;EACE;EACA;;AAGF;EACE;EACA;;;AAKF;EAEE;;;AAIJ;EACE%22,%22file%22:%22InputMaskField.module.css%22%7D */

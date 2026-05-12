@@ -1,0 +1,137 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.switch {
+  position: relative;
+  align-items: center;
+  display: flex;
+}
+.switch .switchIcon {
+  position: relative;
+  height: var(--JDS-SWITCH-HEIGHT, var(--GW-SWITCH-FIELD-HEIGHT));
+  width: var(--JDS-SWITCH-WIDTH, var(--GW-SWITCH-FIELD-WIDTH));
+  border-radius: var(--GW-BORDER-RADIUS-FULL);
+  line-height: var(--JDS-SWITCH-HEIGHT, var(--GW-SWITCH-FIELD-HEIGHT));
+  display: inline-block;
+  cursor: pointer;
+  outline: none;
+  user-select: none;
+  vertical-align: top;
+  text-indent: calc(var(--JDS-SWITCH-WIDTH, var(--GW-SWITCH-FIELD-WIDTH)) + var(--GW-SPACING-3));
+  flex-shrink: 1;
+}
+.switch .switchIcon::before, .switch .switchIcon::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  display: block;
+  width: var(--JDS-SWITCH-WIDTH, var(--GW-SWITCH-FIELD-WIDTH));
+  border-radius: var(--GW-BORDER-RADIUS-FULL);
+}
+.switch .switchIcon::before {
+  right: 0;
+  background-color: var(--JDS-SWITCH-TRACK-COLOR-BACKGROUND-OFF, var(--GW-SWITCH-FIELD-BACKGROUND-COLOR));
+  transition: var(--GW-ANIMATION-DURATION) all;
+}
+.switch .switchIcon::after {
+  top: var(--GW-BORDER-WIDTH);
+  left: var(--GW-BORDER-WIDTH);
+  width: calc(var(--JDS-SWITCH-HEIGHT, var(--GW-SWITCH-FIELD-HEIGHT)) - 2 * var(--GW-BORDER-WIDTH));
+  height: calc(var(--JDS-SWITCH-HEIGHT, var(--GW-SWITCH-FIELD-HEIGHT)) - 2 * var(--GW-BORDER-WIDTH));
+  background-color: var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND, var(--GW-SWITCH-FIELD-THUMB-COLOR));
+  transition: var(--GW-ANIMATION-DURATION) margin;
+}
+.switch .switchIcon:hover::before {
+  background-color: var(--JDS-SWITCH-TRACK-COLOR-BACKGROUND-OFF-HOVER, var(--GW-SWITCH-FIELD-BACKGROUND-COLOR-HOVER));
+}
+.switch input {
+  border: 0;
+  clip-path: inset(100%);
+  clip: rect(1px, 1px, 1px, 1px);
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+}
+.switch input:checked + .switchIcon::before {
+  background-color: var(--JDS-SWITCH-TRACK-COLOR-BACKGROUND-ON, var(--GW-SWITCH-FIELD-BACKGROUND-COLOR-CHECKED));
+}
+.switch input:checked:hover + .switchIcon::before, .switch input:checked + .switchIcon:hover::before {
+  background-color: var(--JDS-SWITCH-TRACK-COLOR-BACKGROUND-ON-HOVER, var(--GW-SWITCH-FIELD-BACKGROUND-COLOR-HOVER-CHECKED));
+}
+.switch input:checked + .switchIcon::after {
+  margin-left: calc(var(--JDS-SWITCH-WIDTH, var(--GW-SWITCH-FIELD-WIDTH)) - var(--JDS-SWITCH-HEIGHT, var(--GW-SWITCH-FIELD-HEIGHT)));
+}
+.switch input:focus + .switchIcon {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT);
+}
+.switch input:global([aria-disabled="true"]) + .switchIcon, .switch input:disabled + .switchIcon {
+  opacity: var(--GW-OPACITY-DISABLED);
+  cursor: not-allowed;
+}
+
+.labelSection {
+  flex: 1 1 0;
+  text-align: right;
+  margin-right: var(--GW-SPACING-2);
+}
+.labelSection label {
+  margin-right: 0;
+}
+
+.controlSection {
+  flex: 2 2 0;
+}
+
+.switch.fullWidth {
+  justify-content: space-between;
+}
+.switch.fullWidth .labelSection {
+  flex: 1;
+  text-align: left;
+}
+.switch.fullWidth .controlSection {
+  flex: 0;
+}
+
+.label {
+  padding-top: 0;
+  margin-bottom: 0;
+}
+
+.switchElementWrapper {
+  padding-left: var(--GW-SPACING-2);
+  display: inline-block;
+}
+
+/* Switch next to switch */
+.switch + .switch {
+  margin-left: var(--GW-LAYOUT-4);
+}
+
+.detailVisible {
+  padding-top: var(--GW-SPACING-4);
+}
+
+.readOnly {
+  margin-left: var(--GW-SPACING-4);
+  flex-shrink: 100;
+  font-weight: var(--GW-FONT-WEIGHT-REGULAR);
+}
+
+.inputLabel {
+  flex: 2 2 0;
+}
+
+.switchLabelTop {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/widgets/inputs/SwitchField/SwitchField.module.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;EACA;EACA;;AAEA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EAIA;;AAEA;EAEE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAGF;EACE;EACA;EAIA;;AAGF;EACE;EACA;EACA;EAIA;EAIA;EAIA;;AAGF;EACE;;AAOJ;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;;AAMF;EAEE;;AAMF;EACE;;AAQF;EC/FF;EAKE,YAPU;;ADqGV;EAEE;EACA;;;AAKN;EACE;EACA;EACA;;AAEA;EACE;;;AAIJ;EACE;;;AAGF;EACE;;AAEA;EACE;EACA;;AAGF;EACE;;;AAIJ;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;AACA;EACE;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;EACA%22,%22file%22:%22SwitchField.module.css%22%7D */

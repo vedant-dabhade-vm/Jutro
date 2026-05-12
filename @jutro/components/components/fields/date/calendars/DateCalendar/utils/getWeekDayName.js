@@ -1,0 +1,1 @@
+import{convertToNativeDate}from"../../../internal/utils/convertToNativeDate";export const getWeekDayName=(language,date)=>new Intl.DateTimeFormat(language,{weekday:"long"}).format(convertToNativeDate(date));

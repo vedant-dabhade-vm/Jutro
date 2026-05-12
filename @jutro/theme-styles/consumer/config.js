@@ -1,0 +1,1 @@
+import{consumerComponents}from"./components-vars";import{consumerFloorplans}from"./floorplans-vars";import{consumerSpacing}from"./spacing-vars";import{consumerTypography}from"./typography-vars";export const consumerThemeConfig={name:"Consumer",rootStyle:{...consumerSpacing,...consumerComponents,...consumerTypography,...consumerFloorplans},internalTheme:!0};

@@ -1,0 +1,68 @@
+{
+  "name": "@jutro/components",
+  "description": "Provides common React-based components",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@headlessui/react": "1.7.17",
+    "@jutro/config": "10.10.10",
+    "@jutro/data": "10.10.10",
+    "@jutro/events": "10.10.10",
+    "@jutro/icons": "10.10.10",
+    "@jutro/layout": "10.10.10",
+    "@jutro/locale": "10.10.10",
+    "@jutro/logger": "10.10.10",
+    "@jutro/platform": "10.10.10",
+    "@jutro/prop-types": "10.10.10",
+    "@jutro/theme": "10.10.10",
+    "@jutro/validation": "10.10.10",
+    "@plasmicapp/react-web": "0.2.356",
+    "@popperjs/core": "2.11.8",
+    "@tippyjs/react": "4.2.6",
+    "body-scroll-lock": "3.1.5",
+    "classnames": "2.5.1",
+    "date-fns": "2.30.0",
+    "date-fns-tz": "2.0.1",
+    "eventemitter3": "5.0.1",
+    "intl-tel-input": "18.2.1",
+    "lodash": "4.17.21",
+    "memoize-one": "6.0.0",
+    "prop-types": "15.8.1",
+    "rc-slider": "9.7.5",
+    "react-datepicker": "4.16.0",
+    "react-focus-lock": "2.13.2",
+    "react-input-mask": "2.0.4",
+    "react-modal": "3.16.1",
+    "react-number-format": "5.4.2",
+    "react-overlays": "5.2.1",
+    "react-popper": "2.3.0",
+    "react-select": "5.7.5",
+    "react-toastify": "8.2.0",
+    "tippy.js": "6.3.7"
+  },
+  "peerDependencies": {
+    "@jutro/auth": "10.10.10",
+    "core-js": "3.39.0",
+    "history": "4.10.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-intl": "6.8.6",
+    "react-router-dom": "5.3.4",
+    "react-transition-group": "4.4.5"
+  },
+  "peerDependenciesMeta": {
+    "@jutro/auth": {
+      "optional": true
+    }
+  },
+  "sideEffects": [
+    "src/widgets/Toast/Toast.scss",
+    "widgets/Toast/Toast.css"
+  ],
+  "engines": {},
+  "module": "./index.js"
+}

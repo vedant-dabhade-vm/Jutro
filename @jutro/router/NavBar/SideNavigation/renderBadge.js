@@ -1,0 +1,1 @@
+import React from"react";import{Badge}from"@jutro/components";import styles from"./SideNavigation.module.css";export const renderBadge=(notifications,id)=>notifications?React.createElement("span",{className:styles.notificationWrapper,id:id},React.createElement(Badge,{type:"primary",value:notifications,maxValue:9,className:styles.notifications})):null;

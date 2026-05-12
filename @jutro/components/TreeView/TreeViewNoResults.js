@@ -1,0 +1,1 @@
+import React from"react";import{useTranslator}from"@jutro/locale";import{messages}from"./TreeView.messages";import styles from"./TreeViewNoResults.module.css";export const TreeViewNoResults=()=>{const translator=useTranslator();return React.createElement("div",{className:styles.noResults,"aria-live":"polite"},translator(messages.noMatchesFound))};

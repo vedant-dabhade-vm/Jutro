@@ -1,0 +1,1 @@
+import{useEffect}from"react";export const LanguagesLoader=_ref=>{let onLoad=_ref.onLoad;return useEffect((()=>{onLoad()}),[onLoad]),null};LanguagesLoader.displayName="LanguagesLoader";

@@ -1,0 +1,83 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.infoLabel {
+  display: flex;
+  gap: var(--JDS-INFO-LABEL-ICON-GAP, var(--GW-SPACING-2));
+  height: var(--JDS-INFO-LABEL-HEIGHT, var(--GW-INFO-LABEL-SIZE));
+  min-width: var(--JDS-INFO-LABEL-HEIGHT, var(--GW-INFO-LABEL-SIZE));
+  max-width: 100%;
+  padding: var(--JDS-INFO-LABEL-PADDING, 0 var(--GW-SPACING-3));
+  border-radius: var(--JDS-INFO-LABEL-BORDER-RADIUS, var(--GW-BORDER-RADIUS-FULL));
+  border-width: var(--JDS-INFO-LABEL-BORDER-WIDTH, 0);
+  font-size: var(--JDS-INFO-LABEL-FONT-SIZE, var(--GW-FONT-SIZE-SECONDARY-LABEL));
+  line-height: var(--JDS-INFO-LABEL-LINE-HEIGHT, var(--GW-LINE-HEIGHT-SECONDARY-LABEL));
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: center;
+  vertical-align: middle;
+}
+.infoLabel:empty {
+  display: none;
+}
+
+.icon {
+  margin: var(--JDS-INFO-LABEL-ICON-MARGIN, 0);
+  font-size: var(--GW-ICON-FONT-SIZE-1);
+  line-height: var(--JDS-ICON-SIZE-SMALL, var(--GW-ICON-LINE-HEIGHT));
+}
+
+.success {
+  color: var(--JDS-INFO-LABEL-SUCCESS-COLOR-TEXT, var(--GW-COLOR-SUCCESS-CONTRAST));
+  background-color: var(--JDS-INFO-LABEL-SUCCESS-COLOR-BACKGROUND, var(--GW-COLOR-SUCCESS));
+  border-color: var(--JDS-INFO-LABEL-SUCCESS-COLOR-BORDER, transparent);
+}
+.success .icon {
+  color: var(--JDS-INFO-LABEL-SUCCESS-COLOR-ICON, inherit);
+}
+
+.error {
+  color: var(--JDS-INFO-LABEL-ERROR-COLOR-TEXT, var(--GW-COLOR-ERROR-CONTRAST));
+  background-color: var(--JDS-INFO-LABEL-ERROR-COLOR-BACKGROUND, var(--GW-COLOR-ERROR));
+  border-color: var(--JDS-INFO-LABEL-ERROR-COLOR-BORDER, transparent);
+}
+.error .icon {
+  color: var(--JDS-INFO-LABEL-ERROR-COLOR-ICON, inherit);
+}
+
+.info {
+  color: var(--JDS-INFO-LABEL-INFORMATION-COLOR-TEXT, var(--GW-COLOR-INFO-CONTRAST));
+  background-color: var(--JDS-INFO-LABEL-INFORMATION-COLOR-BACKGROUND, var(--GW-COLOR-INFO));
+  border-color: var(--JDS-INFO-LABEL-INFORMATION-COLOR-BORDER, transparent);
+}
+.info .icon {
+  color: var(--JDS-INFO-LABEL-INFORMATION-COLOR-ICON, inherit);
+}
+
+.warning {
+  color: var(--JDS-INFO-LABEL-WARNING-COLOR-TEXT, var(--GW-COLOR-WARNING-CONTRAST));
+  background-color: var(--JDS-INFO-LABEL-WARNING-COLOR-BACKGROUND, var(--GW-COLOR-WARNING));
+  border-color: var(--JDS-INFO-LABEL-WARNING-COLOR-BORDER, transparent);
+}
+.warning .icon {
+  color: var(--JDS-INFO-LABEL-WARNING-COLOR-ICON, inherit);
+}
+
+.neutral {
+  color: var(--JDS-INFO-LABEL-NEUTRAL-COLOR-TEXT, var(--GW-INFO-LABEL-NEUTRAL-COLOR));
+  background-color: var(--JDS-INFO-LABEL-NEUTRAL-COLOR-BACKGROUND, var(--GW-INFO-LABEL-NEUTRAL-BACKGROUND-COLOR));
+  border-color: var(--JDS-INFO-LABEL-NEUTRAL-COLOR-BORDER, transparent);
+}
+.neutral .icon {
+  color: var(--JDS-INFO-LABEL-NEUTRAL-COLOR-ICON, inherit);
+}
+
+.simple {
+  padding: 0;
+}
+.simple .icon {
+  margin: 0;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/widgets/InfoLabel/InfoLabel.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACOA;EACE;EAGA;EACA;EACA;EACA;EACA;EACA;EAIA;EACA;EAIA;EAIA;EACA;EACA;EACA;EACA;;AAEA;EACE;;;AAIJ;EACE;EACA;EACA;;;AAGF;EACE;EAIA;EAIA;;AAEA;EACE;;;AAIJ;EACE;EACA;EAIA;;AAEA;EACE;;;AAIJ;EACE;EAIA;EAIA;;AAEA;EACE;;;AAIJ;EACE;EAIA;EAIA;;AAEA;EACE;;;AAIJ;EACE;EAIA;EAIA;;AAEA;EACE;;;AAKJ;EACE;;AAEA;EACE%22,%22file%22:%22InfoLabel.module.css%22%7D */

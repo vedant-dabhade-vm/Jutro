@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({openButtonLabel:{id:"jutro-components.BurgerMenu.openButtonLabel",defaultMessage:"Click the button to open the burger menu"},closeButtonLabel:{id:"jutro-components.BurgerMenu.closeButtonLabel",defaultMessage:"Click the button to close the burger menu"}});

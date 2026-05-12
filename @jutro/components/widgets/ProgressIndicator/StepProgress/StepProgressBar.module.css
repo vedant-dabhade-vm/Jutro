@@ -1,0 +1,38 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.stepProgressBar {
+  position: relative;
+  display: flex;
+  width: var(--JDS-STEP-PROGRESS-BAR-WIDTH, 100%);
+  margin-bottom: var(--JDS-STEP-PROGRESS-BAR-MARGIN-BOTTOM, var(--JDS-SPACE-4, var(--GW-SPACING-4)));
+}
+
+.vertical.stepProgressBar {
+  flex-direction: column;
+}
+
+.phoneTitle {
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: var(--JDS-STEP-PROGRESS-BAR-LABEL-PADDING, 0 var(--JDS-SPACE-1, var(--GW-SPACING-1)));
+  word-wrap: break-word;
+  text-align: center;
+  bottom: 0;
+  margin-bottom: var(--JDS-STEP-PROGRESS-BAR-LABEL-MARGIN-BOTTOM, var(--JDS-SPACE-4, var(--GW-SPACING-4)));
+  font-size: var(--JDS-STEP-PROGRESS-BAR-LABEL-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE, var(--GW-FONT-SIZE-LABEL)));
+  line-height: var(--JDS-STEP-PROGRESS-BAR-LABEL-LINE-HEIGHT, var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT, var(--GW-LINE-HEIGHT-LABEL)));
+}
+
+.titleDisabled {
+  opacity: var(--JDS-STEP-PROGRESS-BAR-LABEL-OPACITY-DISABLED, var(--JDS-OPACITY-DISABLED, var(--GW-OPACITY-DISABLED)));
+  cursor: not-allowed;
+}
+
+@media (max-width: 580px) {
+  .stepProgressBar:not(.vertical) {
+    margin-bottom: 0;
+  }
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/widgets/ProgressIndicator/StepProgress/StepProgressBar.module.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/breakpoints-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACUA;EACE;EACA;EACA;EACA;;;AAMF;EACE;;;AAGF;EACE;EACA;EACA;EAIA;EACA;EACA;EACA;EAIA;EAIA;;;AAMF;EACE;EAIA;;;ACPE;EDWF;IACE%22,%22file%22:%22StepProgressBar.module.css%22%7D */

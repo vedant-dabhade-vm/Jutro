@@ -1,0 +1,35 @@
+.wrapper {
+  position: relative;
+}
+
+.outerContentWrapper {
+  overflow: hidden;
+}
+.outerContentWrapper.noOverflow {
+  overflow: visible;
+}
+.outerContentWrapper.overContent {
+  position: absolute;
+}
+.outerContentWrapper.hidden {
+  visibility: hidden;
+}
+
+.phantomBox {
+  position: absolute;
+  height: 100%;
+  right: 0;
+}
+
+.fullHeight {
+  height: 100%;
+}
+
+.contentWrapper {
+  overflow: hidden;
+}
+.contentWrapper.noOverflow {
+  overflow: visible;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../src/internal/collapse/Collapse.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;;;AAGF;EACE;;AAEA;EACE;;AAGF;EACE;;AAGF;EACE;;;AAIJ;EACE;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;;AAEA;EACE%22,%22file%22:%22Collapse.module.css%22%7D */

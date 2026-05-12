@@ -1,0 +1,1 @@
+import{getConfigValue}from"@jutro/config";export const mergeParamsIfExists=(configKey,extraParams)=>{const paramsFromConfig=getConfigValue(configKey,"");if(!paramsFromConfig)return extraParams;try{return{...JSON.parse(paramsFromConfig),...extraParams}}catch(e){throw new Error("Incorrect format of value for ".concat(configKey))}};

@@ -1,0 +1,3 @@
+import { AnyListOfMigrationScriptType, MigrationBundleType, MigrationTypes, MigratorApiVersionEnum } from '@jutro/types-cli';
+export declare const applySingleMigration: (fromVersion: string | null, migrationBundle: MigrationBundleType<MigratorApiVersionEnum>, migrationApplier: (migrationScripts: AnyListOfMigrationScriptType<MigratorApiVersionEnum>, packagePath?: string, migratorApiVersion?: MigratorApiVersionEnum) => void, type: MigrationTypes, packagePath?: string) => void;
+export declare const getMigrationTypeListFromBundle: (migration: MigrationBundleType<MigratorApiVersionEnum>) => Array<string>;

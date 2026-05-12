@@ -1,0 +1,1 @@
+import"core-js/modules/web.dom-collections.iterator.js";import"core-js/modules/es.string.replace.js";import{gwIconsList}from"./icons/gwIconsList";export const gwIconsSet=new Set(gwIconsList);export const gwIcons=gwIconsList.reduce(((acc,icon)=>({...acc,[icon.replace(/-\w/g,(x=>x.toUpperCase()[1]))]:icon})),{});

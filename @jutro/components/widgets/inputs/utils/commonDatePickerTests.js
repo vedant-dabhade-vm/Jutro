@@ -1,0 +1,1 @@
+import{datePickerTests}from"./tests/datePickerTests";import{setupTests}from"./setupTests";export const commonDatePickerTests=meta=>{const _setupTests=setupTests(meta),testFn=_setupTests.testFn,describeMeta=_setupTests.describeMeta,name=meta.name;describe("Date picker tests for ".concat(name),(()=>{datePickerTests(testFn,describeMeta)}))};

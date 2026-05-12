@@ -1,0 +1,15 @@
+.phaseProgressBar {
+  display: flex;
+  width: var(--JDS-PROGRESS-PHASE-WIDTH, 100%);
+  counter-reset: step;
+  margin-bottom: var(--JDS-PROGRESS-PHASE-MARGIN-BOTTOM, var(--JDS-SPACE-4, var(--GW-SPACING-4)));
+  flex-direction: column;
+}
+
+.phases {
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../src/widgets/ProgressIndicator/PhaseProgress/PhaseProgressBar/PhaseProgressBar.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EAIE;EACA;EACA;EACA;EAIA;;;AAGF;EACE;EACA;EACA%22,%22file%22:%22PhaseProgressBar.module.css%22%7D */

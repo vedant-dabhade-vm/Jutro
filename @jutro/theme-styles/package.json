@@ -1,0 +1,16 @@
+{
+  "name": "@jutro/theme-styles",
+  "description": "Provides basic themes styling definitions for Jutro",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "peerDependencies": {
+    "core-js": "3.39.0"
+  },
+  "sideEffects": false,
+  "engines": {},
+  "module": "./index.js"
+}

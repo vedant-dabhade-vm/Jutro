@@ -1,0 +1,1 @@
+export const percentageToValue=(percentage,step,min,max)=>{const value=percentage/100*(max-min)+min,nearestLower=Math.floor((value-min)/step)*step+min,nearestHigher=nearestLower+step,newValue=value-nearestLower<nearestHigher-value?nearestLower:nearestHigher;return Math.max(Math.min(newValue,max),min)};

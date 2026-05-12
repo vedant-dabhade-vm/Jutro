@@ -1,0 +1,64 @@
+.input {
+  position: relative;
+  outline: none;
+  border: none;
+  cursor: text;
+  width: 100%;
+  background-color: transparent;
+  padding: 0;
+  min-height: auto;
+  appearance: textfield;
+  font-family: var(--JDS-INPUT-FIELD-FONT-FAMILY, var(--JDS-FONT-LABEL-MEDIUM-FONT-FAMILY-INTERNAL));
+  font-size: var(--JDS-INPUT-FIELD-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE-INTERNAL));
+  font-weight: var(--JDS-INPUT-FIELD-FONT-WEIGHT, var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT-INTERNAL));
+  line-height: var(--JDS-INPUT-FIELD-LINE-HEIGHT, var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT-INTERNAL));
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR, var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT-INTERNAL));
+  text-decoration: var(--JDS-INPUT-FIELD-TEXT-DECORATION, var(--JDS-FONT-LABEL-MEDIUM-TEXT-DECORATION-INTERNAL));
+  text-transform: var(--JDS-INPUT-FIELD-TEXT-CASE, var(--JDS-FONT-LABEL-MEDIUM-TEXT-CASE-INTERNAL));
+  letter-spacing: var(--JDS-INPUT-FIELD-TEXT-LETTER-SPACING, var(--JDS-FONT-LABEL-MEDIUM-LETTER-SPACING-INTERNAL));
+}
+.input[disabled] {
+  cursor: not-allowed;
+}
+.input::-webkit-inner-spin-button, .input::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+.input:focus {
+  border: none;
+  box-shadow: none;
+}
+.input::placeholder {
+  color: var(--JDS-INPUT-FIELD-PLACEHOLDER-COLOR-TEXT-INTERNAL);
+  font-family: var(--JDS-INPUT-FIELD-PLACEHOLDER-FONT-FAMILY);
+  font-size: var(--JDS-INPUT-FIELD-PLACEHOLDER-FONT-SIZE);
+  font-weight: var(--JDS-INPUT-FIELD-PLACEHOLDER-FONT-WEIGHT);
+  line-height: var(--JDS-INPUT-FIELD-PLACEHOLDER-LINE-HEIGHT);
+  text-decoration: var(--JDS-INPUT-FIELD-PLACEHOLDER-TEXT-DECORATION);
+  text-transform: var(--JDS-INPUT-FIELD-PLACEHOLDER-TEXT-CASE);
+  letter-spacing: var(--JDS-INPUT-FIELD-PLACEHOLDER-TEXT-LETTER-SPACING);
+}
+
+.inputOverrides {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--JDS-INPUT-FIELD-GAP-INTERNAL);
+}
+
+.button {
+  background: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  height: 100%;
+  align-items: center;
+}
+.button[disabled] {
+  color: inherit;
+  cursor: not-allowed;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../src/components/fields/internal/dropdowns/ComboboxGeneric/ComboboxGeneric.module.scss%22,%22../../../../../../src/components/styles/granularityMixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAEA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;ECuCA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;;AD/DA;EACE;;AAGF;EAEE;EACA;;AAGF;EACE;EACA;;AAGF;ECgKA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;ADlKF;EACE;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;EACA%22,%22file%22:%22ComboboxGeneric.module.css%22%7D */

@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({expandLabel:{id:"jutro-components.widgets.TagCollection.expand",defaultMessage:"Collapsed tag collection. Number of available items: {items}. Select to expand."}});

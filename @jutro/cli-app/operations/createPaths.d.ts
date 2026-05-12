@@ -1,0 +1,25 @@
+export type ConfigPathsType = ReturnType<typeof getDefaultPathsConfig>;
+declare const getDefaultPathsConfig: (resolveFn: (dir: string) => string, additionalPaths?: Record<string, string>) => {
+    dotenv: string;
+    appPath: string;
+    appBuild: string;
+    appPublic: string;
+    appHtml: string;
+    appIndexJs: string;
+    appIndexAsyncJs: string;
+    appPackageJson: string;
+    appSrc: string;
+    appTsConfig: string;
+    appJsConfig: string;
+    appJutroConfig: string;
+    yarnLockFile: string;
+    testsSetup: string;
+    proxySetup: string;
+    appNodeModules: string;
+    appWebpackCache: string;
+    appTsBuildInfoFile: string;
+    swSrc: string;
+    fromAppRoot: (dir: string) => string;
+};
+export declare const createPaths: (overridesPath: string, additionalPaths?: Record<string, string>) => ConfigPathsType;
+export {};

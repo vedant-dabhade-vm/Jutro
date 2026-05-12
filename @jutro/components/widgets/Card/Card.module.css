@@ -1,0 +1,108 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.card:not(.panelLike) {
+  background-color: var(--JDS-CARD-COLOR-BACKGROUND, var(--GW-CARD-BACKGROUND-COLOR));
+  color: var(--JDS-CARD-COLOR-TEXT, var(--GW-CARD-COLOR));
+  padding: var(--JDS-CARD-PADDING, var(--GW-CARD-PADDING));
+  border-width: var(--JDS-CARD-BORDER-WIDTH, 1px);
+  border-color: var(--JDS-CARD-COLOR-BORDER, var(--JDS-CARD-BORDER-COLOR, var(--GW-BORDER-COLOR)));
+  border-style: solid;
+  border-radius: var(--JDS-CARD-BORDER-RADIUS, var(--GW-BORDER-RADIUS));
+  box-shadow: var(--JDS-CARD-SHADOW, none);
+}
+.card.panelLike {
+  background-color: var(--JDS-CARD-PANEL-COLOR-BACKGROUND, var(--JDS-CARD-PANEL-BACKGROUND-COLOR, var(--GW-CARD-BACKGROUND-COLOR)));
+  border-width: var(--JDS-CARD-PANEL-BORDER-WIDTH, 0);
+  border-color: var(--JDS-CARD-PANEL-COLOR-BORDER, var(--JDS-CARD-PANEL-BORDER-COLOR, none));
+  border-style: solid;
+  border-radius: var(--JDS-CARD-PANEL-BORDER-RADIUS, var(--GW-BORDER-RADIUS));
+  padding-top: var(--JDS-CARD-PANEL-PADDING-TOP, var(--GW-LAYOUT-6));
+  padding-bottom: var(--JDS-CARD-PANEL-PADDING-BOTTOM, var(--GW-LAYOUT-12));
+  box-shadow: var(--JDS-CARD-PANEL-SHADOW, var(--GW-SHADOW-2));
+}
+@media (max-width: 580px) {
+  .card.panelLike {
+    padding: var(--GW-LAYOUT-5) var(--GW-LAYOUT-2) var(--GW-LAYOUT-10);
+  }
+}
+.card.fullWidth {
+  padding-right: var(--GW-LAYOUT-6);
+  padding-left: var(--GW-LAYOUT-6);
+}
+@media (max-width: 1024px) {
+  .card.fullWidth {
+    padding-right: var(--GW-LAYOUT-4);
+    padding-left: var(--GW-LAYOUT-4);
+  }
+}
+
+.header:not(.panelLike) {
+  margin: var(--JDS-CARD-HEADER-PADDING, 0 0 var(--GW-SPACING-3) 0);
+}
+.panelLike .header {
+  align-items: center;
+  width: 100%;
+  margin: var(--JDS-CARD-PANEL-HEADER-PADDING, 0 0 var(--GW-LAYOUT-6) 0);
+}
+.header.left {
+  align-items: flex-start;
+}
+.header.center {
+  align-items: center;
+}
+.header.right {
+  align-items: flex-end;
+}
+
+h4.headerText {
+  color: var(--JDS-CARD-COLOR-TITLE);
+  font-family: var(--JDS-CARD-FONT-TITLE-FONT-FAMILY);
+  font-size: var(--JDS-CARD-FONT-TITLE-FONT-SIZE, var(--GW-FONT-SIZE-H4));
+  font-weight: var(--JDS-CARD-FONT-TITLE-FONT-WEIGHT, var(--GW-FONT-WEIGHT-SEMI-BOLD));
+  line-height: var(--JDS-CARD-FONT-TITLE-LINE-HEIGHT);
+  letter-spacing: var(--JDS-CARD-FONT-TITLE-LETTER-SPACING);
+  text-decoration: var(--JDS-CARD-FONT-TITLE-TEXT-DECORATION);
+  text-transform: var(--JDS-CARD-FONT-TITLE-TEXT-CASE);
+}
+.panelLike h4.headerText {
+  display: block;
+  color: var(--JDS-CARD-PANEL-COLOR-TITLE, var(--GW-PANEL-TITLE-COLOR));
+  font-family: var(--JDS-CARD-PANEL-FONT-TITLE-FONT-FAMILY);
+  font-size: var(--JDS-CARD-PANEL-FONT-TITLE-FONT-SIZE, var(--GW-FONT-SIZE-H1));
+  font-weight: var(--JDS-CARD-PANEL-FONT-TITLE-FONT-WEIGHT, var(--GW-FONT-WEIGHT-SEMI-BOLD));
+  line-height: var(--JDS-CARD-PANEL-FONT-TITLE-LINE-HEIGHT, var(--GW-LINE-HEIGHT-H1));
+  letter-spacing: var(--JDS-CARD-PANEL-FONT-TITLE-LETTER-SPACING);
+  text-transform: var(--JDS-CARD-PANEL-FONT-TITLE-TEXT-CASE);
+  text-decoration: var(--JDS-CARD-PANEL-FONT-TITLE-TEXT-DECORATION);
+}
+@media (max-width: 580px) {
+  .panelLike h4.headerText {
+    font-size: var(--JDS-CARD-PANEL-FONT-TITLE-FONT-SIZE, var(--GW-FONT-SIZE-H3));
+    line-height: var(--JDS-CARD-PANEL-FONT-TITLE-LINE-HEIGHT, var(--GW-LINE-HEIGHT-H3));
+  }
+}
+
+.subTitle {
+  color: var(--JDS-CARD-COLOR-SUBTITLE, var(--GW-TEXT-COLOR-2));
+  font-family: var(--JDS-CARD-FONT-SUBTITLE-FONT-FAMILY);
+  font-size: var(--JDS-CARD-FONT-SUBTITLE-FONT-SIZE);
+  font-weight: var(--JDS-CARD-FONT-SUBTITLE-FONT-WEIGHT);
+  line-height: var(--JDS-CARD-FONT-SUBTITLE-LINE-HEIGHT);
+  letter-spacing: var(--JDS-CARD-FONT-SUBTITLE-LETTER-SPACING);
+  text-transform: var(--JDS-CARD-FONT-SUBTITLE-TEXT-CASE);
+  text-decoration: var(--JDS-CARD-FONT-SUBTITLE-TEXT-DECORATION);
+}
+.panelLike .subTitle {
+  display: block;
+  color: var(--JDS-CARD-PANEL-COLOR-SUBTITLE, var(--GW-PANEL-SUBTITLE-COLOR));
+  font-family: var(--JDS-CARD-PANEL-FONT-SUBTITLE-FONT-FAMILY);
+  font-size: var(--JDS-CARD-PANEL-FONT-SUBTITLE-FONT-SIZE);
+  font-weight: var(--JDS-CARD-PANEL-FONT-SUBTITLE-FONT-WEIGHT);
+  line-height: var(--JDS-CARD-PANEL-FONT-SUBTITLE-LINE-HEIGHT);
+  letter-spacing: var(--JDS-CARD-PANEL-FONT-SUBTITLE-LETTER-SPACING);
+  text-transform: var(--JDS-CARD-PANEL-FONT-SUBTITLE-TEXT-CASE);
+  text-decoration: var(--JDS-CARD-PANEL-FONT-SUBTITLE-TEXT-DECORATION);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/widgets/Card/Card.module.scss%22,%22../../../../../node_modules/@jutro/theme/assets/sass/mixins/breakpoints-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACOE;EACE;EAIA;EACA;EACA;EACA;EAIA;EACA;EACA;;AAGF;EACE;EAIA;EACA;EAIA;EACA;EACA;EACA;EACA;;ACQA;EDtBF;IAiBI;;;AAMJ;EACE;EACA;;ACHA;EDCF;IAKI;IACA;;;;AAMJ;EACE;;AAGF;EACE;EACA;EACA;;AAGF;EACE;;AAGF;EACE;;AAGF;EACE;;;AAIJ;EACE;EACA;EACA;EACA;EAIA;EACA;EACA;EACA;;AAEA;EACE;EACA;EACA;EACA;EAIA;EAIA;EAIA;EACA;EACA;;ACnEA;EDiDF;IAqBI;IAIA;;;;AAQN;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA%22,%22file%22:%22Card.module.css%22%7D */

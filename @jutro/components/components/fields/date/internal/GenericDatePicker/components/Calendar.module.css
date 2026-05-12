@@ -1,0 +1,19 @@
+.calendar[class$=-enter] {
+  opacity: 0;
+  transform: scale(0.9);
+}
+.calendar[class$=-enter-active] {
+  opacity: 1;
+  transform: translateX(0);
+  transition: opacity 250ms ease-out, transform 250ms ease-out;
+}
+.calendar[class$=-exit] {
+  opacity: 1;
+}
+.calendar[class$=-exit-active] {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 250ms ease-in, transform 250ms ease-in;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../../src/components/fields/date/internal/GenericDatePicker/components/Calendar.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AACE;EACE;EACA;;AAGF;EACE;EACA;EACA,YACE;;AAIJ;EACE;;AAGF;EACE;EACA;EACA,YACE%22,%22file%22:%22Calendar.module.css%22%7D */

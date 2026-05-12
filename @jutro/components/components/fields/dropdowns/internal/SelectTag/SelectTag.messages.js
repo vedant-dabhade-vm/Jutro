@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({closeTagLabel:{id:"jutro-components.fields.dropdowns.SelectTag.close",defaultMessage:"Delete tag: {label}"},expandTagLabel:{id:"jutro-components.fields.dropdowns.SelectTag.expand",defaultMessage:"Collapsed tag collection. Number of available items: {items}. Select to expand."}});

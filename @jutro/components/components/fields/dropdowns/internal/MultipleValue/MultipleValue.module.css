@@ -1,0 +1,16 @@
+.valueMultiple {
+  display: flex;
+  align-items: center;
+  flex-grow: 0;
+  flex-shrink: 0;
+  max-width: 100%;
+  gap: var(--JDS-INPUT-FIELD-MULTISELECT-GAP-INTERNAL);
+  overflow: hidden;
+}
+
+.valueExpanded {
+  flex-wrap: wrap;
+  padding: 5px 0;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../src/components/fields/dropdowns/internal/MultipleValue/MultipleValue.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAEA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA,SAdgC%22,%22file%22:%22MultipleValue.module.css%22%7D */

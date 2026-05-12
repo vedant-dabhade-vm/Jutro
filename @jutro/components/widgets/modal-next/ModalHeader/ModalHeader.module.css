@@ -1,0 +1,95 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.modalHeaderRoot.modalHeader {
+  min-height: 4.75rem;
+  border-radius: var(--JDS-MODAL-HEADER-BORDER-RADIUS, var(--GW-BORDER-RADIUS) var(--GW-BORDER-RADIUS) 0 0);
+  padding: 0 var(--JDS-MODAL-HEADER-PADDING-HORIZONTAL, var(--GW-MODAL-HEADER-PADDING-HORIZONTAL));
+  background-color: var(--JDS-MODAL-HEADER-COLOR-BACKGROUND, var(--JDS-MODAL-HEADER-BACKGROUND-COLOR, var(--GW-MODAL-BACKGROUND-COLOR)));
+}
+@media (max-width: 580px) {
+  .modalHeaderRoot.modalHeader {
+    min-height: 4.25rem;
+  }
+}
+.modalHeaderRoot .modalHeaderLayout {
+  height: 100%;
+  padding-top: var(--JDS-MODAL-HEADER-PADDING-TOP, var(--GW-MODAL-HEADER-PADDING-TOP));
+  padding-bottom: var(--JDS-MODAL-HEADER-PADDING-BOTTOM, var(--GW-MODAL-HEADER-PADDING-BOTTOM));
+}
+@media (max-width: 580px) {
+  .modalHeaderRoot .modalHeaderLayout {
+    padding-top: var(--JDS-MODAL-HEADER-PADDING-TOP, var(--GW-LAYOUT-5));
+  }
+}
+.modalHeaderRoot .closeButton {
+  --close-button-margin-top: calc(
+    -1 * var(--GW-MODAL-CLOSE-BUTTON-MARGIN-TOP)
+  );
+  position: absolute;
+  width: var(--JDS-MODAL-CLOSE-BUTTON-SIZE, 1.25rem);
+  height: var(--JDS-MODAL-CLOSE-BUTTON-SIZE, 1.25rem);
+  right: var(--JDS-MODAL-CLOSE-BUTTON-RIGHT, var(--GW-SPACING-3));
+  margin-top: calc(-1 * var(--JDS-MODAL-HEADER-PADDING-TOP, 0px) + var(--JDS-MODAL-CLOSE-BUTTON-TOP, var(--close-button-margin-top)));
+}
+.modalHeaderRoot .modalStatus {
+  --header-padding-horizontal: calc(
+    var(--GW-MODAL-HEADER-PADDING-HORIZONTAL) + 1px
+  );
+  position: relative;
+  top: -1px;
+  height: var(--JDS-MODAL-STATUS-INDICATOR-THICKNESS, var(--GW-MODAL-HEADER-STATUS-LINE-HEIGHT));
+  border-radius: var(--JDS-MODAL-HEADER-BORDER-RADIUS, var(--GW-BORDER-RADIUS) var(--GW-BORDER-RADIUS) 0 0);
+  margin: 0 calc(-1 * var(--JDS-MODAL-HEADER-PADDING-HORIZONTAL, var(--header-padding-horizontal)));
+  background-color: var(--JDS-MODAL-STATUS-INDICATOR-COLOR-BACKGROUND, var(--GW-MODAL-HEADER-BACKGROUND-COLOR));
+}
+.modalHeaderRoot .modalWarningStatus {
+  background-color: var(--JDS-COLOR-ICON-WARNING, var(--GW-COLOR-WARNING));
+}
+.modalHeaderRoot .modalErrorStatus {
+  background-color: var(--JDS-COLOR-ICON-ERROR, var(--GW-COLOR-ERROR));
+}
+.modalHeaderRoot .modalSuccessStatus {
+  background-color: var(--JDS-COLOR-ICON-SUCCESS, var(--GW-COLOR-SUCCESS));
+}
+.modalHeaderRoot .modalInfoStatus {
+  background-color: var(--JDS-COLOR-ICON-INFORMATION, var(--GW-COLOR-INFO));
+}
+.modalHeaderRoot svg.icon,
+.modalHeaderRoot i.icon {
+  font-size: var(--JDS-MODAL-HEADER-ICON-SIZE, var(--GW-MODAL-HEADER-ICON-SIZE));
+}
+.modalHeaderRoot .iconWarning {
+  color: var(--JDS-COLOR-ICON-WARNING, var(--GW-COLOR-WARNING));
+}
+.modalHeaderRoot .iconError {
+  color: var(--JDS-COLOR-ICON-ERROR, var(--GW-COLOR-ERROR));
+}
+.modalHeaderRoot .iconSuccess {
+  color: var(--JDS-COLOR-ICON-SUCCESS, var(--GW-COLOR-SUCCESS));
+}
+.modalHeaderRoot .iconInfo {
+  color: var(--JDS-COLOR-ICON-INFORMATION, var(--GW-COLOR-INFO));
+}
+.modalHeaderRoot .title {
+  color: var(--JDS-MODAL-HEADER-COLOR-TITLE);
+  font-family: var(--JDS-MODAL-HEADER-FONT-TITLE-FONT-FAMILY);
+  font-size: var(--JDS-MODAL-HEADER-FONT-TITLE-FONT-SIZE, var(--GW-FONT-SIZE-H3));
+  font-weight: var(--JDS-MODAL-HEADER-FONT-TITLE-FONT-WEIGHT, var(--GW-FONT-WEIGHT-SEMI-BOLD));
+  letter-spacing: var(--JDS-MODAL-HEADER-FONT-TITLE-LETTER-SPACING);
+  line-height: var(--JDS-MODAL-HEADER-FONT-TITLE-LINE-HEIGHT, var(--GW-MODAL-HEADER-ICON-SIZE));
+  text-transform: var(--JDS-MODAL-HEADER-FONT-TITLE-TEXT-CASE);
+  text-decoration: var(--JDS-MODAL-HEADER-FONT-TITLE-TEXT-DECORATION);
+}
+.modalHeaderRoot .subtitle {
+  color: var(--JDS-MODAL-HEADER-COLOR-SUBTITLE, var(--GW-MODAL-HEADER-SUBTITLE-COLOR));
+  font-family: var(--JDS-MODAL-HEADER-FONT-SUBTITLE-FONT-FAMILY);
+  font-size: var(--JDS-MODAL-HEADER-FONT-SUBTITLE-FONT-SIZE, var(--GW-FONT-SIZE-SUBTEXT));
+  font-weight: var(--JDS-MODAL-HEADER-FONT-SUBTITLE-FONT-WEIGHT, var(--GW-FONT-WEIGHT-REGULAR));
+  letter-spacing: var(--JDS-MODAL-HEADER-FONT-SUBTITLE-LETTER-SPACING);
+  line-height: var(--JDS-MODAL-HEADER-FONT-SUBTITLE-LINE-HEIGHT, var(--GW-LINE-HEIGHT-SUBTEXT));
+  text-transform: var(--JDS-MODAL-HEADER-FONT-SUBTITLE-TEXT-CASE);
+  text-decoration: var(--JDS-MODAL-HEADER-FONT-SUBTITLE-TEXT-DECORATION);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/widgets/modal-next/ModalHeader/ModalHeader.module.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/breakpoints-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACKE;EACE;EACA;EAIA;EAKA;;AC8BA;EDzCF;IAiBI;;;AAIJ;EACE;EACA;EAIA;;ACcA;EDpBF;IAYI;;;AAIJ;EAEE;AAAA;AAAA;EAIA;EACA;EACA;EACA;EACA;;AAKF;EAEE;AAAA;AAAA;EAIA;EACA;EACA;EAIA;EAIA;EAIA;;AAMF;EACE;;AAGF;EACE;;AAGF;EACE;;AAGF;EACE;;AAGF;AAAA;EAEE;;AAMF;EACE;;AAGF;EACE;;AAGF;EACE;;AAGF;EACE;;AAGF;EACE;EACA;EACA;EAIA;EAIA;EACA;EAIA;EACA;;AAGF;EACE;EAIA;EACA;EAIA;EAIA;EACA;EAIA;EACA%22,%22file%22:%22ModalHeader.module.css%22%7D */

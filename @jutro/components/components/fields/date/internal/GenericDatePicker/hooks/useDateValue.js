@@ -1,0 +1,1 @@
+import _slicedToArray from"@babel/runtime-corejs3/helpers/slicedToArray";import{useState}from"react";export function useDateValue(originValue,initialOriginValue){const _useState=useState(initialOriginValue||null),_useState2=_slicedToArray(_useState,2),uncontrolledValue=_useState2[0];return[void 0===originValue?uncontrolledValue:originValue,_useState2[1]]}

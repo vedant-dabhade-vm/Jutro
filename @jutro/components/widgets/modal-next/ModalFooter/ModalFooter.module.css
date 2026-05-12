@@ -1,0 +1,22 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.modalFooter {
+  padding: var(--JDS-MODAL-FOOTER-PADDING, var(--GW-MODAL-FOOTER-PADDING));
+  background-color: var(--JDS-MODAL-FOOTER-COLOR-BACKGROUND, var(--JDS-MODAL-FOOTER-BACKGROUND-COLOR, var(--GW-MODAL-FOOTER-BACKGROUND-COLOR)));
+  border-radius: var(--JDS-MODAL-FOOTER-BORDER-RADIUS, var(--GW-BORDER-RADIUS));
+}
+
+.modalFooterFlexLayout {
+  height: 100%;
+}
+.modalFooterFlexLayout > * {
+  white-space: pre-wrap;
+}
+@media (max-width: 580px) {
+  .modalFooterFlexLayout > * {
+    flex-grow: 1;
+  }
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/widgets/modal-next/ModalFooter/ModalFooter.module.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/breakpoints-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACIA;EACE;EACA;EAOA;;;AAGF;EACE;;AAEA;EACE;;AC0BA;ED3BF;IAII%22,%22file%22:%22ModalFooter.module.css%22%7D */

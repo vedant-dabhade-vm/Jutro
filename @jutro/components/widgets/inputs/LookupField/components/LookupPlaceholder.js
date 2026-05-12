@@ -1,0 +1,1 @@
+import{GenericSelectComponents as components}from"../../GenericSelectControl/GenericSelectControl_DEPRECATED";import{withClassName}from"../helper";components.Placeholder;export const LookupPlaceholder=withClassName(components.Placeholder,["placeholder"]);

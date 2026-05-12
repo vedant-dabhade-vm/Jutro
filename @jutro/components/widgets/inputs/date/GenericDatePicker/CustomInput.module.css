@@ -1,0 +1,44 @@
+.inputWrapper input:global([aria-disabled="true"]) {
+  cursor: not-allowed;
+}
+.inputWrapper button:global([aria-disabled="true"]) {
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+.inputContainer {
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  transition: box-shadow var(--GW-ANIMATION-DURATION);
+}
+
+.controlFocused {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT);
+  border-color: var(--JDS-COLOR-BORDER-FOCUS, var(--GW-FIELD-COMPONENT-BORDER-COLOR-FOCUS));
+}
+
+.customInput {
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT, var(--GW-FIELD-COMPONENT-COLOR));
+  background-color: var(--JDS-INPUT-FIELD-COLOR-BACKGROUND, var(--GW-FIELD-COMPONENT-BACKGROUND-COLOR));
+  border: none;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  box-shadow: none;
+  text-align: inherit;
+  font-weight: var(--GW-FONT-WEIGHT-REGULAR);
+  text-overflow: ellipsis;
+  padding: var(--GW-SPACING-2) 2rem var(--GW-SPACING-2) 0.75rem;
+  border-radius: var(--GW-BORDER-RADIUS);
+}
+.customInput[disabled] {
+  cursor: not-allowed;
+}
+
+.icon:disabled {
+  opacity: 1;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../src/widgets/inputs/date/GenericDatePicker/CustomInput.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAEI;EACE;;AAKF;EACE;EACA;;;AAKN;EACE;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;;;AAMF;EACE;EAIA;EAIA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;;;AAKF;EACE%22,%22file%22:%22CustomInput.module.css%22%7D */

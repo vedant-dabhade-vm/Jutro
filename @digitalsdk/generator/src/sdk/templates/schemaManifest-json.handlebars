@@ -1,0 +1,16 @@
+{
+    {{#each domainEntities}}
+    "{{this.domain}}": {
+        {{#each this.entities}}
+        "{{this.schemaName}}": {
+            "schemaFunction": "{{this.schemaFunctionName}}",
+            "apiFunctions": [
+            {{#each this.availableFunctions}}
+                "{{this}}"{{#unless @last}},{{/unless}}
+            {{/each}}
+            ]
+        }{{#unless @last}},{{/unless}}
+        {{/each}}
+    }{{#unless @last}},{{/unless}}
+    {{/each}}
+}

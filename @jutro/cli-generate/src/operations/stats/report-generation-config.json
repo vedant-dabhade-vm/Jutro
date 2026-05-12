@@ -1,0 +1,8 @@
+{
+  "targetDirectory": "jutroStats",
+  "featuresReportFileName": "app-feature-stats-report.json",
+  "jsReportFileName": "app-js-stats-report.json",
+  "projectReportFileName": "app-project-stats-report.json",
+  "metadataReportFileName": "app-metadata-stats-report.json",
+  "combinedReportFileName": "app-combined-stats-report.json"
+}

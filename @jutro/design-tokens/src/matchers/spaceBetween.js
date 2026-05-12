@@ -1,0 +1,1 @@
+Object.defineProperty(exports,"__esModule",{value:!0}),exports.spaceBetween=void 0;exports.spaceBetween=_ref=>{let type=_ref.type,value=_ref.value;return"spacing"===type&&"AUTO"===value};

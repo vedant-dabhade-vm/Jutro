@@ -1,0 +1,1 @@
+import PropTypes from"prop-types";import{intlMessageShape}from"@jutro/prop-types";const stateMessagesPropTypes={error:PropTypes.arrayOf(intlMessageShape.isRequired)};export const stateMessagesShape=PropTypes.shape(stateMessagesPropTypes);

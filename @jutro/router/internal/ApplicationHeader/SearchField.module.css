@@ -1,0 +1,46 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.darkSearchContainer {
+  width: 100%;
+  max-width: var(--GW-HEADER-SEARCH-MAX-WIDTH);
+}
+.darkSearchContainer .selectIcon {
+  color: var(--JDS-HEADER-ICON-COLOR-ICON-INVERSE, var(--GW-HEADER-SEARCH-SELECT-ICON-COLOR));
+}
+.darkSearchContainer .cancel {
+  color: var(--GW-HEADER-SEARCH-CANCEL-ICON-COLOR);
+}
+.darkSearchContainer .placeholder {
+  color: var(--JDS-HEADER-SEARCH-COLOR-TEXT, var(--GW-HEADER-SEARCH-COLOR));
+}
+.darkSearchContainer .control {
+  background-color: var(--JDS-HEADER-SEARCH-COLOR-BACKGROUND, var(--GW-HEADER-SEARCH-BACKGROUND-COLOR));
+  color: var(--JDS-HEADER-SEARCH-COLOR-TEXT, var(--GW-HEADER-SEARCH-COLOR));
+  border-color: transparent;
+  min-height: var(--GW-HEADER-SEARCH-HEIGHT);
+  font-size: var(--GW-FONT-SIZE-INPUT);
+  line-height: var(--GW-LINE-HEIGHT-INPUT);
+}
+.darkSearchContainer .control div {
+  color: inherit;
+}
+.darkSearchContainer .control:hover {
+  background-color: var(--GW-HEADER-SEARCH-BACKGROUND-COLOR-HOVER);
+}
+.darkSearchContainer .controlFocused {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-DARK);
+  background-color: var(--JDS-HEADER-SEARCH-COLOR-BACKGROUND, var(--GW-HEADER-SEARCH-BACKGROUND-COLOR));
+  color: var(--JDS-HEADER-SEARCH-COLOR-TEXT, var(--GW-HEADER-SEARCH-COLOR));
+  border-color: var(--GW-HEADER-SEARCH-BORDER-COLOR-FOCUS);
+}
+.darkSearchContainer .value .title {
+  color: var(--JDS-HEADER-SEARCH-COLOR-TEXT, var(--GW-HEADER-SEARCH-COLOR));
+}
+
+.searchContainer {
+  width: 100%;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/internal/ApplicationHeader/SearchField.module.scss%22,%22../../../../../node_modules/@jutro/theme/assets/sass/mixins/typography-mixins.scss%22,%22../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;EACA;;AAEA;EACE;;AAMF;EACE;;AAGF;EACE;;AAGF;EACE;EAIA;EACA;EACA;ECkBF;EACA;;ADfE;EACE;;AAGF;EACE;;AAIJ;EE7BA;EAKE,YAPU;EFkCV;EAIA;EACA;;AAIA;EACE;;;AAKN;EACE%22,%22file%22:%22SearchField.module.css%22%7D */

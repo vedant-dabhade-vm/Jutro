@@ -1,0 +1,1 @@
+import isPlainObject from"lodash/isPlainObject";import format from"string-format";export const formatMessage=(message,args)=>args&&isPlainObject(args)&&!Array.isArray(args)?format(message,args):message;

@@ -1,0 +1,36 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.tooltipIcon {
+  color: var(--JDS-TOOLTIP-ICON-TRIGGER-COLOR-ICON, var(--GW-TOOLTIP-ICON-COLOR));
+  padding: var(--JDS-TOOLTIP-ICON-TRIGGER-ICON-CONTAINER-PADDING, 0);
+  display: inline-flex;
+  background-color: var(--JDS-TOOLTIP-ICON-TRIGGER-ICON-CONTAINER-COLOR-BACKGROUND, transparent);
+  outline: none;
+  position: relative;
+  border-radius: var(--JDS-TOOLTIP-ICON-TRIGGER-ICON-CONTAINER-BORDER-RADIUS, var(--GW-BORDER-RADIUS-FULL));
+  border-style: solid;
+  border-width: var(--JDS-TOOLTIP-ICON-TRIGGER-ICON-CONTAINER-BORDER-WIDTH, 0);
+  border-color: var(--JDS-TOOLTIP-ICON-TRIGGER-ICON-CONTAINER-COLOR-BORDER, 0);
+}
+.tooltipIcon:focus {
+  box-shadow: var(--JDS-TOOLTIP-ICON-SHADOW-FOCUS, 0 0 0 2px var(--JDS-UTILITY-COLOR-SHADOW-FOCUS-REGULAR, var(--GW-FOCUS-COLOR-LIGHT)));
+}
+
+.top {
+  position: absolute;
+}
+
+.left {
+  position: absolute;
+  right: calc(-1 * var(--JDS-SPACE-8, var(--GW-SPACING-8)));
+  height: var(--JDS-INPUT-FIELD-HEIGHT, var(--GW-FIELD-COMPONENT-HEIGHT));
+  align-items: center;
+}
+
+.disabled {
+  opacity: var(--JDS-TOOLTIP-ICON-OPACITY-DISABLED, var(--JDS-OPACITY-DISABLED, var(--GW-OPACITY-DISABLED)));
+  cursor: not-allowed;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/widgets/Tooltip/TooltipIcon.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACKA;EACE;EAIA;EACA;EACA;EAIA;EACA;EACA;EAIA;EACA;EACA;;AAEA;EACE;;;AAWJ;EACE;;;AAGF;EACE;EACA;EACA;EACA;;;AAGF;EACE;EAIA%22,%22file%22:%22TooltipIcon.module.css%22%7D */

@@ -1,0 +1,35 @@
+.year {
+  background-color: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-BACKGROUND-INTERNAL);
+  border: none;
+  box-shadow: none;
+  position: relative;
+  border-radius: var(--JDS-DATE-PICKER-CALENDAR-MONTH-YEAR-BORDER-RADIUS-INTERNAL);
+  color: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-TEXT-INTERNAL);
+  height: var(--JDS-DATE-PICKER-ELEMENTS-HEIGHT-INTERNAL);
+  font-weight: var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT-INTERNAL);
+  padding: var(--JDS-DATE-PICKER-CALENDAR-MONTH-YEAR-CONTENT-PADDING-INTERNAL);
+}
+.year:hover {
+  background: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-BACKGROUND-HOVER-INTERNAL);
+}
+.year:active {
+  background: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-BACKGROUND-ACTIVE-INTERNAL);
+}
+.year:focus {
+  box-shadow: var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL);
+  outline: none;
+}
+
+.selected {
+  font-weight: var(--JDS-FONT-LABEL-MEDIUM-STRONG-FONT-WEIGHT-INTERNAL);
+  background-color: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-BACKGROUND-SELECTED-INTERNAL);
+  color: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-TEXT-SELECTED-INTERNAL);
+}
+.selected:hover {
+  background: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-BACKGROUND-SELECTED-HOVER-INTERNAL);
+}
+.selected:active {
+  background: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-BACKGROUND-SELECTED-ACTIVE-INTERNAL);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../src/components/fields/date/calendars/YearCalendar/YearCell.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EAGA;EACA;EACA;EACA;EAGA;EACA;EACA;EACA;;AAEA;EACE;;AAKF;EACE;;AAKF;EACE;EACA;;;AAIJ;EACE;EACA;EAGA;;AAIA;EACE;;AAKF;EACE%22,%22file%22:%22YearCell.module.css%22%7D */

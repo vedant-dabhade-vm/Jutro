@@ -1,0 +1,11 @@
+$fonts-root: '/assets/fonts' !default;
+$source-sans-pro-root: '#{$fonts-root}/source-sans-pro' !default;
+$source-sans-3-root: '#{$fonts-root}/source-sans-3' !default;
+$material-icons-root: '#{$fonts-root}/material-icons' !default;
+$nunito-sans-root: '#{$fonts-root}/nunito-sans' !default;
+
+@import 'source-sans-pro/source-sans-variable';
+@import 'source-sans-pro/source-sans-pro'; // fallback in case of issues with variable font support
+@import 'source-sans-3/source-sans-3';
+@import 'nunito-sans/nunito-sans';
+@import 'material-icons/material-icons';

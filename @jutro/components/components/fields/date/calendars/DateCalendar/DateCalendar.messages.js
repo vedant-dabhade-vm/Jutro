@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({selectedDate:{id:"jutro-components.fields.DateCalendar.selectedDate",defaultMessage:"{date} selected"}});

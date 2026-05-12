@@ -1,0 +1,37 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.tabSet {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: var(--JDS-TAB-SET-WIDTH, 100%);
+  min-width: var(--JDS-TAB-SET-MIN-WIDTH, 0);
+}
+.tabSet hr.divider {
+  margin: 0;
+  border-width: var(--JDS-TAB-HEADER-BORDER-WIDTH, 0 0 1px 0);
+  border-style: solid;
+  border-color: var(--JDS-TAB-HEADER-COLOR-BORDER, var(--GW-SEPARATOR-COLOR));
+}
+.tabSet:focus, .tabSet *:focus {
+  outline: none;
+}
+
+.frame {
+  border-width: var(--JDS-TAB-FRAME-BORDER-WIDTH, 1px);
+  border-style: solid;
+  border-color: var(--JDS-TAB-FRAME-COLOR-BORDER, var(--JDS-COLOR-BORDER-REGULAR, var(--GW-BORDER-COLOR)));
+  border-radius: var(--JDS-BORDER-RADIUS-REGULAR, var(--GW-BORDER-RADIUS));
+}
+
+.content {
+  margin: var(--JDS-TAB-CONTENT-MARGIN, 0);
+  background: var(--JDS-TAB-CONTENT-COLOR-BACKGROUND, var(--JDS-TAB-BAR-COLOR-BACKGROUND-DEPRECATED, var(--GW-TAB-BAR-BACKGROUND-COLOR)));
+  padding: var(--JDS-TAB-CONTENT-PADDING);
+  border-radius: var(--JDS-TAB-CONTENT-BORDER-RADIUS);
+  font-size: var(--JDS-TAB-CONTENT-FONT-SIZE, var(--GW-FONT-SIZE-BODY));
+  line-height: var(--JDS-TAB-CONTENT-LINE-HEIGHT, var(--GW-LINE-HEIGHT-BODY));
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/widgets/tab/TabSet.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACUA;EACE;EACA;EACA;EACA;EACA;;AAEA;EACE;EACA;EACA;EACA;;AAGF;EAEE;;;AAIJ;EACE;EACA;EACA;EAIA;;;AAGF;EACE;EACA;EAOA;EACA;EACA;EACA%22,%22file%22:%22TabSet.module.css%22%7D */

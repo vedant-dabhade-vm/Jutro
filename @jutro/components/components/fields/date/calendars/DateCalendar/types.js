@@ -1,0 +1,1 @@
+import PropTypes from"prop-types";const jutroDatePropTypes={day:PropTypes.number,month:PropTypes.number,year:PropTypes.number};export const jutroDateShape=PropTypes.shape(jutroDatePropTypes);

@@ -1,0 +1,1 @@
+import _extends from"@babel/runtime-corejs3/helpers/extends";import React from"react";import{Listbox}from"@headlessui/react";export const ListboxGenericTrigger=props=>React.createElement(Listbox.Button,_extends({as:React.Fragment},props),props.children);

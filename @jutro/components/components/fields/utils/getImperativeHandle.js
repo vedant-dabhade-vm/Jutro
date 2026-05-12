@@ -1,0 +1,1 @@
+export const getImperativeHandle=ref=>{const currentRef=ref.current;if(currentRef)return{blur:()=>currentRef.blur(),focus:options=>currentRef.focus(options),scrollIntoView:arg=>currentRef.scrollIntoView(arg)}};

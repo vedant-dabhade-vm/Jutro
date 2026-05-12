@@ -1,0 +1,56 @@
+{
+  "name": "@jutro/cli-platform",
+  "description": "The CLI tool for the Jutro Platform",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "bin": {
+    "jutro": "./bin/run"
+  },
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@digitalsdk/internal": "10.10.10",
+    "@jutro/cli-app": "10.10.10",
+    "@jutro/cli-generate": "10.10.10",
+    "@jutro/cli-i18n": "10.10.10",
+    "@jutro/cli-plugin-generate-digital-sdk": "10.10.10",
+    "@jutro/cli-validate": "10.10.10",
+    "@jutro/types-cli": "10.10.10",
+    "@oclif/command": "1.8.36",
+    "@oclif/config": "1.18.17",
+    "ts-node": "10.9.2"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=8.0.0"
+  },
+  "files": [
+    "*"
+  ],
+  "license": "Guidewire Proprietary",
+  "main": "dist/index",
+  "oclif": {
+    "commands": "./dist/commands",
+    "bin": "jutro",
+    "plugins": [
+      "@jutro/cli-app",
+      "@jutro/cli-i18n",
+      "@jutro/cli-generate",
+      "@jutro/cli-validate",
+      "@jutro/cli-plugin-generate-digital-sdk"
+    ],
+    "topics": {
+      "generate": {
+        "description": "Generates i18n translations, components, and product metadata for your Jutro application"
+      },
+      "validate": {
+        "description": "Validates your Jutro App to ensure that it follows Guidewire standards"
+      },
+      "app": {
+        "description": "Starts, builds, and runs unit tests for your app"
+      }
+    }
+  },
+  "types": "dist/index.d.ts"
+}

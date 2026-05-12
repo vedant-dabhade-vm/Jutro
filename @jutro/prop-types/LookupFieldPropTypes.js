@@ -1,0 +1,1 @@
+import PropTypes from"prop-types";import{intlMessageShape}from"./intlMessageShape";const lookupOptionPropTypes={type:PropTypes.string.isRequired,icon:PropTypes.string.isRequired,displayName:intlMessageShape.isRequired,className:PropTypes.string};export const lookupOptionTypeShape=PropTypes.shape(lookupOptionPropTypes);

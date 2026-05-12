@@ -1,0 +1,22 @@
+{{#templateConfig}}
+{
+	"filename": "{{upperFirst name}}/{{upperFirst name}}Context.ts"
+}
+{{/templateConfig}}
+
+import { createContext } from 'react';
+
+type {{upperFirst name}}WizardContextType = {
+    formData: Record<string, unknown>;
+    setFormData: ((value: Record<string, unknown>) => void) | null;
+    valid: boolean;
+    onValidationChange: ((value: string) => void) | null;
+};
+
+export const {{upperFirst name}}Context =
+    createContext<{{upperFirst name}}WizardContextType>({
+        formData: {},
+        setFormData: null,
+        valid: true,
+        onValidationChange: null,
+    });

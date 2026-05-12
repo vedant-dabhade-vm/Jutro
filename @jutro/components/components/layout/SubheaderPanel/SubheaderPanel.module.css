@@ -1,0 +1,29 @@
+.subheader {
+  height: var(--JDS-SUBHEADER-PANEL-HEIGHT-INTERNAL);
+  padding: var(--JDS-SUBHEADER-PANEL-PADDING-INTERNAL);
+  border-width: var(--JDS-SUBHEADER-PANEL-BORDER-WIDTH-INTERNAL);
+  border-color: var(--JDS-SUBHEADER-PANEL-COLOR-BORDER-INTERNAL);
+  border-style: solid;
+  background-color: var(--JDS-SUBHEADER-PANEL-COLOR-BACKGROUND-INTERNAL);
+  box-shadow: var(--JDS-SUBHEADER-PANEL-SHADOW-INTERNAL);
+  transition: 0.2s ease-in-out;
+  z-index: 100;
+}
+
+.relative {
+  position: relative;
+}
+
+.fixed {
+  position: fixed;
+  top: var(--JDS-HEADER-PANEL-HEIGHT-INTERNAL);
+  left: 0;
+  right: 0;
+}
+
+.sticky {
+  position: sticky;
+  top: var(--JDS-HEADER-PANEL-HEIGHT-INTERNAL);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../src/components/layout/SubheaderPanel/SubheaderPanel.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;EACA;;;AAGF;EACE;EACA%22,%22file%22:%22SubheaderPanel.module.css%22%7D */

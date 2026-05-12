@@ -1,0 +1,21 @@
+{{!-- {{Common js docs partial found in templates/common/jsDocs.ts.handlebars}} --}}
+{{> jsDocsPartial }}
+{{!-- {{Common method partial found in templates/common/method.ts.handlebars}} --}}
+{{> methodPartial }} {
+        const { backendUrl, restService } = getSdkConfig();
+        const apiBaseUrl = getApiBaseUrl(backendUrl);
+        const postListUrl = `${apiBaseUrl}{{methodUrl}}`;
+{{#if requestInfo}}
+        const payload = ({{requestInfo.name}}) ?
+            {
+                data: {
+                    attributes: {{requestInfo.name}},
+                },
+            }
+            : undefined;
+{{else}}
+        const payload = undefined;
+{{/if}}
+
+        return apiPostList<{{responseInfo.type}}>(restService, postListUrl, payload, opts, unwrapper, restService.anonymousTokenStorage?.getAccessToken());
+    }

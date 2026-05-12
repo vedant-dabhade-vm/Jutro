@@ -1,0 +1,19 @@
+{
+  "name": "@jutro/data",
+  "description": "Provides an API for handling common data operations",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "lodash": "4.17.21"
+  },
+  "peerDependencies": {
+    "core-js": "3.39.0"
+  },
+  "sideEffects": false,
+  "engines": {},
+  "module": "./index.js"
+}

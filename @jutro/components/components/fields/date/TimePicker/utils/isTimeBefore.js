@@ -1,0 +1,1 @@
+import{isBefore}from"date-fns";import isNil from"lodash/isNil";export function isTimeBefore(time,minTime){if(isNil(minTime))return!1;const hour=time.hour,minute=time.minute,minHour=minTime.hour,minMinute=minTime.minute;return isBefore(new Date(1970,0,1,hour,minute),new Date(1970,0,1,minHour,minMinute))}

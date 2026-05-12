@@ -1,0 +1,33 @@
+{
+  "name": "@jutro/test",
+  "description": "Provides utility functionality for testing",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@jutro/components": "10.10.10",
+    "@jutro/layout": "10.10.10",
+    "@jutro/locale": "10.10.10",
+    "@jutro/prop-types": "10.10.10",
+    "@types/jest-axe": "3.5.9",
+    "@types/string-format": "2.0.3",
+    "jest-axe": "9.0.0",
+    "jsdom": "20.0.3",
+    "lodash": "4.17.21",
+    "string-format": "2.0.0"
+  },
+  "peerDependencies": {
+    "@testing-library/react": "14.2.2",
+    "core-js": "3.39.0",
+    "history": "4.10.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-intl": "6.8.6",
+    "react-router-dom": "5.3.4"
+  },
+  "engines": {},
+  "module": "./index.js"
+}

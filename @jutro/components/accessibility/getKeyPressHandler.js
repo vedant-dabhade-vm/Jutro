@@ -1,0 +1,1 @@
+export const getKeyPressHandler=function(callback){let keys=arguments.length>1&&void 0!==arguments[1]?arguments[1]:["Enter"," "],stopPropagation=arguments.length>2&&void 0!==arguments[2]&&arguments[2];return evt=>{keys.includes(evt.key)&&(evt.preventDefault(),stopPropagation&&evt.stopPropagation(),callback(evt))}};

@@ -1,0 +1,44 @@
+import type {
+    CompositeSubRequest,
+    CompositeRequest,
+} from '.';
+
+{{#each report}}
+import * as {{upper_first this.domainName}}Types from '../../{{this.domainName}}/types';
+{{/each}}
+
+type CompositeSubRequestWithoutBody = Omit<
+    CompositeSubRequest,
+    'body'
+> & {
+    disableRequestWrapper?: boolean | undefined;
+};
+
+{{#each report}}
+    {{#each this.importedTypes}}
+    {{#unless (includes 'get' this.method )}}
+    type {{upper_first ../domainName}}{{upper_first this.functionName}}CompositeSubRequestWithBodyType = CompositeSubRequestWithoutBody & {
+        funct: "{{../domainName}}.{{this.functionName}}";
+        {{#if this.argumentType}}
+        body: {{upper_first ../domainName}}Types.{{this.argumentType}};
+        {{/if}}
+    }    
+    {{/unless}}
+    {{/each}}
+{{/each}}
+
+export type CompositeSubRequestWithBodyType =
+{{#each report}}
+    {{#each this.importedTypes}}
+    {{#unless (includes 'get' this.method )}}
+    | {{upper_first ../domainName}}{{upper_first this.functionName}}CompositeSubRequestWithBodyType
+    {{/unless}}
+    {{/each}}
+{{/each}}
+
+export type CompositeRequestWithTypedSubRequests = Omit<
+    CompositeRequest,
+    'requests'
+> & {
+    requests?: CompositeSubRequestWithBodyType[];
+};

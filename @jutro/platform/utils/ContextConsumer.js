@@ -1,0 +1,1 @@
+import"core-js/modules/web.dom-collections.iterator.js";import{useContext}from"react";export default _ref=>{let contexts=_ref.contexts,renderProp=_ref.children,_ref$args=_ref.args,args=void 0===_ref$args?[]:_ref$args;const contextHook=useContext;return renderProp(...contexts.map((context=>contextHook(context))),...args)};

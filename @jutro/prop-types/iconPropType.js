@@ -1,0 +1,1 @@
+import PropTypes from"prop-types";export const IconPropType=PropTypes.oneOfType([PropTypes.string,PropTypes.elementType,PropTypes.element]);

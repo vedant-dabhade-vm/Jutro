@@ -1,0 +1,47 @@
+.simpleProgressBar {
+  width: var(--JDS-PROGRESS-BAR-WIDTH, 100%);
+  counter-reset: step;
+}
+
+.progressBar {
+  min-height: var(--JDS-PROGRESS-BAR-TRACK-THICKNESS, var(--GW-SIMPLE-PROGRESS-BAR-MIN-HEIGHT));
+  background-color: var(--JDS-PROGRESS-BAR-TRACK-COLOR-BACKGROUND, var(--GW-PROGRESS-BARS-LEFT-BAR-COLOR));
+  border-radius: var(--JDS-PROGRESS-BAR-TRACK-BORDER-RADIUS, var(--GW-BORDER-RADIUS));
+  overflow: hidden;
+}
+.progressBar .progressBarSteps {
+  min-height: var(--JDS-PROGRESS-BAR-STATUS-THICKNESS, var(--GW-SIMPLE-PROGRESS-BAR-MIN-HEIGHT));
+  background-color: var(--JDS-PROGRESS-BAR-STATUS-COLOR-BACKGROUND, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  transition: var(--JDS-PROGRESS-BAR-DURATION, var(--JDS-DURATION-MODERATE, var(--GW-ANIMATION-DURATION)));
+  border-radius: var(--JDS-PROGRESS-BAR-STATUS-BORDER-RADIUS, var(--GW-BORDER-RADIUS));
+  transform-origin: left;
+}
+
+.labelContainer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.labelContainerCenter {
+  display: flex;
+  justify-content: center;
+}
+
+.label,
+.progressLabel {
+  margin: var(--JDS-PROGRESS-BAR-LABEL-MARGIN, var(--JDS-SPACE-2, var(--GW-SPACING-2)) 0 var(--JDS-SPACE-1, var(--GW-SPACING-1)) 0);
+  font-size: var(--JDS-PROGRESS-BAR-LABEL-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE, var(--GW-FONT-SIZE-LABEL)));
+  line-height: var(--JDS-PROGRESS-BAR-LABEL-LINE-HEIGHT, var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT, var(--GW-LINE-HEIGHT-LABEL)));
+  letter-spacing: var(--JDS-PROGRESS-BAR-LABEL-LETTER-SPACING, 0);
+  text-align: center;
+}
+
+.progressLabel {
+  color: var(--JDS-PROGRESS-BAR-STATUS-COLOR-TEXT, var(--GW-PROGRESS-BARS-STATUS-COLOR));
+}
+
+.label {
+  color: var(--JDS-PROGRESS-BAR-LABEL-COLOR-TEXT, var(--GW-PROGRESS-BARS-STATUS-COLOR));
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../src/SimpleProgressBar/SimpleProgressBar.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAOA;EACE;EACA;;;AAGF;EACE;EAIA;EAIA;EAIA;;AAEA;EACE;EAIA;EAIA;EAIA;EAIA;;;AAIJ;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;AAAA;EAEE;EAKA;EAIA;EAIA;EACA;;;AAGF;EACE;;;AAMF;EACE%22,%22file%22:%22SimpleProgressBar.module.css%22%7D */

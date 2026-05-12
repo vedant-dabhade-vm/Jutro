@@ -1,0 +1,17 @@
+import {
+{{#each imports}}
+{{this}},
+{{/each}}
+} from './job/types';
+
+export type JobLines = {
+        data: {
+            baseState?: {
+                code: string;
+                name?: string;
+            };
+        }
+        lines?: {
+            {{linesString}}
+        };
+};

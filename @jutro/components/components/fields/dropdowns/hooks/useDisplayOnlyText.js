@@ -1,0 +1,1 @@
+import{useTranslator}from"@jutro/locale";export const useDisplayOnlyText=value=>{const translator=useTranslator();return Array.isArray(value)?value.map((v=>translator(v.label))).join(", ")||void 0:translator(null==value?void 0:value.label)||void 0};

@@ -1,0 +1,1 @@
+import _extends from"@babel/runtime-corejs3/helpers/extends";import React from"react";import{TranslatorContext}from"@jutro/locale";import{translatorForTests}from"./translatorForTests";export const TranslatorProvider=props=>React.createElement(TranslatorContext.Provider,_extends({},props,{value:translatorForTests}));

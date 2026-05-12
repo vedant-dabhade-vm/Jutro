@@ -1,0 +1,1 @@
+import"core-js/modules/web.dom-collections.iterator.js";export default function(){for(var _len=arguments.length,objects=new Array(_len),_key=0;_key<_len;_key++)objects[_key]=arguments[_key];return Object.assign({},...objects)}

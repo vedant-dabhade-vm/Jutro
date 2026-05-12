@@ -1,0 +1,75 @@
+{{#templateConfig}}
+{
+    "filename": "{{upperFirst name}}/{{upperFirst name}}Page.tsx"
+}
+{{/templateConfig}}
+
+import React, { useContext, useCallback, useState } from 'react';
+import { useLocation } from 'react-router-dom';
+import { WizardPage } from '@jutro/wizard-next';
+import { set } from 'lodash';
+import { MetadataForm } from '@jutro/uiconfig/internal';
+import { {{upperFirst name}}Context } from './{{upperFirst name}}Context';
+import styles from './{{upperFirst name}}Page.module.scss';
+
+type {{upperFirst name}}PageType = {
+    uiProps: Record<string, unknown>;
+    wizardPageProps: Record<string, unknown>;
+};
+
+export const {{upperFirst name}}Page = ({
+    uiProps,
+    wizardPageProps,
+}: {{upperFirst name}}PageType): JSX.Element => {
+    const [submitted, setSubmitted] = useState(false);
+    const { valid, formData, setFormData, onValidationChange } = useContext(
+        {{upperFirst name}}Context
+    );
+    const location = useLocation();
+
+    const saveForm = useCallback(() => {
+        if (valid) {
+            return true;
+        }
+
+        setSubmitted(true);
+
+        return false;
+    }, [valid, setSubmitted, errorTimestamp]);
+
+    const writeValue = useCallback(
+        (value, path) => {
+            const newFormData = { ...formData };
+
+            set(newFormData, path, value);
+            setFormData?.(newFormData);
+        },
+        [formData, setFormData]
+    );
+
+    return (
+        <WizardPage
+            className={styles.wizardPage}
+            id="{{kebabCase name}}-page"
+            location={location}
+            resolveCallbackMap=\{{
+                saveForm,
+                loadPage: ({ message }: { message: string }) =>
+                    // eslint-disable-next-line no-console
+                    console.log(message),
+                // eslint-disable-next-line no-console
+                resumePage: () => console.log('back to previous page'),
+            }}
+            {...wizardPageProps}
+        >
+            <MetadataForm
+                uiProps={uiProps}
+                data={formData}
+                onValidationChange={onValidationChange}
+                onDataChange={writeValue}
+                showErrors={submitted}
+                showOptional
+            />
+        </WizardPage>
+    );
+};

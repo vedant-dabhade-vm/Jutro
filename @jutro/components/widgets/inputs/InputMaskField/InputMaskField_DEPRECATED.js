@@ -1,0 +1,1 @@
+import{deprecateComponent}from"@jutro/platform";import{InputMaskFieldInternal}from"./InputMaskFieldInternal";export const InputMaskField=deprecateComponent(InputMaskFieldInternal,{deprecated:"InputMaskField",alternative:"MaskInput from @jutro/components/new"});

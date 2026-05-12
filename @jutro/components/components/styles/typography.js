@@ -1,0 +1,1 @@
+import typography from"./typography.module.css";const labelMedium=typography.labelMedium;export{labelMedium};

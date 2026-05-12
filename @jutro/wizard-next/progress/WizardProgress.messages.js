@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({ariaValuetext:{id:"jutro-wizard-next.wizardProgress.ariaValuetext",defaultMessage:"{stepTitle} {numberOfSteps}"},stepTitle:{id:"jutro-wizard-next.wizardProgress.stepTitle",defaultMessage:"step {stepNumber} of"},progressLabel:{id:"jutro-wizard-next.wizardProgress.label",defaultMessage:"Wizard"}});

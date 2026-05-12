@@ -1,0 +1,1 @@
+export function basicAuthOptions(userName,password){const encoded=Buffer.from("".concat(userName||"",":").concat(password||"")).toString("base64");return{headers:{Authorization:"Basic ".concat(encoded)}}}

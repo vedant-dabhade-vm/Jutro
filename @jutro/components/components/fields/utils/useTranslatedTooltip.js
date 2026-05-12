@@ -1,0 +1,1 @@
+import{useTranslator}from"@jutro/locale";export const useTranslatedTooltip=tooltip=>{const translator=useTranslator();return void 0!==(null==(obj=tooltip)?void 0:obj.text)?{text:translator(tooltip.text),trigger:tooltip.trigger}:{text:translator(tooltip)};var obj};

@@ -1,0 +1,12 @@
+    export const {{methodName}} = (
+{{~#each methodParams}}{{this.name}}: {{this.type}}{{#unless @last}}, {{/unless}}{{/each~}}
+{{#if requestInfo}}
+{{#if methodParams}}, {{/if}}{{requestInfo.name}}{{#unless requestInfo.required}}?{{/unless}}: {{requestInfo.type}}
+{{~#if docType}}, file?: File{{/if~}}
+{{/if~}}
+{{#if optsParams}}
+    {{!-- {{Add ', ' before 'opts' if 'opts' is not the first parameter}} --}}
+    {{~#if (or (gt methodParams.length 0) requestInfo)}}, {{/if~}}
+    opts{{^optsParamsRequired}}?{{/optsParamsRequired}}: Omit<{{optsParams}}Options, 'includeTotal'>{{#if includedRequestInfo}} & {{curly_bracket true}} inclusions?: {{includedRequestInfo.type}} {{curly_bracket}}{{/if}}
+{{~/if~}}
+    ): Promise<Array<{{resourceType}}>> =>

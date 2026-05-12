@@ -1,0 +1,1 @@
+import React from"react";import cx from"classnames";import styles from"./Flag.module.css";export const Flag=_ref=>{let countryCode=_ref.countryCode;return React.createElement("div",{className:cx(styles.iti__flag,styles["iti__".concat(countryCode)])})};

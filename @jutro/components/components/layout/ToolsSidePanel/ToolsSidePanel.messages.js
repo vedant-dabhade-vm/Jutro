@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({collapseButton:{id:"jutro-components.layout.ToolsSidePanel.collapseButton",defaultMessage:"Click the button to collapse tools side panel"},expandButton:{id:"jutro-components.layout.ToolsSidePanel.expandButton",defaultMessage:"Click the button to expand tools side panel"}});

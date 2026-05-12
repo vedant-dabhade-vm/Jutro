@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({chooseMonth:{id:"jutro-components.fields.MonthPicker.chooseMonth",defaultMessage:"Choose Month"}});

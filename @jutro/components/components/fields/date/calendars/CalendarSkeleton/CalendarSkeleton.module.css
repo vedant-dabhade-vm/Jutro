@@ -1,0 +1,13 @@
+.rootContainer {
+  background-color: var(--JDS-DATE-PICKER-CALENDAR-CARD-COLOR-BACKGROUND-INTERNAL);
+  min-width: var(--JDS-DATE-PICKER-CARD-MIN-WIDTH-INTERNAL);
+  width: fit-content;
+  padding: var(--JDS-DATE-PICKER-CALENDAR-CONTENT-PADDING-INTERNAL);
+  display: flex;
+  flex-direction: column;
+  gap: var(--JDS-DATE-PICKER-CALENDAR-CONTENT-GAP-INTERNAL);
+  box-shadow: var(--JDS-DATE-PICKER-CALENDAR-CARD-SHADOW-INTERNAL);
+  border-radius: var(--JDS-DATE-PICKER-CALENDAR-CARD-BORDER-RADIUS-INTERNAL);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../src/components/fields/date/calendars/CalendarSkeleton/CalendarSkeleton.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EAGA;EACA;EACA;EACA;EACA;EACA;EACA;EACA%22,%22file%22:%22CalendarSkeleton.module.css%22%7D */

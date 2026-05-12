@@ -1,0 +1,1 @@
+Object.defineProperty(exports,"__esModule",{value:!0}),exports.name=void 0;exports.name=_ref=>_ref.path.join("-").toUpperCase();

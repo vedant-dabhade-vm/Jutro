@@ -1,0 +1,9 @@
+{
+  "react": "18.2.0",
+  "lodash": "4.17.21",
+  "classnames": "2.5.1",
+  "prop-types": "15.8.1",
+  "react-intl": "6.6.8",
+  "react-router-dom": "5.3.4",
+  "@plasmicapp/cli": "0.1.330"
+}

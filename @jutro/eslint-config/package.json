@@ -1,0 +1,14 @@
+{
+  "name": "@jutro/eslint-config",
+  "version": "10.10.10",
+  "description": "ESLint config for the Jutro Platform",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/api/npm/jutro-npm-dev"
+  },
+  "author": "Guidewire",
+  "license": "Guidewire Proprietary",
+  "dependencies": {
+    "@jutro/uimetadata": "10.10.10"
+  },
+  "module": "./index.js"
+}

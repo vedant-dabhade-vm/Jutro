@@ -1,0 +1,1 @@
+import React from"react";import PropTypes from"prop-types";import{Helmet,HelmetProvider}from"react-helmet-async";export const PageTitle=props=>{const title=props.title;return React.createElement(HelmetProvider,null,React.createElement(Helmet,null,React.createElement("title",null,title)))};PageTitle.propTypes={title:PropTypes.string.isRequired};

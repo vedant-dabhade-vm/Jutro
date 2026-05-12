@@ -1,0 +1,89 @@
+import { unwrap,Unwrapper, apiPostBulk } from '@digitalsdk/internal';
+import { getSdkConfig } from '../../sdkConfig';
+import type {
+    CompositeResponse,
+    CompositeRequestWithTypedSubRequests,
+} from '../types';
+
+const actionMap = {
+    '/composite': {
+        post: 'compositeRequest',
+    },
+};
+
+const unwrapper: Unwrapper = (item, included) =>
+    unwrap(item, included, actionMap);
+
+const getApiBaseUrl = (backendUrl: string) => {
+    const sanitisedBackendUrl = backendUrl.endsWith('/')
+        ? backendUrl.slice(0, -1)
+        : backendUrl;
+
+    return `${sanitisedBackendUrl}/composite/v1`;
+};
+
+/**
+ * Simplified Composite API featuring:
+ * Autocomplete
+ * Typed requests
+ * Request Unwrapping
+ * Response Unwrapping
+ * This is the recommended way to make composite requests.
+ *
+ * To enable request body autocomplete add the function property to your request objects. e.g. {funct: 'accounts.createAccount', body: { ...
+ *
+ * @param {CompositeRequestWithTypedSubRequests} compositeRequest Attributes to pass into this operation (CompositeRequestWithTypedSubRequests)
+ * @returns {CompositeResponse} The details for the CompositeResponse changed by this action
+ *
+ * @example
+ * "POST /composite"
+ */
+export const compositeRequestSimplified = (
+    compositeRequest: CompositeRequestWithTypedSubRequests
+): Promise<CompositeResponse> => {
+    const subrequests = compositeRequest.requests?.map(
+        functionDefinition => {
+            const { funct, disableRequestWrapper, ...validProps } =
+                functionDefinition;
+
+            // 'in' operator acting as typeguard to narrow the type
+            if ('body' in functionDefinition) {
+                const { body } = functionDefinition;
+                const bodyStructure = disableRequestWrapper
+                    ? body
+                    : {
+                            data: {
+                                attributes: body,
+                            },
+                        };
+
+                return {
+                    ...validProps,
+                    ...(body ? { body: bodyStructure } : null),
+                };
+            }
+
+            return {
+                ...validProps,
+            };
+        }
+    );
+
+    const payload = {
+        ...compositeRequest,
+        ...(subrequests && { requests: [...subrequests] })
+    };
+
+    const { backendUrl, restService } = getSdkConfig();
+    const apiBaseUrl = getApiBaseUrl(backendUrl);
+    const postUrl = `${apiBaseUrl}/composite`;
+
+    return apiPostBulk<CompositeResponse>(
+        restService,
+        postUrl,
+        payload,
+        undefined,
+        unwrapper,
+        restService.anonymousTokenStorage?.getAccessToken()
+    );
+}

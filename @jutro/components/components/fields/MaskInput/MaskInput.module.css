@@ -1,0 +1,36 @@
+.input {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  outline: none;
+  font-family: var(--JDS-INPUT-FIELD-FONT-FAMILY, var(--JDS-FONT-LABEL-MEDIUM-FONT-FAMILY-INTERNAL));
+  font-size: var(--JDS-INPUT-FIELD-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE-INTERNAL));
+  font-weight: var(--JDS-INPUT-FIELD-FONT-WEIGHT, var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT-INTERNAL));
+  line-height: var(--JDS-INPUT-FIELD-LINE-HEIGHT, var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT-INTERNAL));
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR, var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT-INTERNAL));
+  text-decoration: var(--JDS-INPUT-FIELD-TEXT-DECORATION, var(--JDS-FONT-LABEL-MEDIUM-TEXT-DECORATION-INTERNAL));
+  text-transform: var(--JDS-INPUT-FIELD-TEXT-CASE, var(--JDS-FONT-LABEL-MEDIUM-TEXT-CASE-INTERNAL));
+  letter-spacing: var(--JDS-INPUT-FIELD-TEXT-LETTER-SPACING, var(--JDS-FONT-LABEL-MEDIUM-LETTER-SPACING-INTERNAL));
+}
+.input[disabled] {
+  cursor: not-allowed;
+}
+.input::placeholder {
+  color: var(--JDS-INPUT-FIELD-PLACEHOLDER-COLOR-TEXT-INTERNAL);
+  font-family: var(--JDS-INPUT-FIELD-PLACEHOLDER-FONT-FAMILY);
+  font-size: var(--JDS-INPUT-FIELD-PLACEHOLDER-FONT-SIZE);
+  font-weight: var(--JDS-INPUT-FIELD-PLACEHOLDER-FONT-WEIGHT);
+  line-height: var(--JDS-INPUT-FIELD-PLACEHOLDER-LINE-HEIGHT);
+  text-decoration: var(--JDS-INPUT-FIELD-PLACEHOLDER-TEXT-DECORATION);
+  text-transform: var(--JDS-INPUT-FIELD-PLACEHOLDER-TEXT-CASE);
+  letter-spacing: var(--JDS-INPUT-FIELD-PLACEHOLDER-TEXT-LETTER-SPACING);
+}
+
+.inputOverrides {
+  position: relative;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../src/components/fields/MaskInput/MaskInput.module.scss%22,%22../../../../src/components/styles/granularityMixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAEA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;ECyCA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;;ADjEA;EACE;;AAGF;EC6KA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;AD/KF;EACE%22,%22file%22:%22MaskInput.module.css%22%7D */

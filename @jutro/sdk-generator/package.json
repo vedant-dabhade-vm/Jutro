@@ -1,0 +1,29 @@
+{
+  "name": "@jutro/sdk-generator",
+  "version": "10.10.10",
+  "description": "The Jutro SDK Generator",
+  "author": "Guidewire",
+  "license": "Guidewire Proprietary",
+  "main": "src/index",
+  "dependencies": {
+    "@digitalsdk/generator": "10.10.10",
+    "@digitalsdk/internal": "10.10.10",
+    "@types/node": "18.11.19",
+    "axios": "0.30.2",
+    "chalk": "4.1.2",
+    "fs-extra": "10.1.0",
+    "handlebars": "4.7.8",
+    "ts-morph": "24.0.0",
+    "ts-node": "10.9.2",
+    "typescript": "4.9.5"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "files": [
+    "*"
+  ],
+  "engines": {
+    "node": ">=8.0.0"
+  }
+}

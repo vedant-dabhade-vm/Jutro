@@ -1,0 +1,9 @@
+{{#each entityCoverages}}
+import { use{{this.coverageName}}_Coverage, {{this.coverageName}}_CoverageProvider, fieldsList as {{this.coverageName}}FieldsList } from '../{{this.coverageName}}_Coverage'
+{{/each}}
+
+export const coveragesList = [
+{{#each entityCoverages}}
+    { coverageName: '{{this.coverageName}}', CoverageProvider: {{this.coverageName}}_CoverageProvider, useCoverage: use{{this.coverageName}}_Coverage, coverageFieldsList: {{this.coverageName}}FieldsList },
+{{/each}}
+]

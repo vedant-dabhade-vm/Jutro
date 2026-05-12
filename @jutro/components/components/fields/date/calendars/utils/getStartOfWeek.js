@@ -1,0 +1,1 @@
+export const getStartOfWeek=dateLocale=>{var _dateLocale$options$w,_dateLocale$options;const weekStartsOn=null!==(_dateLocale$options$w=null===(_dateLocale$options=dateLocale.options)||void 0===_dateLocale$options?void 0:_dateLocale$options.weekStartsOn)&&void 0!==_dateLocale$options$w?_dateLocale$options$w:0;return 0===weekStartsOn?7:weekStartsOn};

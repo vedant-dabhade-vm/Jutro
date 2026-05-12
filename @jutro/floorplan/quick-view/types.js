@@ -1,0 +1,1 @@
+export const KEEP_CHANGES="keep_changes";export const DISCARD_CHANGES="discard_changes";

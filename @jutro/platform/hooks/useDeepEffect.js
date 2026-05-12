@@ -1,0 +1,1 @@
+import{useEffect}from"react";import{useDeepMemoize}from"./useDeepMemoize";export const useDeepEffect=(effect,dependencies)=>{const depsMemo=useDeepMemoize(dependencies);return useEffect(effect,depsMemo)};

@@ -1,0 +1,1 @@
+import React from"react";import{IconAdapter}from"../../internal/Icon/IconAdapter";export const useIcon=_ref=>{let icon=_ref.icon,CustomIcon=_ref.renderIcon,className=_ref.className;if(CustomIcon)return React.createElement(CustomIcon,null);const size=icon&&"string"!=typeof icon?"medium":void 0;return React.createElement(IconAdapter,{icon:icon,className:className,size:size})};

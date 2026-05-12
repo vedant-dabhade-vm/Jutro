@@ -1,0 +1,25 @@
+.wrapper {
+  position: relative;
+}
+
+.filter {
+  padding: var(--GW-SPACING-3) var(--GW-SPACING-4);
+  width: var(--GW-TREE-VIEW-FILTER-WIDTH);
+}
+
+.clearButton {
+  height: calc(var(--JDS-INPUT-FIELD-HEIGHT, var(--GW-FIELD-COMPONENT-HEIGHT)) - 8px);
+  width: calc(var(--JDS-INPUT-FIELD-HEIGHT, var(--GW-FIELD-COMPONENT-HEIGHT)) - 8px);
+  position: absolute;
+  top: calc(50% - var(--JDS-INPUT-FIELD-HEIGHT, var(--GW-FIELD-COMPONENT-HEIGHT)) * 0.5 + 4px);
+  right: 1.25em;
+}
+.clearButton:hover {
+  background: none;
+}
+
+.hideSearchIcon svg {
+  display: none;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../src/TreeView/TreeViewFilter.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;;;AAGF;EACE;EACA;;;AAGF;EACE;EAGA;EAGA;EACA;EAKA;;AAEA;EACE;;;AAKF;EACE%22,%22file%22:%22TreeViewFilter.module.css%22%7D */

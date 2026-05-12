@@ -1,0 +1,1 @@
+import{isDateAfter}from"../../../internal/utils/isDateAfter";import{isDateBefore}from"../../../internal/utils/isDateBefore";import{isJutroDate}from"../../../internal/utils/typeGuards";export const isDayInRange=(value,minDate,maxDate)=>!!isJutroDate(value)&&(!isDateBefore(value,minDate)&&!isDateAfter(value,maxDate));

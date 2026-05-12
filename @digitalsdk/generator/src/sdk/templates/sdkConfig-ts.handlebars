@@ -1,0 +1,52 @@
+import { createRestService } from '@digitalsdk/internal';
+import type { AxiosRestService, InitSdkParamObject } from '@digitalsdk/internal';
+
+let restService: AxiosRestService;
+let backendUrl: string;
+{{#if sdkContainsProducts}}
+const lineEditionCodes: {
+    [lineName: string]: string | null
+} = {};{{#if hasMultilineProducts}}
+const lineProductCodes: {
+    [lineName: string]: string | undefined
+} = {}{{/if}} 
+{{/if}}
+{{#if @root.defaultLanguage}}
+let language: string | undefined | null;
+const defaultLanguage = '{{@root.defaultLanguage}}';
+{{/if}}
+
+export const initSdk = (initSdkParamObject: InitSdkParamObject{{#if @root.defaultLanguage}} & { language?:  string | null } {{/if}}): void => {
+    const initializedRestService = createRestService(initSdkParamObject);
+    
+    restService = initializedRestService;
+    backendUrl = initSdkParamObject.backendUrl;
+    {{#if @root.defaultLanguage}}language = initSdkParamObject.language;{{/if}}
+};
+
+export const getSdkConfig = () : {
+    restService: AxiosRestService;
+    backendUrl: string;
+    {{#if @root.defaultLanguage}}language: string | undefined | null;{{/if}}
+} => {
+    if (restService === undefined || backendUrl === undefined) {
+        throw new Error('SDK is not initialized. Are you calling initSdk in your application root? Consult the sdk docs for more info');
+    }
+
+    return { restService, backendUrl{{#if @root.defaultLanguage ~}}, language: (language || language === null) ? language : defaultLanguage{{/if ~}} };
+};
+
+{{#if sdkContainsProducts}}
+export const getEditionCodeForLine = (lineName: string) : string | null => {
+    return lineEditionCodes[lineName];
+};
+
+export const setEditionCodeForLine = (lineName: string, editionCode: string | null{{#if hasMultilineProducts}}, product?: string{{/if}}) : void => {
+    lineEditionCodes[lineName] = editionCode;{{~#if hasMultilineProducts~}}
+    lineProductCodes[lineName] = product;{{~/if}}
+};{{#if hasMultilineProducts}}
+
+export const getProductCodeForLine = (lineName: string) : string | undefined => {
+    return lineProductCodes[lineName];
+};
+{{/if}}{{/if}}

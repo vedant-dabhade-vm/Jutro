@@ -1,0 +1,1 @@
+Object.defineProperty(exports,"__esModule",{value:!0}),exports.fontFamilies=void 0;exports.fontFamilies=_ref=>"fontFamilies"===_ref.type;

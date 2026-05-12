@@ -1,0 +1,1 @@
+import{subscribeWithSelector}from"zustand/middleware";import{createStore}from"zustand/vanilla";import{getG11nStateCreator}from"./G11nStore";export const createG11nMemoryStore=initialState=>createStore(subscribeWithSelector(getG11nStateCreator(initialState)));

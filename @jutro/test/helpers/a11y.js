@@ -1,0 +1,1 @@
+import{axe}from"jest-axe";import{render}from"../render/render";export const checkA11yViolations=async(node,options)=>{const _ref=options||{},axeOptions=_ref.axeOptions,renderOptions=_ref.renderOptions,container=render(node,renderOptions).container,results=await axe(container,axeOptions);expect(results).toHaveNoViolations()};

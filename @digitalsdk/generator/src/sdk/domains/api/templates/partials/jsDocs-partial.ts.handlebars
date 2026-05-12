@@ -1,0 +1,23 @@
+    /**
+{{format_description description 5}}
+{{#if isList}}
+     *
+     * This function makes the same API call as {{methodName}} but includes more information such as offset, count, total
+{{/if}}
+{{#each methodParams}}
+     * @param {{curly_bracket true}}{{this.type}}{{curly_bracket}} {{this.name}} {{this.description}}
+{{/each}}
+{{#if requestInfo}}
+     * @param {{curly_bracket true}}{{requestInfo.type}}{{curly_bracket}} {{requestInfo.name}} {{requestInfo.description}}
+{{/if}}
+{{#if docType}}
+     * @param {File} file The content of the Document
+{{/if}}
+{{#if optsParams}}
+     * @param {{curly_bracket true}}{{optsParams}}Options{{#if includedRequestInfo}} & {{curly_bracket true}}inclusions?: {{includedRequestInfo.type}}{{curly_bracket}}{{/if}}{{curly_bracket}} opts {{#if optsParamsRequired}}Query{{else}}Optional query{{/if}} parameters{{#if includedRequestInfo}} {{includedRequestInfo.description}}{{/if}}
+{{/if}}
+     * @returns {{curly_bracket true}}{{responseInfo.type}}{{curly_bracket}} {{responseInfo.description}}
+     *
+     * @example
+     * "{{methodPath}}"
+     */

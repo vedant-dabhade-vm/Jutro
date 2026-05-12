@@ -1,0 +1,35 @@
+{
+  "name": "@jutro/cli-i18n",
+  "description": "The cli-plugin-i18n dependencies for the Jutro Platform CLI",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@formatjs/cli": "4.8.4",
+    "@jutro/cli-common": "10.10.10",
+    "@jutro/types-cli": "10.10.10",
+    "@oclif/command": "1.8.36",
+    "@oclif/config": "1.18.17",
+    "@plasmicapp/cli": "0.1.334",
+    "comment-json": "4.2.5",
+    "fs-extra": "10.1.0",
+    "glob": "7.2.0",
+    "lodash": "4.17.21",
+    "react": "18.2.0",
+    "react-intl": "6.8.6",
+    "tslib": "2.8.1"
+  },
+  "engines": {
+    "node": ">=8.0.0"
+  },
+  "files": [
+    "*"
+  ],
+  "license": "Guidewire Proprietary",
+  "main": "src/index",
+  "oclif": {
+    "commands": "./src/commands"
+  }
+}

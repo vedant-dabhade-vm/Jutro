@@ -1,0 +1,55 @@
+.textarea {
+  height: auto;
+  white-space: pre-wrap;
+  cursor: inherit;
+  padding: var(--JDS-TEXT-AREA-FIELD-PADDING-INTERNAL);
+  vertical-align: top;
+}
+
+.disabled {
+  opacity: var(--JDS-OPACITY-DISABLED-INTERNAL);
+}
+
+.textAreaLabelTop {
+  display: grid;
+  grid-template-columns: auto max-content;
+  grid-template-rows: auto;
+  gap: 0;
+}
+
+.textAreaLabelLeft {
+  display: grid;
+}
+
+.counter {
+  align-self: end;
+  color: var(--JDS-COLOR-TEXT-SUBTLE-INTERNAL);
+  font-family: var(--JDS-FONT-LABEL-SMALL-FONT-FAMILY-INTERNAL);
+  font-size: var(--JDS-FONT-LABEL-SMALL-FONT-SIZE-INTERNAL);
+  font-weight: var(--JDS-FONT-LABEL-SMALL-FONT-WEIGHT-INTERNAL);
+  line-height: var(--JDS-FONT-LABEL-SMALL-LINE-HEIGHT-INTERNAL);
+  text-decoration: var(--JDS-FONT-LABEL-SMALL-TEXT-DECORATION-INTERNAL);
+  text-transform: var(--JDS-FONT-LABEL-SMALL-TEXT-CASE-INTERNAL);
+  letter-spacing: var(--JDS-FONT-LABEL-SMALL-LETTER-SPACING-INTERNAL);
+}
+
+.disabledResize {
+  resize: none;
+}
+
+.autoResize {
+  overflow: hidden;
+}
+
+.displayOnly {
+  white-space: pre-wrap;
+}
+
+.hidden {
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  display: block;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../src/components/fields/TextArea/TextArea.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EACA;EACA;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;EACA%22,%22file%22:%22TextArea.module.css%22%7D */

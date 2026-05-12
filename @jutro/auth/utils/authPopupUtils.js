@@ -1,0 +1,1 @@
+export const JUTRO_AUTH_POPUP_CONTEXT_NAME="JUTRO_AUTH_POPUP_CONTEXT_NAME";export const closeInvalidAuthPopup=()=>{if(window.name!==JUTRO_AUTH_POPUP_CONTEXT_NAME)return;const closeAuthPopup=()=>window.close();window.opener?setTimeout(closeAuthPopup,200):closeAuthPopup()};

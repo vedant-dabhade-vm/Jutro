@@ -1,0 +1,39 @@
+{
+  "name": "@jutro/uimetadata",
+  "description": "Provides an API for handling common operations on UI metadata",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@jutro/locale": "10.10.10",
+    "@jutro/logger": "10.10.10",
+    "@jutro/prop-types": "10.10.10",
+    "lodash": "4.17.21"
+  },
+  "peerDependencies": {
+    "core-js": "3.39.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-intl": "6.8.6"
+  },
+  "peerDependenciesMeta": {
+    "core-js": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    },
+    "react-intl": {
+      "optional": true
+    }
+  },
+  "sideEffects": false,
+  "engines": {},
+  "module": "./index.js"
+}

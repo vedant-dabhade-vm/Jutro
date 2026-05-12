@@ -1,0 +1,1 @@
+import{convertFromNativeDate}from"../../internal/utils/convertFromNativeDate";import{convertToNativeDate}from"../../internal/utils/convertToNativeDate";export const changeMonth=(displayedMonth,operation)=>{const newDate=operation(convertToNativeDate(displayedMonth),1);return convertFromNativeDate(newDate)};

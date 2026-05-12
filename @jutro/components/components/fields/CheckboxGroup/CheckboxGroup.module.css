@@ -1,0 +1,29 @@
+.wrapper {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.control {
+  padding: var(--JDS-CHECKBOX-GROUP-PADDING-INTERNAL);
+}
+.control.horizontal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--JDS-CHECKBOX-GROUP-GAP-VERTICAL-INTERNAL) var(--JDS-CHECKBOX-GROUP-GAP-HORIZONTAL-INTERNAL);
+}
+.control.vertical {
+  display: flex;
+  flex-direction: column;
+  gap: var(--JDS-CHECKBOX-GROUP-GAP-VERTICAL-INTERNAL);
+}
+
+.messages {
+  margin-top: var(--JDS-CHECKBOX-GROUP-GAP-VERTICAL-INTERNAL);
+}
+
+.label {
+  align-items: flex-start;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../src/components/fields/CheckboxGroup/CheckboxGroup.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EACA;EACA;;;AAIF;EACE;;AAEA;EACE;EACA;EACA;;AAIF;EACE;EACA;EACA;;;AAIJ;EACE;;;AAGF;EACE%22,%22file%22:%22CheckboxGroup.module.css%22%7D */

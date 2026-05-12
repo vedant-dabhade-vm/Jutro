@@ -1,0 +1,1 @@
+import React from"react";import styles from"./GridFocusAnnouncer.module.css";export const GridFocusAnnouncer=_ref=>{let children=_ref.children;return React.createElement("span",{role:"status","aria-atomic":!1,className:styles.gridFocusAnnouncer},children)};

@@ -1,0 +1,9 @@
+ul.treeView {
+  width: 100%;
+  padding-inline-start: unset;
+  list-style-type: none;
+  padding: 0 var(--GW-LAYOUT-3) var(--GW-LAYOUT-2);
+  margin-bottom: 0;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../src/TreeView/TreeView.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EACA;EACA;EACA;EACA%22,%22file%22:%22TreeView.module.css%22%7D */

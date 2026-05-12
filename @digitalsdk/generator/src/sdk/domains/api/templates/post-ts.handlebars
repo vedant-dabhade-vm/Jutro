@@ -1,0 +1,91 @@
+{{!-- {{Common js docs partial found in templates/common/jsDocs-partial.ts.handlebars}} --}}
+{{> jsDocsPartial }}
+{{!-- {{Common method partial found in templates/common/method-partial.ts.handlebars}} --}}
+{{> methodPartial }} {
+
+{{~#if (eq postTemplateType "postEmptyRequest")}}
+
+        const { backendUrl, restService } = getSdkConfig();
+        const apiBaseUrl = getApiBaseUrl(backendUrl);
+        const postUrl = `${apiBaseUrl}{{methodUrl}}`;
+        const wrapper = undefined;
+        
+        return apiPost<{{responseInfo.type}}>(restService, postUrl, wrapper, {{#if optsParams}}opts{{else}}undefined{{/if}}, {{#if responseInfo.unwrap}}unwrapper{{else}}undefined{{/if}}, restService.anonymousTokenStorage?.getAccessToken());
+    }
+{{/if}}
+{{~#if (eq postTemplateType "postRequestInfoOnly")}}
+
+        const { backendUrl, restService } = getSdkConfig();
+        const apiBaseUrl = getApiBaseUrl(backendUrl);
+        const postUrl = `${apiBaseUrl}{{methodUrl}}`;
+        {{#if includeWrapper}}
+        const wrapper =
+            {{requestInfo.name}} ?
+                {
+                    data: {
+                        attributes: {{requestInfo.name}},
+                    },
+                }
+            : undefined;
+        {{else}}
+        const payload = { ...{{requestInfo.name}} }; // Spreading because an interface cannot be passed where Record<string, unknown> would. Not seen in most places because we wrap
+        {{/if}}
+        
+        return apiPost<{{responseInfo.type}}>(restService, postUrl, {{#if includeWrapper}}wrapper{{else}}payload{{/if}}, {{#if optsParams}}opts{{else}}undefined{{/if}}, {{#if responseInfo.unwrap}}unwrapper{{else}}undefined{{/if}}, restService.anonymousTokenStorage?.getAccessToken());
+    }
+{{/if}}
+{{~#if (eq postTemplateType "postInclusionsOnly")}}
+
+        const { backendUrl, restService } = getSdkConfig();
+        const apiBaseUrl = getApiBaseUrl(backendUrl);
+        const postUrl = `${apiBaseUrl}{{methodUrl}}`;
+        {{#if includeWrapper}}
+        const wrapper =
+            opts?.inclusions
+                ? {
+                      included: wrapInclusions(opts.inclusions as GenericInclusion),
+                  }
+            : undefined;
+        {{else}}
+        const payload = { ...opts?.inclusions }; // Spreading because an interface cannot be passed where Record<string, unknown> would. Not seen in most places because we wrap
+        {{/if}}
+
+        delete opts?.inclusions;
+
+        return apiPost<{{responseInfo.type}}>(restService, postUrl, {{#if includeWrapper}}wrapper{{else}}payload{{/if}}, {{#if optsParams}}opts{{else}}undefined{{/if}}, {{#if responseInfo.unwrap}}unwrapper{{else}}undefined{{/if}}, restService.anonymousTokenStorage?.getAccessToken());
+    }
+{{/if}}
+{{~#if (eq postTemplateType "postRequestInfoAndInclusions")}}
+
+        const { backendUrl, restService } = getSdkConfig();
+        const apiBaseUrl = getApiBaseUrl(backendUrl);
+        const postUrl = `${apiBaseUrl}{{methodUrl}}`;
+        {{#if includeWrapper}}
+        const wrapper =
+            {{requestInfo.name}} || opts?.inclusions
+                ? {
+                      ...({{requestInfo.name}}
+                          ? {
+                                data: {
+                                    attributes: {{requestInfo.name}},
+                                },
+                            }
+                          : undefined),
+                      ...(opts?.inclusions
+                          ? {
+                                included: wrapInclusions(opts.inclusions as GenericInclusion),
+                            }
+                          : undefined),
+                  }
+                : undefined;
+        {{#if includedRequestInfo}}
+
+        delete opts?.inclusions;
+        {{/if}}
+        {{else}}
+        const payload = { ...{{requestInfo.name}} }; // Spreading because an interface cannot be passed where Record<string, unknown> would. Not seen in most places because we wrap
+        {{/if}}
+
+        return apiPost<{{responseInfo.type}}>(restService, postUrl, {{#if includeWrapper}}wrapper{{else}}payload{{/if}}, {{#if optsParams}}opts{{else}}undefined{{/if}}, {{#if responseInfo.unwrap}}unwrapper{{else}}undefined{{/if}}, restService.anonymousTokenStorage?.getAccessToken());
+    }
+{{/if}}

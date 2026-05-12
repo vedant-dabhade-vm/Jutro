@@ -1,0 +1,19 @@
+{
+  "launchWithTheme": "Business",
+  "submitToServer": false,
+  "generateUniqueId": true,
+  "accessibleDisabled": {
+    "all": true,
+    "fields": false,
+    "iconButton": false,
+    "tabs": false
+  },
+  "localeSettings": {
+    "availableLanguages": ["en"],
+    "availableLocales": ["en-US"],
+    "defaultCountryCode": "US",
+    "defaultCurrency": "USD",
+    "preferredLanguage": "en",
+    "preferredLocale": "en-US"
+  }
+}

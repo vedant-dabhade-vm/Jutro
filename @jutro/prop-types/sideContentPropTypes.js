@@ -1,0 +1,1 @@
+import PropTypes from"prop-types";import{IconPropType}from"./iconPropType";import{intlMessageShape}from"./intlMessageShape";export const sideContentPropTypes={id:PropTypes.string,label:intlMessageShape.isRequired,icon:IconPropType,component:PropTypes.elementType.isRequired,componentProps:PropTypes.shape({})};export const sideContentShape=PropTypes.shape(sideContentPropTypes);

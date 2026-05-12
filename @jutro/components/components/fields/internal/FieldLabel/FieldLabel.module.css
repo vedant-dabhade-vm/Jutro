@@ -1,0 +1,81 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.required {
+  color: var(--JDS-LABEL-REQUIRED-COLOR-TEXT-INTERNAL);
+  margin-right: var(--JDS-LABEL-GAP-INNER-INTERNAL);
+}
+
+.labelContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.disabled {
+  opacity: var(--JDS-OPACITY-DISABLED-INTERNAL);
+  pointer-events: none;
+}
+
+/**
+* Changing from `fieldLabel` to `label`
+* We need to solve the CSS classes conflicts somehow between existing and "new" components
+*/
+.label {
+  cursor: inherit;
+  font-family: var(--JDS-INPUT-FIELD-LABEL-FONT-FAMILY, var(--JDS-FONT-LABEL-MEDIUM-FONT-FAMILY-INTERNAL));
+  font-size: var(--JDS-INPUT-FIELD-LABEL-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE-INTERNAL));
+  font-weight: var(--JDS-INPUT-FIELD-LABEL-FONT-WEIGHT, var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT-INTERNAL));
+  line-height: var(--JDS-INPUT-FIELD-LABEL-LINE-HEIGHT, var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT-INTERNAL));
+  color: var(--JDS-INPUT-FIELD-LABEL-TEXT-COLOR, var(--JDS-LABEL-COLOR-TEXT-INTERNAL));
+  text-decoration: var(--JDS-INPUT-FIELD-LABEL-TEXT-DECORATION, var(--JDS-FONT-LABEL-MEDIUM-TEXT-DECORATION-INTERNAL));
+  text-transform: var(--JDS-INPUT-FIELD-LABEL-TEXT-CASE, var(--JDS-FONT-LABEL-MEDIUM-TEXT-CASE-INTERNAL));
+  letter-spacing: var(--JDS-INPUT-FIELD-LABEL-TEXT-LETTER-SPACING, var(--JDS-FONT-LABEL-MEDIUM-LETTER-SPACING-INTERNAL));
+}
+@media (min-width: 769px) {
+  .label {
+    word-wrap: break-word;
+  }
+}
+
+.leftGroupLabelStart {
+  align-self: flex-start;
+}
+
+.leftGroupLabelCenter {
+  align-self: center;
+}
+
+.tooltipIconContainer {
+  white-space: nowrap;
+}
+
+.tooltipIcon {
+  margin-left: var(--JDS-LABEL-GAP-INNER-INTERNAL);
+  color: var(--JDS-LABEL-HELP-COLOR-ICON-INTERNAL);
+  vertical-align: sub;
+  font-size: var(--JDS-LABEL-HELP-ICON-SIZE-INTERNAL);
+  line-height: var(--JDS-LABEL-HELP-ICON-SIZE-INTERNAL);
+}
+.tooltipIcon > svg {
+  font-size: var(--JDS-LABEL-HELP-ICON-SIZE-INTERNAL);
+  line-height: var(--JDS-LABEL-HELP-ICON-SIZE-INTERNAL);
+}
+
+/**
+* Changing from `secondaryLabel` to `secondary`
+* We need to solve the CSS classes conflicts somehow between existing and "new" components
+* Example conflict `jut__FieldLabel__secondaryLabel` in existing FieldLabel.js
+*/
+.secondary {
+  cursor: inherit;
+  font-family: var(--JDS-INPUT-FIELD-SECONDARY-LABEL-FONT-FAMILY, var(--JDS-FONT-LABEL-SMALL-FONT-FAMILY-INTERNAL));
+  font-size: var(--JDS-INPUT-FIELD-SECONDARY-LABEL-FONT-SIZE, var(--JDS-FONT-LABEL-SMALL-FONT-SIZE-INTERNAL));
+  font-weight: var(--JDS-INPUT-FIELD-SECONDARY-LABEL-FONT-WEIGHT, var(--JDS-FONT-LABEL-SMALL-FONT-WEIGHT-INTERNAL));
+  line-height: var(--JDS-INPUT-FIELD-SECONDARY-LABEL-LINE-HEIGHT, var(--JDS-FONT-LABEL-SMALL-LINE-HEIGHT-INTERNAL));
+  color: var(--JDS-INPUT-FIELD-SECONDARY-LABEL-TEXT-COLOR, var(--JDS-LABEL-COLOR-TEXT-SECONDARY-INTERNAL));
+  text-decoration: var(--JDS-INPUT-FIELD-SECONDARY-LABEL-TEXT-DECORATION, var(--JDS-FONT-LABEL-SMALL-TEXT-DECORATION-INTERNAL));
+  text-transform: var(--JDS-INPUT-FIELD-SECONDARY-LABEL-TEXT-CASE, var(--JDS-FONT-LABEL-SMALL-TEXT-CASE-INTERNAL));
+  letter-spacing: var(--JDS-INPUT-FIELD-SECONDARY-LABEL-TEXT-LETTER-SPACING, var(--JDS-FONT-LABEL-SMALL-LETTER-SPACING-INTERNAL));
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../../src/components/fields/internal/FieldLabel/FieldLabel.module.scss%22,%22../../../../../src/components/styles/granularityMixins.scss%22,%22../../../../../../../node_modules/@jutro/theme/assets/sass/mixins/breakpoints-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACGA;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;AAAA;AAAA;AAAA;AAIA;EACE;EC8DA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;;AChFE;EFXJ;IAMI;;;;AAIJ;EACE;;;AAGF;EACE;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;EACA;EACA;;AAEA;EACE;EACA;;;AAIJ;AAAA;AAAA;AAAA;AAAA;AAKA;EACE;ECyDA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA%22,%22file%22:%22FieldLabel.module.css%22%7D */

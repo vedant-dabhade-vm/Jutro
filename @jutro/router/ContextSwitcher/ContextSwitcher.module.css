@@ -1,0 +1,35 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.contextSwitcherMenu {
+  margin: 0;
+  padding: 0.125rem 0;
+  width: var(--GW-CONTEXT-SWITCHER-WIDTH);
+  max-height: 288px;
+  overflow-y: auto;
+  font-size: var(--GW-FONT-SIZE-BODY);
+  line-height: var(--GW-LINE-HEIGHT-BODY);
+}
+
+.contextSwitcherButton {
+  align-items: center;
+  display: flex;
+  height: var(--GW-CONTEXT-SWITCHER-HEIGHT);
+  justify-content: space-between;
+  padding: 0 1rem;
+  width: var(--GW-CONTEXT-SWITCHER-WIDTH);
+  font-size: var(--GW-FONT-SIZE-SUBTEXT);
+  line-height: var(--GW-LINE-HEIGHT-SUBTEXT);
+}
+.contextSwitcherButton span {
+  max-width: calc(var(--GW-CONTEXT-SWITCHER-WIDTH) - 3.5rem);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.activeContext {
+  background-color: var(--GW-CONTEXT-SWITCHER-BACKGROUND-COLOR-ACTIVE);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../src/ContextSwitcher/ContextSwitcher.module.scss%22,%22../../../../node_modules/@jutro/theme/assets/sass/mixins/typography-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;EACA;EACA;EACA;EACA;ECmBA;EACA;;;ADfF;EACE;EACA;EACA;EACA;EACA;EACA;ECaA;EACA;;ADVA;EACE;EACA;EACA;EACA;;;AAIJ;EACE%22,%22file%22:%22ContextSwitcher.module.css%22%7D */

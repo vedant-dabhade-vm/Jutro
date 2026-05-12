@@ -1,0 +1,1 @@
+import React,{useContext}from"react";export const AuthContextInternal=React.createContext(void 0);export const useAuthInternal=()=>{const authInternal=useContext(AuthContextInternal);if(!authInternal)throw new Error("useAuthInternal must be used within AuthProvider");return authInternal};

@@ -1,0 +1,24 @@
+import React from 'react';
+import { InputRef } from '../../types';
+import { DropdownOnChangeEvent, SelectValue } from '../types';
+export declare const Select: React.ForwardRefExoticComponent<Omit<React.InputHTMLAttributes<HTMLInputElement>, "name" | "value" | "label" | "className" | "children" | "onFocus" | "onBlur" | "onChange" | "tooltip" | "disabled" | "placeholder" | "secondaryLabel" | "required" | "readOnly" | "hideLabel" | "labelPosition" | "initialValue" | "displayOnly" | "stateMessages" | "showPlaceholderAsOption"> & {
+    label: import("@jutro/prop-types").IntlMessageShape;
+    children?: React.ReactNode;
+    onChange?: import("../../../..").FieldOnChangeProp<DropdownOnChangeEvent<SelectValue | null>, SelectValue | null, undefined> | undefined;
+    value?: SelectValue | null | undefined;
+    initialValue?: SelectValue | null | undefined;
+    className?: string | undefined;
+    disabled?: boolean | undefined;
+    displayOnly?: boolean | undefined;
+    readOnly?: boolean | undefined;
+    required?: boolean | undefined;
+    labelPosition?: "left" | "top" | undefined;
+    secondaryLabel?: import("@jutro/prop-types").IntlMessageShape | undefined;
+    placeholder?: import("@jutro/prop-types").IntlMessageShape | undefined;
+    showPlaceholderAsOption?: boolean | undefined;
+    tooltip?: import("@jutro/prop-types").FieldsTooltipShape | undefined;
+    onBlur?: ((event: React.FocusEvent<Element, Element>) => void) | undefined;
+    onFocus?: ((event: React.FocusEvent<Element, Element>) => void) | undefined;
+    hideLabel?: boolean | undefined;
+    name?: string | undefined;
+} & import("../../internal/FieldMessage/types").StateMessagesProps & React.RefAttributes<InputRef>>;

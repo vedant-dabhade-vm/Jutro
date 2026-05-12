@@ -1,0 +1,101 @@
+/* stylelint-disable css-modules/no-global-scoped-selector */
+/* stylelint-enable css-modules/no-global-scoped-selector */
+.link {
+  display: inline-block;
+  min-height: var(--JDS-LINK-MIN-HEIGHT, var(--GW-LINK-HEIGHT));
+  color: var(--JDS-COLOR-TEXT-LINK-DEFAULT, var(--GW-LINK-COLOR));
+  text-decoration: none;
+  border-radius: var(--JDS-LINK-BORDER-RADIUS, var(--JDS-BORDER-RADIUS-REGULAR, var(--GW-BORDER-RADIUS)));
+  outline: none;
+  cursor: pointer;
+  vertical-align: baseline;
+  font-family: var(--JDS-FONT-LINK-DEFAULT-FONT-FAMILY);
+  font-size: var(--JDS-FONT-LINK-DEFAULT-FONT-SIZE, var(--GW-FONT-SIZE-BODY));
+  font-weight: var(--JDS-FONT-LINK-DEFAULT-FONT-WEIGHT);
+  letter-spacing: var(--JDS-FONT-LINK-DEFAULT-LETTER-SPACING);
+  line-height: var(--JDS-FONT-LINK-DEFAULT-LINE-HEIGHT, var(--GW-LINE-HEIGHT-BODY));
+  text-decoration: var(--JDS-FONT-LINK-DEFAULT-TEXT-DECORATION);
+  text-transform: var(--JDS-FONT-LINK-DEFAULT-TEXT-CASE);
+}
+.link:focus {
+  outline: none;
+  box-shadow: var(--JDS-LINK-SHADOW-FOCUS, var(--JDS-FOCUS-SHADOW-REGULAR, 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT)));
+}
+.link:focus .text {
+  text-decoration: underline;
+}
+.link:visited {
+  color: var(--JDS-COLOR-TEXT-LINK-VISITED, var(--GW-LINK-COLOR));
+}
+.link:hover {
+  color: var(--JDS-COLOR-TEXT-LINK-HOVER, var(--GW-LINK-COLOR-HOVER));
+}
+.link:active, .link:global(.active) {
+  color: var(--JDS-COLOR-TEXT-LINK-ACTIVE, var(--GW-LINK-COLOR-ACTIVE));
+}
+.link.disabled, .link.disabled:link, .link.disabled:visited, .link.disabled:hover, .link.disabled:active, .link.disabled:focus, .link:global(.disabled), .link:global(.disabled):link, .link:global(.disabled):visited, .link:global(.disabled):hover, .link:global(.disabled):active, .link:global(.disabled):focus {
+  opacity: var(--JDS-LINK-OPACITY-DISABLED, var(--JDS-OPACITY-DISABLED, var(--GW-OPACITY-DISABLED)));
+  color: var(--JDS-COLOR-TEXT-LINK-DEFAULT, var(--GW-LINK-COLOR));
+  cursor: not-allowed;
+  user-select: none;
+  pointer-events: none;
+}
+.link.disabled .text, .link.disabled:link .text, .link.disabled:visited .text, .link.disabled:hover .text, .link.disabled:active .text, .link.disabled:focus .text, .link:global(.disabled) .text, .link:global(.disabled):link .text, .link:global(.disabled):visited .text, .link:global(.disabled):hover .text, .link:global(.disabled):active .text, .link:global(.disabled):focus .text {
+  text-decoration: none;
+}
+.link.inline .text, .link.inline .text:link, .link.inline .text:visited, .link.inline .text:hover, .link.inline .text:active, .link.inline .text:focus {
+  text-decoration: underline;
+}
+.link .icon {
+  margin: var(--JDS-LINK-ICON-MARGIN, 0 var(--JDS-SPACE-2, var(--GW-SPACING-2)));
+  font-size: var(--JDS-LINK-ICON-SIZE, var(--GW-ICON-FONT-SIZE-1));
+  line-height: var(--JDS-LINK-ICON-SIZE, var(--JDS-ICON-SIZE-SMALL, var(--GW-ICON-LINE-HEIGHT)));
+  color: var(--JDS-COLOR-ICON-LINK-DEFAULT);
+}
+.link .icon:active {
+  color: var(--JDS-COLOR-ICON-LINK-ACTIVE);
+}
+.link .icon:hover {
+  color: var(--JDS-COLOR-ICON-LINK-HOVER);
+}
+.link .icon:visited {
+  color: var(--JDS-COLOR-ICON-LINK-VISITED);
+}
+.link .text {
+  text-decoration: none;
+}
+.link .text:hover {
+  font-family: var(--JDS-FONT-LINK-HOVER-FONT-FAMILY);
+  font-size: var(--JDS-FONT-LINK-HOVER-FONT-SIZE, var(--GW-FONT-SIZE-BODY));
+  font-weight: var(--JDS-FONT-LINK-HOVER-FONT-WEIGHT);
+  letter-spacing: var(--JDS-FONT-LINK-HOVER-LETTER-SPACING);
+  line-height: var(--JDS-FONT-LINK-HOVER-LINE-HEIGHT, var(--GW-LINE-HEIGHT-BODY));
+  text-decoration: var(--JDS-FONT-LINK-HOVER-TEXT-DECORATION);
+  text-transform: var(--JDS-FONT-LINK-HOVER-TEXT-CASE);
+}
+.link .text:active, .link .text:global(.active) {
+  font-family: var(--JDS-FONT-LINK-ACTIVE-FONT-FAMILY);
+  font-size: var(--JDS-FONT-LINK-ACTIVE-FONT-SIZE, var(--GW-FONT-SIZE-BODY));
+  font-weight: var(--JDS-FONT-LINK-ACTIVE-FONT-WEIGHT);
+  letter-spacing: var(--JDS-FONT-LINK-ACTIVE-LETTER-SPACING);
+  line-height: var(--JDS-FONT-LINK-ACTIVE-LINE-HEIGHT, var(--GW-LINE-HEIGHT-BODY));
+  text-decoration: var(--JDS-FONT-LINK-ACTIVE-TEXT-DECORATION);
+  text-transform: var(--JDS-FONT-LINK-ACTIVE-TEXT-CASE);
+}
+.link .text:visited {
+  font-family: var(--JDS-FONT-LINK-VISITED-FONT-FAMILY);
+  font-size: var(--JDS-FONT-LINK-VISITED-FONT-SIZE, var(--GW-FONT-SIZE-BODY));
+  font-weight: var(--JDS-FONT-LINK-VISITED-FONT-WEIGHT);
+  letter-spacing: var(--JDS-FONT-LINK-VISITED-LETTER-SPACING);
+  line-height: var(--JDS-FONT-LINK-VISITED-LINE-HEIGHT, var(--GW-LINE-HEIGHT-BODY));
+  text-decoration: var(--JDS-FONT-LINK-VISITED-TEXT-DECORATION);
+  text-transform: var(--JDS-FONT-LINK-VISITED-TEXT-CASE);
+}
+.link .left {
+  margin-left: 0;
+}
+.link .right {
+  margin-right: 0;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../src/internal/Link/Link.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAQA;AAYA;AAiBA;EACE;EACA;EACA;EACA;EACA;EAIA;EACA;EACA;EA1BA;EACA;EAIA;EACA;EACA;EAIA;EACA;;AAkBA;EACE;EACA;;AAKA;EACE;;AAIJ;EACE;;AAGF;EACE;;AAGF;EAEE;;AAhEF;EAsEI;EAIA;EACA;EACA;EACA;;AAEA;EACE;;AAhFN;EAuFI;;AAIJ;EACE;EAIA;EACA;EAIA;;AAEA;EACE;;AAGF;EACE;;AAGF;EACE;;AAIJ;EACE;;AAEA;EA3GF;EACA;EAIA;EACA;EACA;EAIA;EACA;;AAmGE;EA/GF;EACA;EAIA;EACA;EACA;EAIA;EACA;;AAwGE;EApHF;EACA;EAIA;EACA;EACA;EAIA;EACA;;AA6GA;EACE;;AAGF;EACE%22,%22file%22:%22Link.module.css%22%7D */

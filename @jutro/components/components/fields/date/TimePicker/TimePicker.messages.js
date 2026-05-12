@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({placeholder:{id:"jutro-components.fields.TimePicker.placeholder",defaultMessage:"Select time"}});

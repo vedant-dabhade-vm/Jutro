@@ -1,0 +1,27 @@
+.header {
+  height: var(--JDS-HEADER-PANEL-HEIGHT-INTERNAL);
+  min-height: var(--JDS-HEADER-PANEL-HEIGHT-INTERNAL);
+  padding: var(--JDS-HEADER-PANEL-PADDING-INTERNAL);
+  background-color: var(--JDS-HEADER-PANEL-COLOR-BACKGROUND-INTERNAL);
+  box-shadow: var(--JDS-HEADER-PANEL-SHADOW-INTERNAL);
+  transition: 0.2s ease-in-out;
+  z-index: 200;
+}
+
+.relative {
+  position: relative;
+}
+
+.fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../src/components/layout/HeaderPanel/HeaderPanel.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;EACA;;;AAGF;EACE;EACA%22,%22file%22:%22HeaderPanel.module.css%22%7D */

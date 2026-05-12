@@ -1,0 +1,118 @@
+.toggleButton {
+  display: flex;
+  height: var(--JDS-TOGGLE-BUTTON-HEIGHT-MEDIUM-INTERNAL);
+  position: relative;
+  flex: 1 0 0;
+}
+
+.selectedToggle,
+.toggleButton:focus-within {
+  z-index: 10;
+}
+
+.toggleButton + .toggleButton {
+  margin-left: var(--JDS-TOGGLE-BUTTON-GROUP-GAP-INTERNAL);
+}
+
+.toggleButton:first-child .input {
+  border-radius: var(--JDS-TOGGLE-BUTTON-LEFT-BORDER-RADIUS-INTERNAL);
+  border-width: var(--JDS-TOGGLE-BUTTON-LEFT-BORDER-WIDTH-INTERNAL);
+}
+
+.toggleButton:last-child .input {
+  border-radius: var(--JDS-TOGGLE-BUTTON-RIGHT-BORDER-RADIUS-INTERNAL);
+  border-width: var(--JDS-TOGGLE-BUTTON-RIGHT-BORDER-WIDTH-INTERNAL);
+}
+
+.input {
+  appearance: none;
+  border-width: var(--JDS-TOGGLE-BUTTON-CENTER-BORDER-WIDTH-INTERNAL);
+  border-style: solid;
+  border-radius: var(--JDS-TOGGLE-BUTTON-CENTER-BORDER-RADIUS-INTERNAL);
+  border-color: var(--JDS-TOGGLE-BUTTON-COLOR-BORDER-INTERNAL);
+  background-color: var(--JDS-TOGGLE-BUTTON-COLOR-BACKGROUND-INTERNAL);
+  width: 100%;
+  height: 100%;
+}
+.input:focus {
+  outline: none;
+  box-shadow: var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL);
+  border-width: var(--JDS-INPUT-FIELD-BORDER-WIDTH-FOCUS-INTERNAL);
+  border-color: var(--JDS-COLOR-BORDER-FOCUS-INTERNAL);
+}
+.input:hover {
+  background-color: var(--JDS-TOGGLE-BUTTON-COLOR-BACKGROUND-HOVER-INTERNAL);
+}
+.input:hover + .label {
+  color: var(--JDS-TOGGLE-BUTTON-COLOR-TEXT-HOVER-INTERNAL);
+}
+.input:active {
+  background-color: var(--JDS-TOGGLE-BUTTON-COLOR-BACKGROUND-ACTIVE-INTERNAL);
+}
+.input:active + .label {
+  color: var(--JDS-TOGGLE-BUTTON-COLOR-TEXT-ACTIVE-INTERNAL);
+}
+.input:disabled {
+  pointer-events: none;
+}
+
+.label {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-break: anywhere;
+  text-align: center;
+  padding: var(--JDS-TOGGLE-BUTTON-PADDING-INTERNAL);
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  color: var(--JDS-TOGGLE-BUTTON-COLOR-TEXT-INTERNAL);
+  font-family: var(--JDS-FONT-TOGGLE-BUTTON-LABEL-FONT-FAMILY-INTERNAL);
+  font-size: var(--JDS-FONT-TOGGLE-BUTTON-LABEL-FONT-SIZE-INTERNAL);
+  font-weight: var(--JDS-FONT-TOGGLE-BUTTON-LABEL-FONT-WEIGHT-INTERNAL);
+  line-height: var(--JDS-FONT-TOGGLE-BUTTON-LABEL-LINE-HEIGHT-INTERNAL);
+  text-decoration: var(--JDS-FONT-TOGGLE-BUTTON-LABEL-TEXT-DECORATION-INTERNAL);
+  text-transform: var(--JDS-FONT-TOGGLE-BUTTON-LABEL-TEXT-CASE-INTERNAL);
+  letter-spacing: var(--JDS-FONT-TOGGLE-BUTTON-LABEL-LETTER-SPACING-INTERNAL);
+}
+
+.checked {
+  border-style: none;
+  background-color: var(--JDS-TOGGLE-BUTTON-COLOR-BACKGROUND-SELECTED-INTERNAL);
+}
+.checked:hover {
+  background-color: var(--JDS-TOGGLE-BUTTON-COLOR-BACKGROUND-SELECTED-HOVER-INTERNAL);
+}
+.checked:hover + .label {
+  color: var(--JDS-TOGGLE-BUTTON-COLOR-TEXT-SELECTED-HOVER-INTERNAL);
+}
+.checked:active {
+  background-color: var(--JDS-TOGGLE-BUTTON-COLOR-BACKGROUND-SELECTED-ACTIVE-INTERNAL);
+}
+.checked:active + .label {
+  color: var(--JDS-TOGGLE-BUTTON-COLOR-TEXT-SELECTED-ACTIVE-INTERNAL);
+}
+
+.checked + .label {
+  color: var(--JDS-TOGGLE-BUTTON-COLOR-TEXT-SELECTED-INTERNAL);
+  font-family: var(--JDS-FONT-TOGGLE-BUTTON-LABEL-SELECTED-FONT-FAMILY-INTERNAL);
+  font-size: var(--JDS-FONT-TOGGLE-BUTTON-LABEL-SELECTED-FONT-SIZE-INTERNAL);
+  font-weight: var(--JDS-FONT-TOGGLE-BUTTON-LABEL-SELECTED-FONT-WEIGHT-INTERNAL);
+  line-height: var(--JDS-FONT-TOGGLE-BUTTON-LABEL-SELECTED-LINE-HEIGHT-INTERNAL);
+  text-decoration: var(--JDS-FONT-TOGGLE-BUTTON-LABEL-SELECTED-TEXT-DECORATION-INTERNAL);
+  text-transform: var(--JDS-FONT-TOGGLE-BUTTON-LABEL-SELECTED-TEXT-CASE-INTERNAL);
+  letter-spacing: var(--JDS-FONT-TOGGLE-BUTTON-LABEL-SELECTED-LETTER-SPACING-INTERNAL);
+}
+
+.disabled {
+  cursor: not-allowed;
+  opacity: var(--JDS-OPACITY-DISABLED-INTERNAL);
+}
+
+.disabledLabel {
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../src/components/fields/ToggleButton/ToggleButton.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EACA;EACA;EACA;;;AAGF;AAAA;EAEE;;;AAGF;EACE;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;EACA;EACA;EACA;;AAGF;EACE;;AAGF;EACE;;AAGF;EACE;;AAGF;EACE;;AAGF;EACE;;;AAIJ;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA;;AAEA;EACE;;AAKF;EACE;;AAGF;EACE;;AAKF;EACE;;;AAIJ;EACE;EACA;EAGA;EACA;EAGA;EAGA;EAGA;EAGA;;;AAKF;EACE;EACA;;;AAGF;EACE;EACA%22,%22file%22:%22ToggleButton.module.css%22%7D */

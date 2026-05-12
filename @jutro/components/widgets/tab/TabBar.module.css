@@ -1,0 +1,100 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.tabBarContainer {
+  position: relative;
+  display: flex;
+  background: var(--JDS-TAB-HEADER-COLOR-BACKGROUND, var(--JDS-TAB-BAR-COLOR-BACKGROUND-DEPRECATED, var(--GW-TAB-BAR-BACKGROUND-COLOR)));
+  height: var(--JDS-TAB-HEIGHT, var(--GW-TAB-BAR-HEIGHT));
+  font-size: var(--JDS-TAB-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE, var(--GW-FONT-SIZE-BODY)));
+  line-height: var(--JDS-TAB-LINE-HEIGHT, var(--JDS-LINE-HEIGHT-BODY, var(--GW-LINE-HEIGHT-BODY)));
+  border-radius: var(--JDS-TAB-HEADER-BORDER-RADIUS);
+}
+.tabBarContainer .nextTab,
+.tabBarContainer .prevTab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--JDS-TAB-HEIGHT, var(--GW-TAB-BAR-HEIGHT));
+  min-width: var(--JDS-TAB-HEIGHT, var(--GW-TAB-BAR-HEIGHT));
+}
+.tabBarContainer .prevIconButton,
+.tabBarContainer .nextIconButton {
+  height: var(--JDS-TAB-ICON-SIZE, var(--JDS-ICON-BUTTON-PRIMARY-SIZE-MEDIUM, var(--GW-TAB-BAR-NAVIGATION-BUTTON-SIZE)));
+  width: var(--JDS-TAB-ICON-SIZE, var(--JDS-ICON-BUTTON-PRIMARY-SIZE-MEDIUM, var(--GW-TAB-BAR-NAVIGATION-BUTTON-SIZE)));
+}
+.tabBarContainer .prevIconButton i,
+.tabBarContainer .nextIconButton i {
+  font-size: var(--JDS-TAB-ICON-SIZE, var(--GW-ICON-FONT-SIZE-2));
+}
+.tabBarContainer .tabBar {
+  display: flex;
+  flex-grow: 1;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.tabBarContainer .tabBar button {
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+.tabBarContainer .heading {
+  display: inline-block;
+  padding: var(--JDS-TAB-PADDING, 0 var(--GW-SPACING-4));
+  font-weight: var(--JDS-TAB-HEADER-ITEM-FONT-WEIGHT, var(--JDS-FONT-WEIGHT-400-NORMAL, var(--GW-FONT-WEIGHT-REGULAR)));
+  color: var(--JDS-TAB-COLOR-TEXT, var(--GW-TAB-BAR-HEADING-COLOR));
+  box-shadow: none;
+  border-radius: var(--JDS-TAB-BORDER-RADIUS, 0);
+  border: var(--JDS-TAB-HEADER-ITEM-BORDER, none);
+  outline: none;
+  font-size: var(--JDS-TAB-HEADER-ITEM-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE, var(--GW-FONT-SIZE-BODY)));
+  line-height: var(--JDS-TAB-HEADER-ITEM-LINE-HEIGHT, var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT, var(--GW-LINE-HEIGHT-BODY)));
+  background: var(--JDS-TAB-COLOR-BACKGROUND);
+}
+.tabBarContainer .heading:focus {
+  outline: none;
+  box-shadow: inset var(--JDS-TAB-HEADER-ITEM-SHADOW-FOCUS, var(--JDS-FOCUS-SHADOW-REGULAR, 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT)));
+}
+@media (pointer: fine) {
+  .tabBarContainer .heading:hover {
+    color: var(--JDS-TAB-COLOR-TEXT-HOVER, var(--JDS-TAB-BAR-HEADING-COLOR-TEXT-HOVER-DEPRECATED, var(--GW-TAB-BAR-HEADING-COLOR-HOVER)));
+    cursor: pointer;
+    background: var(--JDS-TAB-COLOR-BACKGROUND-HOVER);
+  }
+}
+.tabBarContainer .heading:active {
+  background: var(--JDS-TAB-COLOR-BACKGROUND-ACTIVE);
+  color: var(--JDS-TAB-COLOR-TEXT-ACTIVE);
+}
+.tabBarContainer .heading:global(.active) {
+  font-weight: var(--JDS-TAB-FONT-WEIGHT-ACTIVE, var(--JDS-FONT-WEIGHT-700-BOLD, var(--GW-FONT-WEIGHT-BOLD)));
+  border-width: var(--JDS-TAB-BORDER-WIDTH-SELECTED, 0 0 var(--GW-BORDER-WIDTH) 0);
+  border-style: solid;
+  border-color: var(--JDS-TAB-COLOR-BORDER-SELECTED, var(--JDS-TAB-BAR-HEADING-COLOR-BORDER-ACTIVE-DEPRECATED, var(--GW-TAB-BAR-HEADING-BORDER-COLOR-ACTIVE)));
+  background: var(--JDS-TAB-COLOR-BACKGROUND-SELECTED);
+  color: var(--JDS-TAB-COLOR-TEXT-SELECTED);
+}
+.tabBarContainer .heading:global(.active):active {
+  background: var(--JDS-TAB-COLOR-BACKGROUND-SELECTED-ACTIVE);
+  color: var(--JDS-TAB-COLOR-TEXT-SELECTED-ACTIVE);
+}
+.tabBarContainer .heading:global(.active):hover {
+  background: var(--JDS-TAB-COLOR-BACKGROUND-SELECTED-HOVER);
+  color: var(--JDS-TAB-COLOR-TEXT-SELECTED-HOVER);
+}
+.tabBarContainer .heading:global(.hover) {
+  border-width: var(--JDS-TAB-BORDER-WIDTH-SELECTED, 0 0 var(--GW-BORDER-WIDTH) 0);
+  border-style: solid;
+  border-color: var(--JDS-TAB-COLOR-BORDER-SELECTED, var(--GW-TAB-BAR-HEADING-BORDER-COLOR-ACTIVE));
+}
+.tabBarContainer .heading:disabled, .tabBarContainer .heading[aria-disabled], .tabBarContainer .heading:global(.disabled) {
+  opacity: var(--JDS-TAB-OPACITY-DISABLED, var(--JDS-OPACITY-DISABLED, var(--GW-OPACITY-DISABLED)));
+  color: var(--JDS-TAB-COLOR-TEXT, var(--GW-TAB-BAR-HEADING-COLOR));
+  cursor: not-allowed;
+}
+.tabBarContainer .heading .collapsedTrigger {
+  visibility: hidden;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/widgets/tab/TabBar.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACaA;EACE;EACA;EACA;EAOA;EACA;EAIA;EAIA;;AAEA;AAAA;EAEE;EACA;EACA;EACA;EACA;;AAGF;AAAA;EAEE;EAOA;;AAQA;AAAA;EACE;;AAIJ;EACE;EACA;EACA;EACA;;AAEA;EACE;EACA;EACA;EACA;;AAIJ;EACE;EACA;EACA;EAIA;EACA;EACA;EACA;EACA;EACA;EAIA;EAIA;;AAEA;EACE;EACA;;AAOF;EACE;IACE;IAOA;IACA;;;AAIJ;EACE;EACA;;AAGF;EACE;EAIA;EAIA;EACA;EAOA;EACA;;AAEA;EACE;EACA;;AAGF;EACE;EACA;;AAIJ;EACE;EAIA;EACA;;AAMF;EAGE;EAIA;EACA;;AAGF;EACE%22,%22file%22:%22TabBar.module.css%22%7D */

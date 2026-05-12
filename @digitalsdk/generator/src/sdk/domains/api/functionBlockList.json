@@ -1,0 +1,21 @@
+{
+    "CC": {
+        "claim": ["getOpenApiSchema", "generateDocs"],
+        "common": ["getOpenApiSchema", "generateDocs"],
+        "composite": ["getOpenApiSchema", "generateDocs"]
+    },
+    "PC": {
+        "account": ["purgeAccount", "getOpenApiSchema", "generateDocs"],
+        "common": ["getOpenApiSchema", "generateDocs"],
+        "composite": ["getOpenApiSchema", "generateDocs"],
+        "job": ["getJobApiOpenApiSchema", "generateDocs"],
+        "policy": ["getOpenApiSchema", "generateDocs"],
+        "productdefinition": [
+            "importEdition",
+            "importTemplate",
+            "importXMind",
+            "getOpenApiSchema",
+            "generateDocs"
+        ]
+    }
+}

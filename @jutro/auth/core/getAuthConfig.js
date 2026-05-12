@@ -1,0 +1,1 @@
+import{getConfigValue}from"@jutro/config";export const getAuthConfig=()=>({isPassiveTokenRenewalEnabled:Boolean(getConfigValue("JUTRO_AUTH_USE_PASSIVE_TOKEN_RENEWALS",!1))});

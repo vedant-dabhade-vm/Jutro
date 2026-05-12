@@ -1,0 +1,1 @@
+import"core-js/modules/es.string.replace.js";export function formatTemplatedString(string,variableName,value){return string&&"string"==typeof string?string.startsWith("{")&&string.endsWith("}")&&string.slice(1,string.length-1)===variableName?value:string.replace(new RegExp("{".concat(variableName,"}"),"g"),value):value}

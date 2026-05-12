@@ -1,0 +1,25 @@
+.dateTimeZoneField {
+  grid-template-rows: min-content;
+}
+
+.fieldContainer {
+  display: contents;
+}
+
+.disabled {
+  opacity: var(--GW-OPACITY-DISABLED);
+  pointer-events: auto;
+}
+
+.timeZoneLabel {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.timeZoneField {
+  grid-column: 3;
+  grid-row: 2;
+  min-width: 10rem;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../src/widgets/inputs/date/DateTimeZoneField/DateTimeZoneField.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;;;AAGF;EACE;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;EACA%22,%22file%22:%22DateTimeZoneField.module.css%22%7D */

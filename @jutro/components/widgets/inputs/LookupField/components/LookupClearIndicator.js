@@ -1,0 +1,1 @@
+import{GenericSelectComponents as components}from"../../GenericSelectControl/GenericSelectControl_DEPRECATED";import{withClassName}from"../helper";components.ClearIndicator;export const LookupClearIndicator=withClassName(components.ClearIndicator,["selectIcon","cancel"],["cancelIcon"]);

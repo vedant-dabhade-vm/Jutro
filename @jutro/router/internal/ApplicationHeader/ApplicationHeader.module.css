@@ -1,0 +1,277 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.applicationHeader.applicationHeader {
+  background-color: var(--JDS-HEADER-COLOR-BACKGROUND, var(--GW-HEADER-BACKGROUND-COLOR));
+  border: none;
+  height: var(--JDS-HEADER-HEIGHT, var(--GW-HEADER-HEIGHT));
+  position: relative;
+  box-shadow: none;
+}
+
+.subApplicationHeader.subApplicationHeader {
+  align-items: center;
+  display: flex;
+  height: var(--JDS-HEADER-SUBHEADER-HEIGHT, var(--GW-SUBHEADER-HEIGHT));
+  padding: 0 var(--GW-LAYOUT-6);
+  background: var(--JDS-TOP-NAVIGATION-COLOR-BACKGROUND, var(--GW-TOP-NAV-BACKGROUND-COLOR));
+  box-shadow: var(--GW-SHADOW-2);
+  position: relative;
+  z-index: var(--GW-Z-INDEX-1);
+}
+.subApplicationHeader.subApplicationHeader :global(.opened) .navigationDropDown.navItem {
+  background-color: var(--JDS-TOP-NAVIGATION-ITEM-COLOR-BACKGROUND-ACTIVE, var(--GW-TOP-NAV-ITEM-BACKGROUND-COLOR-ACTIVE));
+}
+.subApplicationHeader.subApplicationHeader :global(.opened) .navigationDropDown.navItem::after {
+  height: var(--GW-TOP-NAV-ITEM-UNDERLINE-WIDTH);
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  content: "";
+  background-color: var(--JDS-TOP-NAVIGATION-ITEM-SELECT-INDICATOR-COLOR-BACKGROUND, var(--GW-TOP-NAV-ITEM-FOCUS-OUTLINE-COLOR));
+}
+.subApplicationHeader.subApplicationHeader .navItem {
+  height: 100%;
+  color: var(--JDS-TOP-NAVIGATION-ITEM-COLOR-TEXT, var(--GW-TOP-NAV-ITEM-COLOR));
+  padding: 0 var(--GW-SPACING-4);
+}
+.subApplicationHeader.subApplicationHeader .navItem:hover {
+  background-color: var(--JDS-TOP-NAVIGATION-ITEM-COLOR-BACKGROUND-HOVER, var(--GW-TOP-NAV-ITEM-BACKGROUND-COLOR-HOVER));
+}
+.subApplicationHeader.subApplicationHeader .navItem:hover::after, .subApplicationHeader.subApplicationHeader .navItem:focus::after {
+  height: var(--GW-TOP-NAV-ITEM-UNDERLINE-WIDTH);
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  content: "";
+  background-color: var(--JDS-TOP-NAVIGATION-ITEM-SELECT-INDICATOR-COLOR-BACKGROUND, var(--GW-TOP-NAV-ITEM-FOCUS-OUTLINE-COLOR));
+}
+
+.hiddenOverflow.hiddenOverflow {
+  overflow: hidden;
+}
+
+.headerActions.headerActions {
+  display: flex;
+  justify-content: flex-end;
+  margin-left: initial;
+  padding-left: var(--GW-SPACING-6);
+  z-index: var(--GW-Z-INDEX-1);
+  align-items: center;
+}
+.headerActions.headerActions > *:not(:last-child) {
+  margin-right: var(--GW-SPACING-5);
+}
+@media (min-width: 1025px) {
+  .headerActions.headerActions {
+    flex: 0 0 auto;
+  }
+}
+
+.logoWrapper.logoWrapper {
+  display: flex;
+  flex: 1 0 0;
+  min-width: 0;
+}
+.logoWrapper.logoWrapper img {
+  object-fit: contain;
+}
+@media (min-width: 1025px) {
+  .logoWrapper.logoWrapper {
+    padding-right: var(--GW-SPACING-6);
+  }
+}
+@media (max-width: 1024px) {
+  .logoWrapper.logoWrapper {
+    justify-content: center;
+  }
+}
+
+@media (min-width: 1025px) {
+  .logoWrapperHasSearch.logoWrapperHasSearch {
+    flex: 0 0 calc(50% - var(--GW-HEADER-SEARCH-MAX-WIDTH) / 2);
+  }
+}
+
+.applicationLogoTitleLink.applicationLogoTitleLink {
+  padding: 0.25rem;
+  height: var(--JDS-HEADER-LOGO-HEIGHT, var(--GW-HEADER-LOGO-SIZE));
+  min-width: 0;
+  outline: none;
+  text-decoration: none;
+  z-index: var(--GW-Z-INDEX-1);
+  border-radius: var(--GW-BORDER-RADIUS);
+  border: 1px solid transparent;
+}
+.applicationLogoTitleLink.applicationLogoTitleLink:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-DARK);
+  border-color: var(--GW-HEADER-BUTTON-FOCUS-BORDER-COLOR);
+}
+.applicationLogoTitleLink.applicationLogoTitleLink:hover {
+  background-color: var(--GW-BUTTON-INVERSE-BACKGROUND-COLOR-HOVER);
+}
+.applicationLogoTitleLink.applicationLogoTitleLink:active {
+  background-color: var(--GW-BUTTON-INVERSE-BACKGROUND-COLOR-ACTIVE);
+}
+.applicationLogoTitleLink.applicationLogoTitleLink .applicationLogo {
+  min-height: initial;
+  height: 100%;
+}
+
+.moreButtonDropdown.moreButtonDropdown {
+  height: 100%;
+}
+
+.moreMenuItem.moreMenuItem {
+  display: flex !important;
+}
+
+.activeNavItem.activeNavItem {
+  height: 100%;
+  background-color: var(--JDS-TOP-NAVIGATION-ITEM-COLOR-BACKGROUND-ACTIVE, var(--GW-TOP-NAV-ITEM-BACKGROUND-COLOR-ACTIVE));
+  color: var(--JDS-TOP-NAVIGATION-ITEM-COLOR-TEXT-ACTIVE, var(--GW-TOP-NAV-ITEM-COLOR-ACTIVE));
+}
+.activeNavItem.activeNavItem::after {
+  height: var(--GW-TOP-NAV-ITEM-UNDERLINE-WIDTH);
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  content: "";
+  background-color: var(--JDS-TOP-NAVIGATION-ITEM-SELECT-INDICATOR-COLOR-BACKGROUND, var(--GW-TOP-NAV-ITEM-FOCUS-OUTLINE-COLOR));
+}
+.activeNavItem.activeNavItem:hover {
+  background-color: var(--JDS-TOP-NAVIGATION-ITEM-COLOR-BACKGROUND-HOVER, var(--GW-TOP-NAV-ITEM-BACKGROUND-COLOR-HOVER));
+}
+
+.headerActionButton.headerActionButton {
+  --GW-BURGER-MENU-BUTTON-SIZE: var(--GW-HEADER-BUTTON-HEIGHT);
+  padding: 0;
+  width: var(--GW-HEADER-BUTTON-HEIGHT);
+  height: var(--GW-HEADER-BUTTON-HEIGHT);
+  outline: none;
+}
+.headerActionButton.headerActionButton:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-DARK);
+  border: 1px solid var(--GW-HEADER-BUTTON-FOCUS-BORDER-COLOR);
+  background-color: transparent;
+}
+
+.burgerMenuSidebarStyledContent.burgerMenuSidebarStyledContent {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+
+.burgerMenuAvatar.burgerMenuAvatar {
+  padding-top: var(--GW-SPACING-3);
+  padding-bottom: var(--GW-SPACING-3);
+}
+
+.burgerMenuWrapper.burgerMenuWrapper {
+  flex: 0 0 auto;
+}
+@media (max-width: 1024px) {
+  .burgerMenuWrapper.burgerMenuWrapper {
+    padding-right: var(--GW-SPACING-6);
+  }
+}
+
+.burgerMenuLink.burgerMenuLink {
+  padding: 0.5rem 1.5rem;
+}
+
+.contextSwitcher.contextSwitcher {
+  padding: 0 var(--GW-LAYOUT-6);
+}
+
+.navigationBar.navigationBar {
+  width: 100%;
+}
+
+.helpIcon.helpIcon {
+  outline: none;
+  color: var(--GW-BUTTON-INVERSE-COLOR);
+}
+.helpIcon.helpIcon, .helpIcon.helpIcon:hover, .helpIcon.helpIcon:active {
+  text-decoration: none;
+}
+.helpIcon.helpIcon:hover:not(:active) {
+  background-color: var(--GW-BUTTON-INVERSE-BACKGROUND-COLOR-HOVER);
+}
+.helpIcon.helpIcon .icon {
+  pointer-events: none;
+}
+
+.helpIconText {
+  display: flex;
+}
+
+.centerWrapper.centerWrapper {
+  display: flex;
+  flex: 0 1 var(--GW-HEADER-SEARCH-MAX-WIDTH);
+  justify-content: center;
+  min-width: var(--GW-HEADER-SEARCH-MAX-WIDTH);
+  margin-right: auto;
+}
+
+.logoTitleText.logoTitleText {
+  color: var(--GW-TEXT-COLOR-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.languageSelectorButton.languageSelectorButton {
+  box-shadow: none;
+  background-color: transparent;
+  border-color: transparent;
+  color: var(--GW-BUTTON-INVERSE-COLOR);
+  font-size: var(--GW-ICON-FONT-SIZE-2);
+}
+.languageSelectorButton.languageSelectorButton:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-DARK);
+  border: 1px solid var(--GW-HEADER-BUTTON-FOCUS-BORDER-COLOR);
+  background-color: transparent;
+}
+.languageSelectorButton.languageSelectorButton:hover, .languageSelectorButton.languageSelectorButton:active:focus, .languageSelectorButton.languageSelectorButton:active:focus:hover {
+  background-color: transparent;
+}
+
+.customComponentWrapper.customComponentWrapper {
+  display: flex;
+  flex: 0 0 auto;
+  padding-left: var(--GW-LAYOUT-6);
+}
+
+.subApplicationNavigation.subApplicationNavigation {
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  position: relative;
+}
+
+.withLightFocusOnApplicationHeader.withLightFocusOnApplicationHeader {
+  min-width: var(--GW-HEADER-AVATAR-SIZE);
+  width: var(--GW-HEADER-AVATAR-SIZE);
+  height: var(--GW-HEADER-AVATAR-SIZE);
+  font-size: calc(var(--GW-HEADER-AVATAR-SIZE) / 1.75);
+  position: relative;
+}
+.withLightFocusOnApplicationHeader.withLightFocusOnApplicationHeader:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-DARK);
+}
+.withLightFocusOnApplicationHeader.withLightFocusOnApplicationHeader:focus::after {
+  content: "";
+  display: block;
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--GW-HEADER-AVATAR-BORDER-COLOR-FOCUS);
+  border-radius: 50%;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/internal/ApplicationHeader/ApplicationHeader.module.scss%22,%22../../../../../node_modules/@jutro/theme/assets/sass/mixins/breakpoints-mixins.scss%22,%22../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACYA;EACE;EAMA;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;EAIA;EACA;EACA;;AAME;EACE;;AAKA;EA7CJ;EACA;EACA;EACA;EACA;EACA;EACA,kBAyCQ;;AASR;EACE;EACA;EAIA;;AAEA;EACE;;AAMF;EAvEF;EACA;EACA;EACA;EACA;EACA;EACA,kBAoEM;;;AASR;EACE;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;;AClEA;EDyDJ;IAaI;;;;AAIJ;EACE;EACA;EACA;;AAEA;EACE;;AChFA;ED0EJ;IAUI;;;ACvEA;ED6DJ;IAcI;;;;ACxFA;ED4FJ;IAEI;;;;AAIJ;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AEzIA;EAUA;EAKE,YAPU;EFoIV;;AAGF;EACE;;AAGF;EACE;;AAGF;EACE;EACA;;;AAIJ;EACE;;;AAGF;EACE;;;AAGF;EACE;EACA;EAIA;;AAKA;EA/KA;EACA;EACA;EACA;EACA;EACA;EACA,kBA2KI;;AAOJ;EACE;;;AAOJ;EACE;EAEA;EACA;EACA;EACA;;AEvMA;EAUA;EAKE,YAPU;EFkMV;EACA;;;AAQJ;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;;AClLE;EDiLJ;IAII;;;;AAIJ;EACE;;;AAGF;EACE;;;AAKF;EACE;;;AAGF;EACE;EACA;;AAEA;EAGE;;AAGF;EACE;;AAGF;EACE;;;AAIJ;EACE;;;AAGF;EACE;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;;AE9RA;EAUA;EAKE,YAPU;EFyRV;EACA;;AAGF;EAGE;;;AAIJ;EACE;EACA;EACA;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;;AE7TA;EAUA;EAKE,YAPU;;AFwTV;EACE;EACA;EACA;EACA;EACA;EACA%22,%22file%22:%22ApplicationHeader.module.css%22%7D */

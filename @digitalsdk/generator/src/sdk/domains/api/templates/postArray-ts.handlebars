@@ -1,0 +1,21 @@
+{{!-- {{Common js docs partial found in templates/common/jsDocsArray.ts.handlebars}} --}}
+{{> jsDocsArrayPartial }}
+{{!-- {{Common method partial found in templates/common/methodArray.ts.handlebars}} --}}
+{{> methodArrayPartial }} {
+        const { backendUrl, restService } = getSdkConfig();
+        const apiBaseUrl = getApiBaseUrl(backendUrl);
+        const postArrayUrl = `${apiBaseUrl}{{methodUrl}}`;
+{{#if requestInfo}}
+        const payload = ({{requestInfo.name}}) ?
+            {
+                data: {
+                    attributes: {{requestInfo.name}},
+                },
+            }
+            : undefined;
+{{else}}
+        const payload = undefined;
+{{/if}}
+        
+        return apiPostArray<Array<{{resourceType}}>>(restService, postArrayUrl, payload, opts, unwrapper, restService.anonymousTokenStorage?.getAccessToken());
+    }

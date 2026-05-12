@@ -1,0 +1,1 @@
+import"core-js/modules/es.array.unscopables.flat-map.js";import React from"react";import{useTranslator}from"@jutro/locale";export const useGroupDisplayOnlyText=(children,selectedValue)=>{const translator=useTranslator();return React.Children.toArray(children).filter(React.isValidElement).flatMap((child=>child.props.value===selectedValue?translator(child.props.label):[]))[0]};
