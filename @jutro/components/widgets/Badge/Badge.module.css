@@ -1,0 +1,81 @@
+.badgeContainer {
+  display: inline-flex;
+}
+
+.badge {
+  font-weight: var(--JDS-BADGE-FONT-WEIGHT, var(--GW-FONT-WEIGHT-SEMI-BOLD));
+  border-radius: var(--JDS-BADGE-BORDER-RADIUS, var(--GW-BORDER-RADIUS-FULL));
+  height: var(--JDS-BADGE-HEIGHT, var(--GW-INFO-LABEL-SIZE));
+  min-width: var(--JDS-BADGE-MIN-WIDTH, var(--GW-INFO-LABEL-SIZE));
+  padding: var(--JDS-BADGE-PADDING, 0);
+}
+.badge.longBadge {
+  padding: var(--JDS-BADGE-PADDING, 0 var(--GW-SPACING-3));
+}
+.badge.primary {
+  color: var(--JDS-BADGE-COLOR-TEXT, var(--GW-BADGE-PRIMARY-COLOR));
+  background-color: var(--JDS-BADGE-COLOR-BACKGROUND, var(--GW-BADGE-PRIMARY-BACKGROUND-COLOR));
+  --PRIMARY-BORDER: var(--JDS-BADGE-COLOR-BORDER)
+    var(--JDS-BADGE-BORDER-WIDTH) solid;
+  border: var(--PRIMARY-BORDER, transparent 0 none);
+}
+.badge.notification {
+  color: var(--JDS-BADGE-NOTIFICATION-COLOR-TEXT, var(--GW-BADGE-NOTIFICATION-COLOR));
+  background-color: var(--JDS-BADGE-NOTIFICATION-COLOR-BACKGROUND, var(--GW-BADGE-NOTIFICATION-BACKGROUND-COLOR));
+  box-shadow: var(--JDS-BADGE-NOTIFICATION-SHADOW, var(--GW-SHADOW-1));
+  --NOTIFICATION-BORDER: var(--JDS-BADGE-NOTIFICATION-COLOR-BORDER)
+    var(--JDS-BADGE-NOTIFICATION-BORDER-WIDTH) solid;
+  border: var(--NOTIFICATION-BORDER, var(--GW-BADGE-NOTIFICATION-BORDER));
+}
+.badge.inverse {
+  color: var(--JDS-BADGE-INVERSE-COLOR-TEXT, var(--GW-BADGE-INVERSE-COLOR));
+  background-color: var(--JDS-BADGE-INVERSE-COLOR-BACKGROUND, var(--GW-BADGE-INVERSE-BACKGROUND-COLOR));
+  --INVERSE-BORDER: var(--JDS-BADGE-INVERSE-COLOR-BORDER)
+    var(--JDS-BADGE-INVERSE-BORDER-WIDTH) solid;
+  border: var(--INVERSE-BORDER, transparent 0 none);
+}
+.badge.error {
+  color: var(--JDS-BADGE-ERROR-COLOR-TEXT, var(--GW-TEXT-COLOR-3));
+  background-color: var(--JDS-BADGE-ERROR-COLOR-BACKGROUND, var(--GW-COLOR-ERROR));
+  --ERROR-BORDER: var(--JDS-BADGE-ERROR-COLOR-BORDER)
+    var(--JDS-BADGE-ERROR-BORDER-WIDTH) solid;
+  border: var(--ERROR-BORDER, transparent 0 none);
+}
+.badge.info {
+  color: var(--JDS-BADGE-INFORMATION-COLOR-TEXT, var(--GW-TEXT-COLOR-3));
+  background-color: var(--JDS-BADGE-INFORMATION-COLOR-BACKGROUND, var(--GW-COLOR-INFO));
+  --INFORMATION-BORDER: var(--JDS-BADGE-INFORMATION-COLOR-BORDER)
+    var(--JDS-BADGE-INFORMATION-BORDER-WIDTH) solid;
+  border: var(--INFORMATION-BORDER, transparent 0 none);
+}
+.badge.success {
+  color: var(--JDS-BADGE-SUCCESS-COLOR-TEXT, var(--GW-TEXT-COLOR-3));
+  background-color: var(--JDS-BADGE-SUCCESS-COLOR-BACKGROUND, var(--GW-COLOR-SUCCESS));
+  --SUCCESS-BORDER: var(--JDS-BADGE-SUCCESS-COLOR-BORDER)
+    var(--JDS-BADGE-SUCCESS-BORDER-WIDTH) solid;
+  border: var(--SUCCESS-BORDER, transparent 0 none);
+}
+.badge.warning {
+  color: var(--JDS-BADGE-WARNING-COLOR-TEXT, var(--GW-TEXT-COLOR-1));
+  background-color: var(--JDS-BADGE-WARNING-COLOR-BACKGROUND, var(--GW-COLOR-WARNING));
+  --WARNING-BORDER: var(--JDS-BADGE-WARNING-COLOR-BORDER)
+    var(--JDS-BADGE-WARNING-BORDER-WIDTH) solid;
+  border: var(--WARNING-BORDER, transparent 0 none);
+}
+.badge.neutral {
+  color: var(--JDS-BADGE-NEUTRAL-COLOR-TEXT, var(--GW-TEXT-COLOR-1));
+  background-color: var(--JDS-BADGE-NEUTRAL-COLOR-BACKGROUND, var(--GW-BACKGROUND-COLOR-ELEMENT));
+  --NEUTRAL-BORDER: var(--JDS-BADGE-NEUTRAL-COLOR-BORDER)
+    var(--JDS-BADGE-NEUTRAL-BORDER-WIDTH) solid;
+  border: var(--NEUTRAL-BORDER, transparent 0 none);
+}
+
+.liveRegionContext {
+  display: block;
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  width: 1px;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../src/widgets/Badge/Badge.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAEA;EACE;;;AAGF;EACE;EACA;EACA;EACA;EACA;;AAEA;EACE;;AAGF;EACE;EACA;EAKA;AAAA;EAGA;;AAGF;EACE;EAIA;EAIA;EAEA;AAAA;EAGA;;AAGF;EACE;EACA;EAKA;AAAA;EAGA;;AAGF;EACE;EACA;EAKA;AAAA;EAGA;;AAGF;EACE;EACA;EAKA;AAAA;EAGA;;AAGF;EACE;EACA;EAKA;AAAA;EAGA;;AAGF;EACE;EACA;EAKA;AAAA;EAGA;;AAGF;EACE;EACA;EAKA;AAAA;EAGA;;;AAIJ;EACE;EACA;EACA;EACA;EACA%22,%22file%22:%22Badge.module.css%22%7D */

@@ -1,0 +1,88 @@
+/**
+* 'Expand' animation
+*/
+.expand_enter.expand_enter_active {
+  transition: height 400ms ease;
+}
+
+.expand_exit {
+  transition: height 200ms ease;
+}
+
+/*
+* 'Insert' animations
+* This is an example of simple transitions
+*/
+.insert_enter {
+  opacity: 0.01;
+  transform: translateX(-30px);
+}
+
+.insert_enter.insert_enter_active {
+  opacity: 1;
+  transform: translateX(0);
+  transition: opacity 400ms ease-out, transform 400ms cubic-bezier(0.18, 0.89, 0.32, 1.28);
+}
+
+.insert_exit {
+  opacity: 1;
+}
+
+.insert_exit.insert_exit_active {
+  opacity: 0.01;
+  transition: opacity 200ms ease-in;
+}
+
+/*
+* 'Highlight' animations
+* This is an example of animation/keyframes instead of simple transitions
+*/
+.highlight_enter.highlight_enter_active {
+  animation: highlight-in 0.5s;
+}
+
+.highlight_exit.highlight_exit_active {
+  animation: highlight-in 0.5s reverse;
+}
+
+@keyframes highlight-in {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    background-color: rgba(0, 0, 0, 0.3);
+  }
+  100% {
+    opacity: 1;
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+}
+/*
+* 'Reveal' animations
+* This pattern shows how to apply the same transition animation on the enter and exit (reversing direction)
+*/
+.reveal_base {
+  overflow: hidden;
+}
+
+.reveal_enter {
+  transition: 400ms ease-out all;
+}
+
+.reveal_exit {
+  transition: 400ms ease-in all;
+}
+
+.reveal_exit.reveal_exit_active,
+.reveal_enter {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+
+.reveal_enter.reveal_enter_active,
+.reveal_exit {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../src/internal/AnimationGroup/AnimationGroup.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAIA;AAAA;AAAA;AAIA;EACE;;;AAIF;EACE;;;AAGF;AAAA;AAAA;AAAA;AAKA;EACE;EACA;;;AAGF;EACE;EACA;EACA,YACE;;;AAKJ;EACE;;;AAGF;EACE;EACA;;;AAGF;AAAA;AAAA;AAAA;AAKA;EACE;;;AAIF;EACE;;;AAIF;EAIE;IACE;;EAGF;IACE,kBARiC;;EAWnC;IACE;IACA,kBAZkC;;;AAgBtC;AAAA;AAAA;AAAA;AAKA;EACE;;;AAIF;EACE;;;AAGF;EACE;;;AAIF;AAAA;EAEE;EACA;;;AAIF;AAAA;EAEE;EACA%22,%22file%22:%22AnimationGroup.module.css%22%7D */

@@ -1,0 +1,1 @@
+export default function copyJSON(text){const tmp=document.createElement("TEXTAREA"),focus=document.activeElement,formattedJson=JSON.stringify(text,void 0,2);tmp.value=formattedJson,document.body.appendChild(tmp),tmp.select(),navigator.clipboard.writeText(formattedJson),document.body.removeChild(tmp),focus.focus()}

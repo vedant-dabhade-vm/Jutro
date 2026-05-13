@@ -1,0 +1,1 @@
+import isPlainObject from"lodash/isPlainObject";export function isMetadataJSON(metadata){return isPlainObject(metadata)&&"jutro"in metadata}export function isMetadataFloorPlan(metadata){return isPlainObject(metadata)&&"floorplan"===metadata.type}

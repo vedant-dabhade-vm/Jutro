@@ -1,0 +1,34 @@
+{
+  "name": "@jutro/transport",
+  "description": "Provides transport services for Jutro",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@jutro/config": "10.10.10",
+    "@jutro/events": "10.10.10",
+    "@jutro/logger": "10.10.10",
+    "@jutro/platform": "10.10.10",
+    "node-fetch": "2.6.7",
+    "zipkin": "0.22.0",
+    "zipkin-instrumentation-fetch": "0.22.0",
+    "zipkin-transport-http": "0.22.0"
+  },
+  "peerDependencies": {
+    "@jutro/auth": "10.10.10",
+    "core-js": "3.39.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "peerDependenciesMeta": {
+    "@jutro/auth": {
+      "optional": true
+    }
+  },
+  "sideEffects": false,
+  "engines": {},
+  "module": "./index.js"
+}

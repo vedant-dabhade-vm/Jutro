@@ -1,0 +1,81 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--JDS-TAG-MIN-HEIGHT, var(--GW-TAG-MIN-HEIGHT));
+  max-width: var(--JDS-TAG-MAX-WIDTH, calc(var(--GW-TAG-LABEL-MAX-WIDTH) + var(--GW-TAG-BUTTON-SIZE)));
+  padding: var(--JDS-TAG-PADDING, var(--GW-SPACING-1) 0);
+  border-radius: var(--JDS-TAG-BORDER-RADIUS, var(--GW-BORDER-RADIUS));
+  background-color: var(--JDS-TAG-COLOR-BACKGROUND, var(--GW-TAG-BACKGROUND-COLOR));
+  gap: var(--JDS-TAG-GAP, 0);
+  cursor: default;
+  color: var(--JDS-TAG-COLOR-TEXT);
+}
+.tag:hover {
+  background-color: var(--JDS-TAG-COLOR-BACKGROUND-HOVER, var(--GW-TAG-BACKGROUND-COLOR-HOVER));
+}
+.tag:focus-within {
+  box-shadow: inset var(--JDS-TAG-SHADOW-FOCUS, 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT));
+  outline: none;
+}
+.tag:active, .tag:global(.active) {
+  background-color: var(--JDS-TAG-COLOR-BACKGROUND-ACTIVE, var(--GW-TAG-BACKGROUND-COLOR-ACTIVE));
+}
+.tag.disabled, .tag:global(.disabled) {
+  opacity: var(--JDS-TAG-OPACITY-DISABLED, var(--GW-OPACITY-DISABLED));
+  cursor: not-allowed;
+}
+.tag.disabled:hover, .tag.disabled:active, .tag:global(.disabled):hover, .tag:global(.disabled):active {
+  background-color: var(--JDS-TAG-COLOR-BACKGROUND, var(--GW-TAG-BACKGROUND-COLOR));
+}
+
+.noGap {
+  gap: 0;
+}
+
+.label {
+  max-width: var(--JDS-TAG-LABEL-MAX-WIDTH, var(--GW-TAG-LABEL-MAX-WIDTH));
+  margin: var(--JDS-TAG-LABEL-MARGIN, 0 0 0 var(--GW-SPACING-3));
+  font-size: var(--JDS-TAG-LABEL-FONT-SIZE, var(--JDS-FONT-LABEL-SMALL-FONT-SIZE, var(--GW-FONT-SIZE-SUBTEXT)));
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.deleteButtonWrapper {
+  display: inline-flex;
+  margin: var(--JDS-TAG-BUTTON-MARGIN, 0 var(--GW-SPACING-3) 0 var(--GW-SPACING-1));
+}
+.deleteButtonWrapper.empty {
+  margin-left: 0;
+}
+
+.deleteButtonWrapper > div {
+  display: flex;
+  align-items: center;
+}
+
+.deleteButton {
+  padding: var(--JDS-TAG-BUTTON-PADDING, 0);
+  border: none;
+  width: var(--JDS-TAG-ICON-SIZE, var(--GW-TAG-BUTTON-SIZE));
+  height: var(--JDS-TAG-ICON-SIZE, var(--GW-TAG-BUTTON-SIZE));
+}
+.deleteButton, .deleteButton:hover, .deleteButton:active {
+  background-color: transparent;
+}
+.deleteButton:focus {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+.deleteButton i,
+.deleteButton svg {
+  color: var(--JDS-TAG-ICON-COLOR-ICON, var(--GW-TAG-BUTTON-COLOR));
+  font-size: var(--JDS-TAG-ICON-SIZE, var(--GW-ICON-FONT-SIZE-1));
+  line-height: var(--JDS-TAG-ICON-SIZE, var(--GW-ICON-LINE-HEIGHT));
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/widgets/Tag/Tag.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACaA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EAIA;EACA;EACA;;AAEA;EACE;;AAMF;EACE;EAEA;;AAGF;EAEE;;AAMF;EAEE;EACA;;AAEA;EAEE;;;AASN;EACE;;;AAGF;EACE;EACA;EACA;EAIA;EACA;EACA;;;AAGF;EACE;EACA;;AAKA;EACE;;;AAIJ;EACE;EACA;;;AAGF;EACE;EACA;EACA;EACA;;AAEA;EAGE;;AAGF;EACE;EACA;EACA;;AAGF;AAAA;EAEE;EACA;EACA%22,%22file%22:%22Tag.module.css%22%7D */

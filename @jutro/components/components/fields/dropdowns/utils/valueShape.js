@@ -1,0 +1,1 @@
+import PropTypes from"prop-types";import{intlMessageShape}from"@jutro/prop-types";const valuePropTypes={id:PropTypes.string.isRequired,label:intlMessageShape.isRequired};export const valueShape=PropTypes.shape(valuePropTypes);

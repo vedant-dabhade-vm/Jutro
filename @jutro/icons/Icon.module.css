@@ -1,0 +1,24 @@
+.icon {
+  min-height: 1em;
+  min-width: 1em;
+  height: 1em;
+  width: 1em;
+  fill: currentcolor;
+}
+
+.iconSizeSmall {
+  line-height: var(--JDS-ICON-SIZE-SMALL, var(--GW-ICON-LINE-HEIGHT));
+  font-size: var(--JDS-ICON-SIZE-SMALL, var(--GW-ICON-FONT-SIZE-1));
+}
+
+.iconSizeMedium {
+  line-height: var(--JDS-ICON-SIZE-MEDIUM, var(--GW-ICON-LINE-HEIGHT));
+  font-size: var(--JDS-ICON-SIZE-MEDIUM, var(--GW-ICON-FONT-SIZE-2));
+}
+
+.iconSizeLarge {
+  line-height: var(--JDS-ICON-SIZE-LARGE, var(--GW-ICON-LINE-HEIGHT));
+  font-size: var(--JDS-ICON-SIZE-LARGE, var(--GW-ICON-FONT-SIZE-3));
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../src/Icon.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA%22,%22file%22:%22Icon.module.css%22%7D */

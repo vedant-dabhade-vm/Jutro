@@ -1,0 +1,1 @@
+import{createContext}from"react";import{getDefaultCountry}from"./config";const CountryContext=createContext({get defaultCountryCode(){return getDefaultCountry()}});export const CountryContextProvider=CountryContext.Provider;export const CountryContextConsumer=CountryContext.Consumer;export default CountryContext;

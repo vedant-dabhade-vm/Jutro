@@ -1,0 +1,1 @@
+export const getGridColumns=(columns,repeat)=>{if(repeat)return{gridColumns:"repeat(".concat(repeat,", ").concat(columns.join(" "),")"),hasHiddenColumns:!1};const filteredColumns=columns.filter((column=>"0fr"!==column));return{gridColumns:filteredColumns.join(" "),hasHiddenColumns:columns.length!==filteredColumns.length}};

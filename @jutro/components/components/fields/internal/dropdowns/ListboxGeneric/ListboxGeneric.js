@@ -1,0 +1,1 @@
+import _objectWithoutProperties from"@babel/runtime-corejs3/helpers/objectWithoutProperties";const _excluded=["children"];import React from"react";import{Listbox}from"@headlessui/react";export const ListboxGeneric=_ref=>{let children=_ref.children,props=_objectWithoutProperties(_ref,_excluded);return React.createElement(Listbox,props,children)};

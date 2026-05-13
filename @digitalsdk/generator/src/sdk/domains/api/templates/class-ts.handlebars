@@ -1,0 +1,19 @@
+/* istanbul ignore file */
+/* eslint-disable */
+{{!-- {{Common imports partial for API classes found in templates/common/commonApiClassImports-partial.ts.handlebars}} --}}
+{{> commonApiClassImports }}
+import type {
+{{#each typesToImport}}
+    {{this}},
+{{/each}}
+{{#if generateBatchSimplified}}BatchRequestWith{{upper_first domainName}}TypedSubRequests,{{/if}}
+} from '../types';
+
+{{#if (or (eq domainName 'jobLob') (eq domainName 'policyLob'))}}
+const actionMap = {};
+{{else}}
+const actionMap = {{actionMap}};
+{{/if}}
+
+{{!-- {{Common export partial for API classes found in templates/common/commonApiClassExport-partial.ts.handlebars}} --}}
+{{> commonApiClassExport }}

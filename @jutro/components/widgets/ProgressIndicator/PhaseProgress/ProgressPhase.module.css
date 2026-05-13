@@ -1,0 +1,218 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.progressPhase {
+  flex: 1;
+  width: 100%;
+  margin: 0 var(--JDS-PROGRESS-PHASE-GAP, var(--JDS-SPACE-1, var(--GW-SPACING-1)));
+  outline: none;
+}
+.progressPhase:first-child {
+  margin-left: 0;
+}
+.progressPhase:last-child {
+  margin-right: 0;
+}
+.progressPhase.complete, .progressPhase.active {
+  cursor: pointer;
+}
+.progressPhase.disabled {
+  cursor: not-allowed;
+}
+.progressPhase:focus .icon {
+  box-shadow: var(--JDS-PROGRESS-PHASE-ICON-SHADOW-FOCUS, 0 0 0 2px var(--JDS-UTILITY-COLOR-SHADOW-FOCUS-REGULAR, var(--GW-FOCUS-COLOR-LIGHT)));
+  border-color: var(--JDS-PROGRESS-PHASE-ICON-BORDER-COLOR-FOCUS, var(--GW-PROGRESS-BARS-LEFT-COLOR-FOCUS));
+}
+
+.bar {
+  height: var(--JDS-PROGRESS-PHASE-TRACK-THICKNESS, var(--GW-PHASE-BAR-WIDTH));
+  background: var(--JDS-PROGRESS-PHASE-TRACK-COLOR-BACKGROUND, var(--GW-PROGRESS-BARS-LEFT-BAR-COLOR));
+  border-radius: var(--JDS-PROGRESS-PHASE-TRACK-BORDER-RADIUS, var(--GW-BORDER-RADIUS-FULL));
+}
+
+.indicator {
+  height: var(--JDS-PROGRESS-PHASE-STATUS-THICKNESS, 100%);
+  background: var(--JDS-PROGRESS-PHASE-STATUS-COLOR-BACKGROUND, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  border-radius: var(--JDS-PROGRESS-PHASE-STATUS-BORDER-RADIUS, var(--GW-BORDER-RADIUS-FULL));
+  transition: width var(--JDS-PROGRESS-PHASE-DURATION, var(--JDS-DURATION-MODERATE, var(--GW-ANIMATION-DURATION)));
+}
+
+.iconContainer {
+  display: flex;
+  height: fit-content;
+}
+.iconContainer.disabled {
+  padding: var(--JDS-PROGRESS-PHASE-NEXT-ICON-CONTAINER-PADDING, 0);
+  background-color: var(--JDS-PROGRESS-PHASE-NEXT-ICON-CONTAINER-COLOR-BACKGROUND, transparent);
+  border-radius: var(--JDS-PROGRESS-PHASE-NEXT-ICON-CONTAINER-BORDER-RADIUS, 0);
+}
+.iconContainer.disabled:hover {
+  background-color: var(--JDS-PROGRESS-PHASE-NEXT-ICON-CONTAINER-COLOR-BACKGROUND-HOVER, transparent);
+}
+.iconContainer.disabled:active {
+  background-color: var(--JDS-PROGRESS-PHASE-NEXT-ICON-CONTAINER-COLOR-BACKGROUND-ACTIVE, transparent);
+}
+.iconContainer.complete {
+  padding: var(--JDS-PROGRESS-PHASE-COMPLETED-ICON-CONTAINER-PADDING, 0);
+  background-color: var(--JDS-PROGRESS-PHASE-COMPLETED-ICON-CONTAINER-COLOR-BACKGROUND, transparent);
+  border-radius: var(--JDS-PROGRESS-PHASE-COMPLETED-ICON-CONTAINER-BORDER-RADIUS, 0);
+}
+.iconContainer.complete:hover {
+  background-color: var(--JDS-PROGRESS-PHASE-COMPLETED-ICON-CONTAINER-COLOR-BACKGROUND-HOVER, transparent);
+}
+.iconContainer.complete:active {
+  background-color: var(--JDS-PROGRESS-PHASE-COMPLETED-ICON-CONTAINER-COLOR-BACKGROUND-ACTIVE, transparent);
+}
+.iconContainer.active {
+  padding: var(--JDS-PROGRESS-PHASE-CURRENT-ICON-CONTAINER-PADDING, 0);
+  background-color: var(--JDS-PROGRESS-PHASE-CURRENT-ICON-CONTAINER-COLOR-BACKGROUND, transparent);
+  border-radius: var(--JDS-PROGRESS-PHASE-CURRENT-ICON-CONTAINER-BORDER-RADIUS, 0);
+}
+.iconContainer.active:hover {
+  background-color: var(--JDS-PROGRESS-PHASE-CURRENT-ICON-CONTAINER-COLOR-BACKGROUND-HOVER, transparent);
+}
+.iconContainer.active:active {
+  background-color: var(--JDS-PROGRESS-PHASE-CURRENT-ICON-CONTAINER-COLOR-BACKGROUND-ACTIVE, transparent);
+}
+
+.icon {
+  width: var(--JDS-PROGRESS-PHASE-NEXT-ICON-SIZE, var(--GW-ICON-FONT-SIZE-2));
+  height: var(--JDS-PROGRESS-PHASE-NEXT-ICON-SIZE, var(--GW-ICON-FONT-SIZE-2));
+  font-size: var(--JDS-PROGRESS-PHASE-NEXT-ICON-SIZE, var(--GW-ICON-FONT-SIZE-2));
+  line-height: var(--JDS-PROGRESS-PHASE-NEXT-ICON-SIZE, var(--JDS-ICON-SIZE-MEDIUM, var(--GW-ICON-LINE-HEIGHT)));
+  position: relative;
+}
+.icon.complete {
+  width: var(--JDS-PROGRESS-PHASE-COMPLETED-ICON-SIZE-ERROR, var(--GW-ICON-FONT-SIZE-2));
+  height: var(--JDS-PROGRESS-PHASE-COMPLETED-ICON-SIZE-ERROR, var(--GW-ICON-FONT-SIZE-2));
+}
+.icon.active {
+  width: var(--JDS-PROGRESS-PHASE-CURRENT-ICON-SIZE, var(--GW-ICON-FONT-SIZE-2));
+  height: var(--JDS-PROGRESS-PHASE-CURRENT-ICON-SIZE, var(--GW-ICON-FONT-SIZE-2));
+}
+.icon.disabled:not(.error) {
+  color: var(--JDS-PROGRESS-PHASE-NEXT-ICON-COLOR-ICON, var(--GW-PROGRESS-BARS-LEFT-COLOR));
+}
+.icon.disabled:not(.error):hover {
+  color: var(--JDS-PROGRESS-PHASE-NEXT-ICON-COLOR-ICON-HOVER, var(--GW-PROGRESS-BARS-LEFT-COLOR));
+}
+.icon.disabled:not(.error):active {
+  color: var(--JDS-PROGRESS-PHASE-NEXT-ICON-COLOR-ICON-ACTIVE, var(--GW-PROGRESS-BARS-LEFT-COLOR));
+}
+.icon.complete:not(.error) {
+  background-color: var(--JDS-PROGRESS-PHASE-COMPLETED-ICON-COLOR-ICON, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  color: var(--JDS-PROGRESS-PHASE-COMPLETED-ICON-INNER-COLOR, var(--GW-PROGRESS-BARS-COMPLETE-ICON-COLOR));
+  border-radius: var(--JDS-PROGRESS-PHASE-COMPLETED-ICON-BORDER-RADIUS, var(--JDS-BORDER-RADIUS-ROUND, var(--GW-BORDER-RADIUS-FULL)));
+  font-size: var(--JDS-PROGRESS-PHASE-COMPLETED-ICON-SIZE, var(--GW-ICON-FONT-SIZE-1));
+  line-height: var(--JDS-PROGRESS-PHASE-COMPLETED-ICON-SIZE, var(--JDS-ICON-SIZE-SMALL, var(--GW-ICON-LINE-HEIGHT)));
+}
+.icon.complete:not(.error)::before {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.icon.complete:not(.error):hover {
+  background-color: var(--JDS-PROGRESS-PHASE-COMPLETED-ICON-COLOR-ICON-HOVER, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  color: var(--JDS-PROGRESS-PHASE-COMPLETED-INNER-ICON-COLOR-ICON-HOVER, var(--GW-PROGRESS-BARS-COMPLETE-ICON-COLOR));
+}
+.icon.complete:not(.error):active {
+  background-color: var(--JDS-PROGRESS-PHASE-COMPLETED-ICON-COLOR-ICON-ACTIVE, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  color: var(--JDS-PROGRESS-PHASE-COMPLETED-INNER-ICON-COLOR-ICON-ACTIVE, var(--GW-PROGRESS-BARS-COMPLETE-ICON-COLOR));
+}
+.icon.complete:focus, .icon.active:focus {
+  box-shadow: var(--JDS-PROGRESS-PHASE-ICON-SHADOW-FOCUS, 0 0 0 2px var(--JDS-UTILITY-COLOR-SHADOW-FOCUS-REGULAR, var(--GW-FOCUS-COLOR-LIGHT)));
+}
+.icon.active:not(.error) {
+  color: var(--JDS-PROGRESS-PHASE-CURRENT-ICON-COLOR-ICON, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+}
+.icon.active:not(.error):hover {
+  color: var(--JDS-PROGRESS-PHASE-CURRENT-ICON-COLOR-ICON-HOVER, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+}
+.icon.active:not(.error):active {
+  color: var(--JDS-PROGRESS-PHASE-CURRENT-ICON-COLOR-ICON-ACTIVE, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+}
+.icon.error {
+  color: var(--JDS-PROGRESS-PHASE-ICON-COLOR-ICON-ERROR, var(--GW-COLOR-ERROR));
+}
+
+.label {
+  margin-top: var(--JDS-PROGRESS-PHASE-BAR-LABEL-GAP, var(--GW-SPACING-2));
+  color: var(--JDS-PROGRESS-PHASE-NEXT-LABEL-COLOR-TEXT, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  display: flex;
+  font-size: var(--JDS-PROGRESS-PHASE-LABEL-FONT-SIZE, var(--JDS-FONT-LABEL-SMALL-FONT-SIZE, var(--GW-FONT-SIZE-SECONDARY-LABEL)));
+  line-height: var(--JDS-PROGRESS-PHASE-LABEL-LINE-HEIGHT, var(--GW-LINE-HEIGHT-SECONDARY-LABEL));
+  padding: var(--JDS-PROGRESS-PHASE-NEXT-PADDING, 0);
+  background-color: var(--JDS-PROGRESS-PHASE-NEXT-COLOR-BACKGROUND, transparent);
+  border-radius: var(--JDS-PROGRESS-PHASE-NEXT-BORDER-RADIUS, 0);
+}
+.label.complete:not(.error) {
+  color: var(--JDS-PROGRESS-PHASE-COMPLETED-LABEL-COLOR-TEXT, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  background-color: var(--JDS-PROGRESS-PHASE-COMPLETED-COLOR-BACKGROUND, transparent);
+  padding: var(--JDS-PROGRESS-PHASE-COMPLETED-PADDING, 0);
+  border-radius: var(--JDS-PROGRESS-PHASE-COMPLETED-BORDER-RADIUS, 0);
+}
+.label.complete:not(.error):hover {
+  color: var(--JDS-PROGRESS-PHASE-COMPLETED-LABEL-COLOR-TEXT-HOVER, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  background-color: var(--JDS-PROGRESS-PHASE-COMPLETED-COLOR-BACKGROUND-HOVER, transparent);
+}
+.label.complete:not(.error):active {
+  color: var(--JDS-PROGRESS-PHASE-COMPLETED-LABEL-COLOR-TEXT-ACTIVE, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  background-color: var(--JDS-PROGRESS-PHASE-COMPLETED-COLOR-BACKGROUND-ACTIVE, transparent);
+}
+.label.active:not(.error) {
+  color: var(--JDS-PROGRESS-PHASE-CURRENT-LABEL-COLOR-TEXT, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  background-color: var(--JDS-PROGRESS-PHASE-CURRENT-COLOR-BACKGROUND, transparent);
+  border-radius: var(--JDS-PROGRESS-PHASE-CURRENT-BORDER-RADIUS, 0);
+  padding: var(--JDS-PROGRESS-PHASE-CURRENT-PADDING, 0);
+}
+.label.active:not(.error):hover {
+  color: var(--JDS-PROGRESS-PHASE-CURRENT-LABEL-COLOR-TEXT-HOVER, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  background-color: var(--JDS-PROGRESS-PHASE-CURRENT-COLOR-BACKGROUND-HOVER, transparent);
+}
+.label.active:not(.error):active {
+  color: var(--JDS-PROGRESS-PHASE-CURRENT-LABEL-COLOR-TEXT-ACTIVE, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  background-color: var(--JDS-PROGRESS-PHASE-CURRENT-COLOR-BACKGROUND-ACTIVE, transparent);
+}
+.label.disabled:not(.error) {
+  color: var(--JDS-PROGRESS-PHASE-NEXT-LABEL-COLOR-TEXT, var(--GW-PROGRESS-BARS-LEFT-COLOR));
+}
+.label.disabled:not(.error):hover {
+  color: var(--JDS-PROGRESS-PHASE-NEXT-LABEL-COLOR-TEXT-HOVER, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  background-color: var(--JDS-PROGRESS-PHASE-NEXT-COLOR-BACKGROUND-HOVER, transparent);
+}
+.label.disabled:not(.error):active {
+  color: var(--JDS-PROGRESS-PHASE-NEXT-LABEL-COLOR-TEXT-ACTIVE, var(--GW-PROGRESS-BARS-COMPLETE-COLOR));
+  background-color: var(--JDS-PROGRESS-PHASE-NEXT-COLOR-BACKGROUND-ACTIVE, transparent);
+}
+.label.error {
+  color: var(--JDS-PROGRESS-PHASE-LABEL-COLOR-TEXT-ERROR, var(--GW-COLOR-ERROR));
+}
+
+.labelText {
+  margin-left: var(--JDS-PROGRESS-PHASE-NEXT-GAP, var(--GW-SPACING-2));
+}
+.labelText.complete {
+  margin-left: var(--JDS-PROGRESS-PHASE-COMPLETED-GAP, var(--GW-SPACING-2));
+}
+.labelText.active {
+  margin-left: var(--JDS-PROGRESS-PHASE-CURRENT-GAP, var(--GW-SPACING-2));
+}
+
+.title {
+  font-weight: var(--JDS-PROGRESS-PHASE-LABEL-FONT-WEIGHT, var(--JDS-FONT-WEIGHT-400-NORMAL, var(--GW-FONT-WEIGHT-REGULAR)));
+  text-decoration: none;
+  box-shadow: none;
+  border-radius: var(--JDS-BORDER-RADIUS-REGULAR, var(--GW-BORDER-RADIUS));
+}
+.title.active:hover, .title.complete:hover {
+  text-decoration: underline;
+}
+
+.activeStep {
+  font-size: var(--JDS-PROGRESS-PHASE-LABEL-SECONDARY-FONT-SIZE, var(--JDS-FONT-LABEL-SMALL-FONT-SIZE, var(--GW-FONT-SIZE-SECONDARY-LABEL)));
+  line-height: var(--JDS-PROGRESS-PHASE-LABEL-SECONDARY-LINE-HEIGHT, var(--GW-LINE-HEIGHT-SECONDARY-LABEL));
+  color: var(--JDS-PROGRESS-PHASE-LABEL-SECONDARY-COLOR-TEXT, var(--GW-PROGRESS-BARS-LEFT-COLOR));
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/widgets/ProgressIndicator/PhaseProgress/ProgressPhase.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EAGE;EACA;EACA;EAEA;;AAEA;EACE;;AAGF;EACE;;AAGF;EAEE;;AAGF;EACE;;AAOA;EACE;EAQA;;;AAQN;EACE;EACA;EAIA;;;AAMF;EAGE;EACA;EAIA;EAIA;;;AAOF;EACE;EACA;;AAEA;EACE;EACA;EAIA;;AAMF;EACE;;AAMF;EACE;;AAMF;EACE;EACA;EAIA;;AAMF;EACE;;AAMF;EACE;;AAMF;EACE;EACA;EAIA;;AAMF;EACE;;AAMF;EACE;;;AAOJ;EAGE;EACA;EACA;EAIA;EAIA;;AAEA;EAGE;EAIA;;AAMF;EAGE;EAIA;;AAMF;EACE;;AAMF;EACE;;AAMF;EACE;;AAMF;EAKE;EAIA;EAIA;EAIA;EAIA;;AAKA;EACE;EACA;EACA;EACA;;AAIJ;EAGE;EAIA;;AAMF;EAGE;EAIA;;AAQA;EAGE;;AAWJ;EACE;;AAMF;EACE;;AAMF;EACE;;AAMF;EACE;;;AAOJ;EAIE;EACA;EAIA;EACA;EAIA;EAIA;EACA;EAIA;;AAEA;EACE;EAIA;EAIA;EACA;;AAGF;EACE;EAIA;;AAMF;EACE;EAIA;;AAMF;EACE;EAIA;EAIA;EACA;;AAGF;EACE;EAIA;;AAMF;EACE;EAIA;;AAMF;EACE;;AAMF;EACE;EAIA;;AAMF;EACE;EAIA;;AAMF;EACE;;;AAOJ;EACE;;AAEA;EACE;;AAGF;EACE;;;AAIJ;EAGE;EAIA;EACA;EACA;;AAEA;EAEE;;;AAIJ;EAIE;EAIA;EAIA%22,%22file%22:%22ProgressPhase.module.css%22%7D */

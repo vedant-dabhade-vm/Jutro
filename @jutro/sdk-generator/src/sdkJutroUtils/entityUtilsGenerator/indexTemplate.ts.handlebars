@@ -1,0 +1,144 @@
+import React, { createContext, useMemo, useContext, Dispatch, SetStateAction, ReactNode{{#if entityUsesJobLinesState}}{{else}}, useState{{/if}} } from 'react';
+import type { DynamicSchemaError, {{ entitySchemaType }}{{#if importJSONSchemaWithFieldsForCasting}}, JSONSchemaWithFields{{/if}} } from '@digitalsdk/internal';
+
+import { get{{ entityName }}Schema } from '{{ entitySdkPath }}';
+import type { {{ entityName }} } from '{{ entitySdkPath }}';
+
+{{#if entityUsesJobLinesState}}
+import { useJobLines } from '../JobLines';
+{{/if}}
+{{#if useEntityHookHasFieldHelpers}}
+import type { FieldUtilsType } from './fieldUtils';
+import { useFields } from './fieldUtils';
+{{/if}}
+{{#if useEntityHookHasTermsHelpers}}
+import type { TermUtilsType } from './termUtils';
+import { useTerms } from './termUtils';
+{{/if}}
+{{#if useEntityHookHasScheduledItemPropertiesHelpers}}
+import type { ScheduledItemPropUtilsType } from './scheduledItemPropUtils';
+import { useScheduledItemProperties } from './scheduledItemPropUtils';
+{{/if}}
+{{#if entityUsesJobLinesState}}
+import { useEntityState } from './stateUtils';
+{{/if}}
+
+type EntityContextType = {
+    showSchemaValidationErrors: boolean;
+    schema: {{ entitySchemaType }};
+    state: {{ entityName }};
+    setState: Dispatch<SetStateAction<{{ entityName }}>>;
+    validationResult: {
+        isValid: boolean;
+        errors: DynamicSchemaError[];
+    };
+    {{#if useEntityHookHasFieldHelpers}}
+    fields: FieldUtilsType;
+    {{/if}}
+    {{#if useEntityHookHasTermsHelpers}}
+    terms: TermUtilsType
+    {{/if}}
+    {{#if useEntityHookHasScheduledItemPropertiesHelpers}}
+    scheduledItemProperties: ScheduledItemPropUtilsType;
+    {{/if}}
+};
+
+const entityContext = createContext<EntityContextType | null>(null);
+
+{{#if entityUsesJobLinesState}}
+export const {{ entityName }}Provider = ({
+    children,
+    path,
+    showSchemaValidationErrors = false,
+}: {
+    children: ReactNode;
+    path: string;
+    showSchemaValidationErrors?: boolean;
+}) => {
+    const { jobLinesState } = useJobLines();
+
+    const { state, setState } = useEntityState({path})
+{{else}}
+export const {{ entityName }}Provider = ({
+    children,
+    showSchemaValidationErrors = false,
+    defaultValue = {} as {{ entityName }},
+}: {
+    children: ReactNode;
+    showSchemaValidationErrors?: boolean;
+    defaultValue?: {{ entityName }};
+}) => {
+    const [state, setState] = useState<{{ entityName }}>(defaultValue);
+{{/if}}
+    
+    {{#if callSchemaFunctionWithJobData}}
+    const { schema, validate } = get{{ entityName }}Schema({
+        entityData: state,
+        job: {
+            data: jobLinesState,
+            pathToEntity: path
+        }
+    });
+    {{else}}
+    const { schema, validate } = get{{ entityName }}Schema({
+        entityData: state,
+    });
+    {{/if}}
+
+    const validationResult = validate();
+
+    {{#if useEntityHookHasFieldHelpers}}
+    const fields = useFields({ state, setState, entityErrors: validationResult.errors, entitySchema: schema as JSONSchemaWithFields });
+
+    {{/if}}
+    {{#if useEntityHookHasTermsHelpers}}
+    const terms = useTerms({ state, setState, entityErrors: validationResult.errors, coverageSchema: schema });
+
+    {{/if}}
+    {{#if useEntityHookHasScheduledItemPropertiesHelpers}}
+    const scheduledItemProperties = useScheduledItemProperties({ state, setState, entityErrors: validationResult.errors, scheduledItemSchema: schema });
+
+    {{/if}}
+    const contextValue = useMemo(
+        () => ({
+            showSchemaValidationErrors,
+            schema,
+            state,
+            setState,
+            validationResult,
+            {{#if useEntityHookHasFieldHelpers}}
+            fields,
+            {{/if}}
+            {{#if useEntityHookHasTermsHelpers}}
+            terms,
+            {{/if}}
+            {{#if useEntityHookHasScheduledItemPropertiesHelpers}}
+            scheduledItemProperties,
+            {{/if}}
+        }),
+        [showSchemaValidationErrors, schema, state, setState, validationResult{{#if useEntityHookHasFieldHelpers}}, fields{{/if}}{{#if useEntityHookHasTermsHelpers}}, terms{{/if}}{{#if useEntityHookHasScheduledItemPropertiesHelpers}}, scheduledItemProperties{{/if}}]
+    );
+
+    return (
+        <entityContext.Provider value={contextValue}>
+            {children}
+        </entityContext.Provider>
+    );
+};
+
+export const use{{ entityName }} = (): EntityContextType => {
+    const context = useContext(entityContext);
+
+    if (!context) {
+        throw new Error('use{{ entityName }} must be used within a {{ entityName }}Provider');
+    }
+
+    return context;
+};{{#if hasFieldComponents}} 
+
+export * from './fieldComponents'
+{{/if}}
+{{#if useEntityHookHasCoveragesGroupHelpers}}
+
+export * from './coverageGroupUtils'
+{{/if}}

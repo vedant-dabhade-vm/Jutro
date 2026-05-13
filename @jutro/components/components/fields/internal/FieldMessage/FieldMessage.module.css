@@ -1,0 +1,29 @@
+.messagesOuterContainer {
+  display: flex;
+  flex-direction: column;
+  margin-top: var(--JDS-VALIDATION-GAP-BOTTOM-INTERNAL);
+  font-family: var(--JDS-INPUT-FIELD-STATUS-MESSAGE-FONT-FAMILY, var(--JDS-FONT-LABEL-MEDIUM-FONT-FAMILY-INTERNAL));
+  font-size: var(--JDS-INPUT-FIELD-STATUS-MESSAGE-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE-INTERNAL));
+  font-weight: var(--JDS-INPUT-FIELD-STATUS-MESSAGE-FONT-WEIGHT, var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT-INTERNAL));
+  line-height: var(--JDS-INPUT-FIELD-STATUS-MESSAGE-LINE-HEIGHT, var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT-INTERNAL));
+  color: var(--JDS-INPUT-FIELD-STATUS-MESSAGE-TEXT-COLOR, var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT-INTERNAL));
+  text-decoration: var(--JDS-INPUT-FIELD-STATUS-MESSAGE-TEXT-DECORATION, var(--JDS-FONT-LABEL-MEDIUM-TEXT-DECORATION-INTERNAL));
+  text-transform: var(--JDS-INPUT-FIELD-STATUS-MESSAGE-TEXT-CASE, var(--JDS-FONT-LABEL-MEDIUM-TEXT-CASE-INTERNAL));
+  letter-spacing: var(--JDS-INPUT-FIELD-STATUS-MESSAGE-TEXT-LETTER-SPACING, var(--JDS-FONT-LABEL-MEDIUM-LETTER-SPACING-INTERNAL));
+}
+
+.fieldMessageIcon {
+  font-size: var(--JDS-VALIDATION-ICON-SIZE-INTERNAL);
+  margin-right: var(--JDS-VALIDATION-GAP-INNER-INTERNAL);
+}
+
+.error {
+  color: var(--JDS-COLOR-ICON-ERROR-INTERNAL);
+}
+
+.messageInnerContainer {
+  display: flex;
+  align-items: center;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../src/components/fields/internal/FieldMessage/FieldMessage.module.scss%22,%22../../../../../src/components/styles/granularityMixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAEA;EACE;EACA;EACA;ECsJA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;;;AD7KF;EACE;EACA;;;AAGF;EACE;;;AAGF;EACE;EACA%22,%22file%22:%22FieldMessage.module.css%22%7D */

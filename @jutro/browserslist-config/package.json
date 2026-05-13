@@ -1,0 +1,15 @@
+{
+  "name": "@jutro/browserslist-config",
+  "version": "10.10.10",
+  "description": "Shared browsers list",
+  "main": "./index",
+  "scripts": {
+    "link-root": "yarn link --link-folder ../../node_modules"
+  },
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "sideEffects": false
+}

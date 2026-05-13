@@ -1,0 +1,52 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.fieldValidationMessage {
+  font-weight: var(--GW-FONT-WEIGHT-REGULAR);
+  margin-top: var(--GW-SPACING-1);
+  display: flex;
+  flex-direction: column;
+  font-size: var(--GW-FONT-SIZE-BODY);
+  line-height: var(--GW-LINE-HEIGHT-BODY);
+}
+.fieldValidationMessage:empty {
+  display: none;
+}
+
+.fieldMessage {
+  position: inherit;
+}
+
+.error {
+  color: var(--GW-COLOR-ERROR);
+  margin-right: var(--GW-SPACING-2);
+}
+
+.warning {
+  color: var(--GW-COLOR-WARNING);
+  margin-right: var(--GW-SPACING-2);
+}
+
+.success {
+  color: var(--GW-FIELD-COMPONENT-VALID-COLOR);
+  margin-right: var(--GW-SPACING-2);
+}
+
+.card.card {
+  border: none;
+  border-radius: var(--GW-BORDER-RADIUS);
+  box-shadow: var(--GW-SHADOW-2);
+  padding: var(--GW-SPACING-2) var(--GW-SPACING-3);
+  margin-top: var(--GW-SPACING-1);
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+}
+
+.messageWrapper {
+  line-height: 1.15;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/widgets/inputs/FieldComponent/FieldMessage.module.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/typography-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;EACA;EACA;EACA;ECoBA;EACA;;ADjBA;EACE;;;AAIJ;EACE;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE%22,%22file%22:%22FieldMessage.module.css%22%7D */

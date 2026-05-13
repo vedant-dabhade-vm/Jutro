@@ -1,0 +1,129 @@
+[
+  {
+    "path": "html",
+    "children": [
+      {
+        "path": "index.html"
+      }
+    ]
+  },
+  {
+    "path": "src",
+    "children": [
+      {
+        "path": "app",
+        "children": [
+          {
+            "path": "App.{tsx,js}"
+          },
+          {
+            "path": "App.messages.{ts,js}"
+          },
+          {
+            "path": "App.module.scss"
+          },
+          {
+            "path": "App.test.{tsx,js}"
+          }
+        ]
+      },
+      {
+        "path": "assets",
+        "children": [
+          {
+            "path": "fonts"
+          },
+          {
+            "path": "icons"
+          },
+          {
+            "path": "images"
+          },
+          {
+            "path": "styles"
+          },
+          {
+            "path": "manifest.json"
+          }
+        ]
+      },
+      {
+        "path": "i18n",
+        "message": "The src/i18n folder is where translation files should be stored",
+        "children": [
+          {
+            "path": "en.json"
+          }
+        ]
+      },
+      {
+        "path": "config",
+        "children": [
+          {
+            "path": "config.json"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": ".babelrc"
+  },
+  {
+    "path": ".editorconfig"
+  },
+  {
+    "path": ".env"
+  },
+  {
+    "path": ".env.production"
+  },
+  {
+    "path": ".depcheckrc.js"
+  },
+  {
+    "path": ".eslint.js"
+  },
+  {
+    "path": ".eslintignore"
+  },
+  {
+    "path": ".eslintrc.js"
+  },
+  {
+    "path": ".gitignore"
+  },
+  {
+    "path": ".nvmrc"
+  },
+  {
+    "path": ".prettierignore"
+  },
+  {
+    "path": ".prettierrc.js"
+  },
+  {
+    "path": ".stylelintignore"
+  },
+  {
+    "path": ".stylelintrc"
+  },
+  {
+    "path": "commitlint.config.js"
+  },
+  {
+    "path": "package.json"
+  },
+  {
+    "path": "preinstall.js"
+  },
+  {
+    "path": "README.md"
+  },
+  {
+    "path": "tsconfig.app.json"
+  },
+  {
+    "path": "typings.d.ts"
+  }
+]

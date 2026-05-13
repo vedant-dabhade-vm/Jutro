@@ -1,0 +1,22 @@
+{
+  "name": "@gwr/inflight-safe",
+  "description": "Fork of inflight package with memory leak fixed",
+  "version": "2.0.0",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "dependencies": {
+    "once": "1.4.0",
+    "wrappy": "1.0.2"
+  },
+  "devDependencies": {
+    "tap": "7.1.2"
+  },
+  "scripts": {
+    "test": "tap test.js",
+    "test:leak": "node test-leak.js"
+  },
+  "main": "inflight.js",
+  "files": [
+    "inflight.js"
+  ]
+}

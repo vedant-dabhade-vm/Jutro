@@ -1,0 +1,34 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.container {
+  display: flex;
+  gap: var(--JDS-STEPPER-GAP-INTERNAL);
+}
+.container input::-webkit-outer-spin-button,
+.container input::-webkit-inner-spin-button {
+  appearance: none;
+}
+.container input[type=number] {
+  appearance: textfield;
+}
+
+.stepperInput {
+  min-width: var(--JDS-STEPPER-INPUT-FIELD-MIN-WIDTH-INTERNAL);
+  width: var(--JDS-STEPPER-INPUT-FIELD-MIN-WIDTH-INTERNAL);
+  min-height: var(--JDS-STEPPER-INPUT-FIELD-HEIGHT-INTERNAL);
+  text-align: center;
+}
+
+.hidden {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/components/fields/Stepper/Stepper.module.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;EACA;;AAEA;AAAA;EAEE;;AAGF;EACE;;;AAIJ;EACE;EACA;EACA;EACA;;;AAGF;ECOE;EACA;EACA;EACA;EACA;EACA;EACA;EACA%22,%22file%22:%22Stepper.module.css%22%7D */

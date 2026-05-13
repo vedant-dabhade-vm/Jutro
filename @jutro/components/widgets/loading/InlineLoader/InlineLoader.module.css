@@ -1,0 +1,49 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.inlineLoader {
+  display: block;
+}
+
+.withMessage {
+  display: inline;
+  padding: var(--JDS-LOADER-TEXT-PADDING);
+  margin-left: var(--JDS-INLINE-LOADER-GAP, var(--GW-SPACING-2));
+  line-height: var(--JDS-LINE-HEIGHT-BODY, --GW-LINE-HEIGHT-BODY);
+}
+
+.withLoadingMessage {
+  color: var(--JDS-INLINE-LOADER-ICON-COLOR-LOADING, var(--GW-INLINE-LOADER-SPINNER-COLOR));
+}
+
+.withSuccessMessage {
+  color: var(--JDS-INLINE-LOADER-ICON-COLOR-SUCCESS, var(--GW-COLOR-SUCCESS));
+}
+
+.loaderIcon {
+  font-size: initial;
+  vertical-align: bottom;
+  line-height: inherit;
+  height: 1.5em;
+}
+
+:global(.mir).loaderIcon {
+  font-size: initial;
+  vertical-align: bottom;
+  line-height: inherit;
+  height: 1.5em;
+}
+
+.screenReaderOnly {
+  white-space: nowrap;
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/widgets/loading/InlineLoader/InlineLoader.module.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;;;AAGF;EACE;EACA;EACA;EACA;;;AAGF;EACE;;;AAMF;EACE;;;AAGF;EAEE;EACA;EACA;EACA;;;AAIA;EAEE;EACA;EACA;EACA;;;AAIJ;EACE;ECbA;EACA;EACA;EACA;EACA;EACA;EACA;EACA%22,%22file%22:%22InlineLoader.module.css%22%7D */

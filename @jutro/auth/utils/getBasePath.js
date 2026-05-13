@@ -1,0 +1,1 @@
+import _URL from"@babel/runtime-corejs3/core-js-stable/url";export const getBasePath=function(){let baseUri=arguments.length>0&&void 0!==arguments[0]?arguments[0]:document.baseURI;return new _URL(baseUri).pathname.slice(1)};

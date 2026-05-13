@@ -1,0 +1,1 @@
+Object.defineProperty(exports,"__esModule",{value:!0}),exports.deprecations=void 0;var _helpers=require("../helpers");exports.deprecations=_ref=>{let original=_ref.original;return(0,_helpers.isTokenDeprecated)(null==original?void 0:original.description)};

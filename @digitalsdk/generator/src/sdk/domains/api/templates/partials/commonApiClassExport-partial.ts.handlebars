@@ -1,0 +1,79 @@
+const unwrapper: Unwrapper = (item, included) =>
+    unwrap(item, included, actionMap);
+
+const getApiBaseUrl = (backendUrl: string) => {
+    const sanitisedBackendUrl = backendUrl.endsWith('/') ? backendUrl.slice(0, -1) : backendUrl;
+    
+    {{#if urlPath}}
+    return `${sanitisedBackendUrl}/{{urlPath}}`;
+    {{else}}
+    return sanitisedBackendUrl;
+    {{/if}}
+};
+
+{{methods}}
+
+{{#if generateBatchSimplified}}
+
+    /**
+     * Post a list of subrequests to make against this endpoint. Subrequests will be executed serially, in the order they are specified in the "requests" property of the input. Responses to each subrequest will then be batched up and returned all together. Subrequests inherit the headers from the main request, with the exception of the GW-Checksum header, but headers can be specified on the subrequest and will override any headers from the main request.
+     * @param {BatchRequestWith{{upper_first domainName}}TypedSubRequests} batchRequest Attributes to pass into this operation
+     * @param {BatchRequestOptions} opts Optional query parameters
+     * @returns {BatchResponse} Responses of all subrequests 
+     *
+     * @example
+     * "POST /batch"
+     */
+    export const batchRequestSimplified = async (
+        batchRequest: BatchRequestWith{{upper_first domainName}}TypedSubRequests,
+        opts?: BatchRequestOptions
+    ): Promise<BatchResponse> => {
+        const batchRequests = batchRequest.requests.map(
+            functionDefinition => {
+                const {
+                    funct,
+                    disableRequestWrapper,
+                    ...validProps
+                } = functionDefinition;
+
+                // 'in' operator acting as typeguard to narrow the type
+                if('body' in functionDefinition) {
+                    const { body } = functionDefinition;
+                    const bodyStructure = disableRequestWrapper
+                    ? body
+                    : {
+                          data: {
+                              attributes: body,
+                          },
+                      };
+
+                    return {
+                        ...validProps,
+                        ...(body ? { body: bodyStructure } : null),
+                    };
+                }
+                
+                return {
+                    ...validProps,
+                };
+            }
+        );
+
+        const request = {
+            requests: [...batchRequests],
+        };
+
+        const { backendUrl, restService } = getSdkConfig();
+        const apiBaseUrl = getApiBaseUrl(backendUrl);
+        const postUrl = `${apiBaseUrl}/batch`;
+
+        return apiPostBulk<BatchResponse>(
+            restService,
+            postUrl,
+            request,
+            opts,
+            unwrapper,
+            restService.anonymousTokenStorage?.getAccessToken()
+        );
+    }
+{{/if}}

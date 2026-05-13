@@ -1,0 +1,26 @@
+{
+  "name": "@jutro/platform",
+  "description": "Provides a core API for Jutro",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@jutro/logger": "10.10.10",
+    "@jutro/prop-types": "10.10.10",
+    "hoist-non-react-statics": "3.3.2",
+    "lodash": "4.17.21",
+    "prop-types": "15.8.1",
+    "proper-url-join": "2.1.2"
+  },
+  "peerDependencies": {
+    "core-js": "3.39.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "sideEffects": false,
+  "engines": {},
+  "module": "./index.js"
+}

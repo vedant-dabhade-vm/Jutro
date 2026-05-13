@@ -1,0 +1,26 @@
+.popper {
+  z-index: var(--GW-Z-INDEX-2);
+}
+
+.popoverContainer {
+  width: var(--GW-NOTIFICATION-ACTION-SIZE);
+}
+
+.popoverTitle {
+  max-width: calc(calc(var(--GW-NOTIFICATION-ACTION-SIZE) - var(--GW-POPOVER-HEADER-PADDING) * 2 - var(--GW-POPOVER-HEADER-SPACING)) * 0.65);
+}
+
+.popoverHeaderLink {
+  max-width: calc(calc(var(--GW-NOTIFICATION-ACTION-SIZE) - var(--GW-POPOVER-HEADER-PADDING) * 2 - var(--GW-POPOVER-HEADER-SPACING)) * 0.35);
+}
+
+.popoverBody {
+  max-height: calc(var(--GW-NOTIFICATION-ACTION-SIZE) - var(--GW-POPOVER-HEADER-HEIGHT) - var(--GW-POPOVER-FOOTER-HEIGHT));
+  height: unset;
+}
+
+.popoverFooterLink {
+  max-width: calc(var(--GW-NOTIFICATION-ACTION-SIZE) - var(--GW-POPOVER-FOOTER-PADDING) * 2 - var(--GW-POPOVER-FOOTER-SPACING));
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../src/widgets/NotificationAction/NotificationAction.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAGA;EACE;;;AAGF;EACE;;;AAGF;EAOE;;;AAGF;EAOE;;;AAGF;EACE;EAKA;;;AAGF;EACE%22,%22file%22:%22NotificationAction.module.css%22%7D */

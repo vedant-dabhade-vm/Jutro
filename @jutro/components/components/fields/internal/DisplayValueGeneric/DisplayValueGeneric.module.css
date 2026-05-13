@@ -1,0 +1,13 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.displayValue {
+  display: block;
+  width: 100%;
+  font-family: var(--JDS-FONT-LABEL-MEDIUM-STRONG-FONT-FAMILY-INTERNAL);
+  font-size: var(--JDS-FONT-LABEL-MEDIUM-STRONG-FONT-SIZE-INTERNAL);
+  font-weight: var(--JDS-FONT-LABEL-MEDIUM-STRONG-FONT-WEIGHT-INTERNAL);
+  line-height: var(--JDS-FONT-LABEL-MEDIUM-STRONG-LINE-HEIGHT-INTERNAL);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../../src/components/fields/internal/DisplayValueGeneric/DisplayValueGeneric.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;EACA;EACA;EACA;EACA;EACA%22,%22file%22:%22DisplayValueGeneric.module.css%22%7D */

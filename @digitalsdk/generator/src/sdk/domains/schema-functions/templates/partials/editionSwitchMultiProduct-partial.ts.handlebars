@@ -1,0 +1,38 @@
+switch (product) {
+    {{#each this.products }}
+    case '{{this}}':
+        switch (edition) {
+        {{#each ../editions }}
+        {{#if (eq this.product ../this)}}
+        case '{{this.editionName}}':
+            validateFunction = Validate{{this.product}}_{{../../schemaName}}_{{this.editionName}}_Schema;
+                {{#if this.hasRules}}
+            schema = applyRules({ schema: {{this.product}}_{{../../schemaName}}_{{this.editionName}}_Schema, data: entityData, jobState: jobState as JobState, pathToData, referencedSchemasWithRules: [{{#each this.referencesWithRules}}'{{this}}',{{/each}}] }) as {{../../schemaTsType}};
+                {{else}}
+            schema = {{this.product}}_{{../../schemaName}}_{{this.editionName}}_Schema
+                {{/if}}
+            break;
+        {{/if}}
+        {{/each}}
+        {{#if (gt ../editions.length 0)}}
+        default:
+            validateFunction = Validate{{../products.[0]}}_{{../schemaName}}_Schema;
+        {{#if this.baseSchemaHasRules}}
+            schema = applyRules({ schema: {{../products.[0]}}_{{../schemaName}}_Schema, data: entityData, jobState: jobState as JobState, pathToData, referencedSchemasWithRules: [{{#each this.referencesWithRules}}'{{this}}',{{/each}}] }) as {{this.schemaTsType}};
+        {{else}}
+            schema = {{../products.[0]}}_{{../schemaName}}_Schema
+        {{/if}}
+            break;
+        {{/if}}
+        }
+    break;  
+    {{/each}}
+    default:
+        validateFunction = Validate{{this.products.[0]}}_{{this.schemaName}}_Schema;
+    {{#if this.baseSchemaHasRules}}
+        schema = applyRules({ schema: {{this.products.[0]}}_{{this.schemaName}}_Schema, data: entityData, jobState: jobState as JobState, pathToData, referencedSchemasWithRules: [{{#each this.referencesWithRules}}'{{this}}',{{/each}}] }) as {{this.schemaTsType}};
+    {{else}}
+        schema = {{this.products.[0]}}_{{this.schemaName}}_Schema
+    {{/if}}
+        break;
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@jutro/sdk-common",
+  "version": "10.10.10",
+  "description": "",
+  "main": "src/index",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/api/npm/jutro-npm-dev"
+  },
+  "scripts": {
+    "docs:api": "typedoc"
+  },
+  "dependencies": {
+    "lodash": "4.17.21"
+  }
+}

@@ -1,0 +1,28 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.fieldContainer {
+  display: contents;
+}
+
+.startDateLabel {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.startDateField {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.endDateLabel {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.endDateField {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../../src/widgets/inputs/date/DateRangeField/DateRangeField.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA%22,%22file%22:%22DateRangeField.module.css%22%7D */

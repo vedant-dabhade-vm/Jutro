@@ -1,0 +1,1990 @@
+{
+  "jds": {
+    "border-radius": {
+      "regular": {
+        "type": "borderRadius",
+        "value": "4",
+        "description": "Regular border radius. Supports multi-value notation using 1, 2, 3, or 4 values."
+      },
+      "round": {
+        "type": "borderRadius",
+        "value": "9999",
+        "description": "Border radius for circular elements. Supports multi-value notation using 1, 2, 3, or 4 values."
+      },
+      "none": {
+        "value": "0",
+        "type": "borderRadius",
+        "description": "Zero value for border radius."
+      }
+    },
+    "border-width": {
+      "regular": {
+        "type": "borderWidth",
+        "value": "1",
+        "description": "Regular border width."
+      },
+      "thick": {
+        "type": "borderWidth",
+        "value": "2",
+        "description": "Thick border width."
+      },
+      "none": {
+        "type": "borderWidth",
+        "value": "0",
+        "description": "Zero border width."
+      }
+    },
+    "color": {
+      "black": {
+        "type": "color",
+        "value": "#000000",
+        "description": "Palette color Black."
+      },
+      "white": {
+        "type": "color",
+        "value": "#ffffff",
+        "description": "Palette color White."
+      },
+      "transparent": {
+        "type": "color",
+        "value": "transparent",
+        "description": "Utility token for transparent elements."
+      },
+      "transparent-virtual": {
+        "type": "color",
+        "value": "rgba(0, 0, 0, 0.01)",
+        "description": "Use jds.color.transparent. Utility token for enabling focus shadows in Figma."
+      },
+      "palette-brand": {
+        "10": {
+          "type": "color",
+          "value": "{jds.color.trusted-blue.10}",
+          "description": "Lightest color stop of brand color."
+        },
+        "20": {
+          "type": "color",
+          "value": "{jds.color.trusted-blue.20}",
+          "description": "Lighter color stop of brand color."
+        },
+        "30": {
+          "type": "color",
+          "value": "{jds.color.trusted-blue.30}",
+          "description": "Lighter color stop of brand color."
+        },
+        "40": {
+          "type": "color",
+          "value": "{jds.color.trusted-blue.40}",
+          "description": "Lighter color stop of brand color."
+        },
+        "50": {
+          "type": "color",
+          "value": "{jds.color.trusted-blue.50}",
+          "description": "Lighter color stop of brand color."
+        },
+        "60": {
+          "type": "color",
+          "value": "{jds.color.trusted-blue.60}",
+          "description": "Key color brand color from which the lighter and darker values are derived."
+        },
+        "70": {
+          "type": "color",
+          "value": "{jds.color.trusted-blue.70}",
+          "description": "Darker color stop of brand color."
+        },
+        "80": {
+          "type": "color",
+          "value": "{jds.color.trusted-blue.80}",
+          "description": "Darker color stop of brand color."
+        },
+        "90": {
+          "type": "color",
+          "value": "{jds.color.trusted-blue.90}",
+          "description": "Darker color stop of brand color."
+        },
+        "100": {
+          "type": "color",
+          "value": "{jds.color.trusted-blue.100}",
+          "description": "Darkest color stop of brand color."
+        }
+      },
+      "palette-brand-accent-1": {
+        "10": {
+          "type": "color",
+          "value": "{jds.color.teal.10}",
+          "description": "Lightest color stop of brand color."
+        },
+        "20": {
+          "type": "color",
+          "value": "{jds.color.teal.20}",
+          "description": "Lighter color stop of brand color."
+        },
+        "30": {
+          "type": "color",
+          "value": "{jds.color.teal.30}",
+          "description": "Lighter color stop of brand color."
+        },
+        "40": {
+          "type": "color",
+          "value": "{jds.color.teal.40}",
+          "description": "Lighter color stop of brand color."
+        },
+        "50": {
+          "type": "color",
+          "value": "{jds.color.teal.50}",
+          "description": "Lighter color stop of brand color."
+        },
+        "60": {
+          "type": "color",
+          "value": "{jds.color.teal.60}",
+          "description": "Key color brand color from which the lighter and darker values are derived."
+        },
+        "70": {
+          "type": "color",
+          "value": "{jds.color.teal.70}",
+          "description": "Darker color stop of brand color."
+        },
+        "80": {
+          "type": "color",
+          "value": "{jds.color.teal.80}",
+          "description": "Darker color stop of brand color."
+        },
+        "90": {
+          "type": "color",
+          "value": "{jds.color.teal.90}",
+          "description": "Darker color stop of brand color."
+        },
+        "100": {
+          "type": "color",
+          "value": "{jds.color.teal.100}",
+          "description": "Darkest color stop of brand color."
+        }
+      },
+      "palette-brand-accent-2": {
+        "10": {
+          "type": "color",
+          "value": "{jds.color.deep-blue.10}",
+          "description": "Lightest color stop of brand color."
+        },
+        "20": {
+          "type": "color",
+          "value": "{jds.color.deep-blue.20}",
+          "description": "Lighter color stop of brand color."
+        },
+        "30": {
+          "type": "color",
+          "value": "{jds.color.deep-blue.30}",
+          "description": "Lighter color stop of brand color."
+        },
+        "40": {
+          "type": "color",
+          "value": "{jds.color.deep-blue.40}",
+          "description": "Lighter color stop of brand color."
+        },
+        "50": {
+          "type": "color",
+          "value": "{jds.color.deep-blue.50}",
+          "description": "Lighter color stop of brand color."
+        },
+        "60": {
+          "type": "color",
+          "value": "{jds.color.deep-blue.60}",
+          "description": "Key color brand color from which the lighter and darker values are derived."
+        },
+        "70": {
+          "type": "color",
+          "value": "{jds.color.deep-blue.70}",
+          "description": "Darker color stop of brand color."
+        },
+        "80": {
+          "type": "color",
+          "value": "{jds.color.deep-blue.80}",
+          "description": "Darker color stop of brand color."
+        },
+        "90": {
+          "type": "color",
+          "value": "{jds.color.deep-blue.90}",
+          "description": "Darker color stop of brand color."
+        },
+        "100": {
+          "type": "color",
+          "value": "{jds.color.deep-blue.100}",
+          "description": "Darkest color stop of brand color."
+        }
+      },
+      "palette-neutral": {
+        "10": {
+          "type": "color",
+          "value": "{jds.color.gray.10}",
+          "description": "Lightest color stop of neutral color."
+        },
+        "20": {
+          "type": "color",
+          "value": "{jds.color.gray.20}",
+          "description": "Lighter color stop of neutral color."
+        },
+        "30": {
+          "type": "color",
+          "value": "{jds.color.gray.30}",
+          "description": "Lighter color stop of neutral color."
+        },
+        "40": {
+          "type": "color",
+          "value": "{jds.color.gray.40}",
+          "description": "Lighter color stop of neutral color."
+        },
+        "50": {
+          "type": "color",
+          "value": "{jds.color.gray.50}",
+          "description": "Lighter color stop of neutral color."
+        },
+        "60": {
+          "type": "color",
+          "value": "{jds.color.gray.60}",
+          "description": "Lighter color stop of neutral color."
+        },
+        "70": {
+          "type": "color",
+          "value": "{jds.color.gray.70}",
+          "description": "Lighter color stop of neutral color."
+        },
+        "80": {
+          "type": "color",
+          "value": "{jds.color.gray.80}",
+          "description": "Lighter color stop of neutral color."
+        },
+        "90": {
+          "type": "color",
+          "value": "{jds.color.gray.90}",
+          "description": "Lighter color stop of neutral color."
+        },
+        "100": {
+          "type": "color",
+          "value": "{jds.color.gray.100}",
+          "description": "Darkest color stop of neutral color and the default for text color."
+        }
+      },
+      "trusted-blue": {
+        "10": {
+          "type": "color",
+          "value": "#e9f9ff",
+          "description": "Guidewire brand color Trusted Blue 10."
+        },
+        "20": {
+          "type": "color",
+          "value": "#cff2ff",
+          "description": "Guidewire brand color Trusted Blue 20."
+        },
+        "30": {
+          "type": "color",
+          "value": "#b6ebff",
+          "description": "Guidewire brand color Trusted Blue 30."
+        },
+        "40": {
+          "type": "color",
+          "value": "#1fc3ff",
+          "description": "Guidewire brand color Trusted Blue 40."
+        },
+        "50": {
+          "type": "color",
+          "value": "#0099d1",
+          "description": "Guidewire brand color Trusted Blue 50."
+        },
+        "60": {
+          "type": "color",
+          "value": "#00739d",
+          "description": "Guidewire brand color Trusted Blue 60. Key brand color from which lighter and darker values are derived."
+        },
+        "70": {
+          "type": "color",
+          "value": "#006083",
+          "description": "Guidewire brand colorTrusted Blue 70."
+        },
+        "80": {
+          "type": "color",
+          "value": "#004e6a",
+          "description": "Guidewire brand color Trusted Blue 80."
+        },
+        "90": {
+          "type": "color",
+          "value": "#00435c",
+          "description": "Guidewire brand colorTrusted Blue 90."
+        },
+        "100": {
+          "type": "color",
+          "value": "#00384d",
+          "description": "Guidewire brand color Trusted Blue 100."
+        }
+      },
+      "teal": {
+        "10": {
+          "type": "color",
+          "value": "#ecf8f8",
+          "description": "Palette color Teal 10."
+        },
+        "20": {
+          "type": "color",
+          "value": "#ddf3f2",
+          "description": "Palette color Teal 20."
+        },
+        "30": {
+          "type": "color",
+          "value": "#cfeded",
+          "description": "Palette color Teal 30."
+        },
+        "40": {
+          "type": "color",
+          "value": "#9edbda",
+          "description": "Palette color Teal 40."
+        },
+        "50": {
+          "type": "color",
+          "value": "#7dcfcd",
+          "description": "Palette color Teal 50."
+        },
+        "60": {
+          "type": "color",
+          "value": "#66c7c5",
+          "description": "Palette color Teal 60. Key color from which lighter and darker values are derived."
+        },
+        "70": {
+          "type": "color",
+          "value": "#4cbdbb",
+          "description": "Palette color Teal 70."
+        },
+        "80": {
+          "type": "color",
+          "value": "#41afad",
+          "description": "Palette color Teal 80."
+        },
+        "90": {
+          "type": "color",
+          "value": "#3ba09e",
+          "description": "Palette color Teal 90."
+        },
+        "100": {
+          "type": "color",
+          "value": "#379593",
+          "description": "Palette colorTeal 10.0"
+        }
+      },
+      "deep-blue": {
+        "10": {
+          "type": "color",
+          "value": "#F6F7F9",
+          "description": "Palette color Deep Blue 10."
+        },
+        "20": {
+          "type": "color",
+          "value": "#ECF0F3",
+          "description": "Palette color Deep Blue 20."
+        },
+        "30": {
+          "type": "color",
+          "value": "#E0E5EB",
+          "description": "Palette color Deep Blue 30."
+        },
+        "40": {
+          "type": "color",
+          "value": "#8C9FB5",
+          "description": "Palette color Deep Blue 40."
+        },
+        "50": {
+          "type": "color",
+          "value": "#5F7995",
+          "description": "Palette color Deep Blue 50."
+        },
+        "60": {
+          "type": "color",
+          "value": "#3C4C5E",
+          "description": "Palette color Deep Blue 60. Key color from which lighter and darker values are derived."
+        },
+        "70": {
+          "type": "color",
+          "value": "#344151",
+          "description": "Palette color Deep Blue 70."
+        },
+        "80": {
+          "type": "color",
+          "value": "#2A3541",
+          "description": "Palette color Deep Blue 80."
+        },
+        "90": {
+          "type": "color",
+          "value": "#242D38",
+          "description": "Palette color Deep Blue 90."
+        },
+        "100": {
+          "type": "color",
+          "value": "#1E262F",
+          "description": "Palette color Deep Blue 100."
+        }
+      },
+      "gray": {
+        "10": {
+          "type": "color",
+          "value": "#f8f9fA",
+          "description": "Palette color Gray 10."
+        },
+        "20": {
+          "type": "color",
+          "value": "#f0f3f6",
+          "description": "Palette color Gray 20."
+        },
+        "30": {
+          "type": "color",
+          "value": "#dfe5ec",
+          "description": "Palette color Gray 30."
+        },
+        "40": {
+          "type": "color",
+          "value": "#d1d9e2",
+          "description": "Palette color Gray 40."
+        },
+        "50": {
+          "type": "color",
+          "value": "#c0ccd8",
+          "description": "Palette color Gray 50."
+        },
+        "60": {
+          "type": "color",
+          "value": "#b1bfce",
+          "description": "Palette color Gray 60."
+        },
+        "70": {
+          "type": "color",
+          "value": "#7990a8",
+          "description": "Palette color Gray 70."
+        },
+        "80": {
+          "type": "color",
+          "value": "#6d87a2",
+          "description": "Palette color Gray 80."
+        },
+        "90": {
+          "type": "color",
+          "value": "#5f758c",
+          "description": "Palette color Gray 90."
+        },
+        "100": {
+          "type": "color",
+          "value": "#28333f",
+          "description": "Palette color Gray 100. Key color from which lighter and darker values are derived."
+        }
+      },
+      "red": {
+        "10": {
+          "type": "color",
+          "value": "#FDF2F2",
+          "description": "Palette color Red 10."
+        },
+        "20": {
+          "type": "color",
+          "value": "#F8D4D3",
+          "description": "Palette color Red 20."
+        },
+        "30": {
+          "type": "color",
+          "value": "#F7CFCE",
+          "description": "Palette color Red 30."
+        },
+        "40": {
+          "type": "color",
+          "value": "#E86F6D",
+          "description": "Palette color Red 40."
+        },
+        "50": {
+          "type": "color",
+          "value": "#E03B38",
+          "description": "Palette color Red 50."
+        },
+        "60": {
+          "type": "color",
+          "value": "#c4221f",
+          "description": "Palette color Red 60. Key color from which lighter and darker values are derived."
+        },
+        "70": {
+          "type": "color",
+          "value": "#B01F1C",
+          "description": "Palette color Red 70."
+        },
+        "80": {
+          "type": "color",
+          "value": "#9A1B18",
+          "description": "Palette color Red 80."
+        },
+        "90": {
+          "type": "color",
+          "value": "#8D1816",
+          "description": "Palette color Red 90."
+        },
+        "100": {
+          "type": "color",
+          "value": "#801614",
+          "description": "Palette color Red 100."
+        }
+      },
+      "yellow": {
+        "10": {
+          "type": "color",
+          "value": "#FFF0E0",
+          "description": "Palette color Yellow 10."
+        },
+        "20": {
+          "type": "color",
+          "value": "#FFE1C2",
+          "description": "Palette color Yellow 20."
+        },
+        "30": {
+          "type": "color",
+          "value": "#FFCD99",
+          "description": "Palette color Yellow 30."
+        },
+        "40": {
+          "type": "color",
+          "value": "#FFA952",
+          "description": "Palette color Yellow 40."
+        },
+        "50": {
+          "type": "color",
+          "value": "#F57C00",
+          "description": "Palette color Yellow 50."
+        },
+        "60": {
+          "type": "color",
+          "value": "#D66D00",
+          "description": "Palette color Yellow 60. Key color from which lighter and darker values are derived."
+        },
+        "70": {
+          "type": "color",
+          "value": "#C26200",
+          "description": "Palette color Yellow 70."
+        },
+        "80": {
+          "type": "color",
+          "value": "#AD5800",
+          "description": "Palette color Yellow 80."
+        },
+        "90": {
+          "type": "color",
+          "value": "#8F4800",
+          "description": "Palette color Yellow 90."
+        },
+        "100": {
+          "type": "color",
+          "value": "#7A3E00",
+          "description": "Palette color Yellow 100."
+        }
+      },
+      "green": {
+        "10": {
+          "type": "color",
+          "value": "#EBFFEF",
+          "description": "Palette color Green 10."
+        },
+        "20": {
+          "type": "color",
+          "value": "#E0F5E5",
+          "description": "Palette color Green 20."
+        },
+        "30": {
+          "type": "color",
+          "value": "#D0F0D7",
+          "description": "Palette color Green 30."
+        },
+        "40": {
+          "type": "color",
+          "value": "#6CD085",
+          "description": "Palette color Green 40."
+        },
+        "50": {
+          "type": "color",
+          "value": "#36AB53",
+          "description": "Palette color Green 50."
+        },
+        "60": {
+          "type": "color",
+          "value": "#2a8440",
+          "description": "Palette color Green 60. Key color from which lighter and darker values are derived."
+        },
+        "70": {
+          "type": "color",
+          "value": "#247036",
+          "description": "Palette color Green 70."
+        },
+        "80": {
+          "type": "color",
+          "value": "#1E5D2D",
+          "description": "Palette color Green 80."
+        },
+        "90": {
+          "type": "color",
+          "value": "#1A5127",
+          "description": "Palette color Green 90."
+        },
+        "100": {
+          "type": "color",
+          "value": "#164622",
+          "description": "Palette color Green 100."
+        }
+      },
+      "blue": {
+        "10": {
+          "type": "color",
+          "value": "#EFF3FB",
+          "description": "Palette color Blue 10."
+        },
+        "20": {
+          "type": "color",
+          "value": "#DFE7F7",
+          "description": "Palette color Blue 20."
+        },
+        "30": {
+          "type": "color",
+          "value": "#CEDCF2",
+          "description": "Palette color Blue 30."
+        },
+        "40": {
+          "type": "color",
+          "value": "#81A4DF",
+          "description": "Palette color Blue 40."
+        },
+        "50": {
+          "type": "color",
+          "value": "#5986D4",
+          "description": "Palette color Blue 50."
+        },
+        "60": {
+          "type": "color",
+          "value": "#4074ce",
+          "description": "Palette color Blue 60. Key color from which lighter and darker values are derived."
+        },
+        "70": {
+          "type": "color",
+          "value": "#3063BB",
+          "description": "Palette color Blue 70."
+        },
+        "80": {
+          "type": "color",
+          "value": "#2C5AAA",
+          "description": "Palette color Blue 80."
+        },
+        "90": {
+          "type": "color",
+          "value": "#274F96",
+          "description": "Palette color Blue 90."
+        },
+        "100": {
+          "type": "color",
+          "value": "#254D92",
+          "description": "Palette color Blue 100."
+        }
+      },
+      "purple": {
+        "10": {
+          "value": "#F8F1F8",
+          "type": "color",
+          "description": "Palette color Purple 10."
+        },
+        "20": {
+          "value": "#F0E4F1",
+          "type": "color",
+          "description": "Palette color Purple 20."
+        },
+        "30": {
+          "value": "#E5D0E7",
+          "type": "color",
+          "description": "Palette color Purple 30."
+        },
+        "40": {
+          "value": "#D0AAD4",
+          "type": "color",
+          "description": "Palette color Purple 40."
+        },
+        "50": {
+          "value": "#B87EBE",
+          "type": "color",
+          "description": "Palette color Purple 50."
+        },
+        "60": {
+          "value": "#954F9C",
+          "type": "color",
+          "description": "Palette color Purple 60. Key color from which lighter and darker values are derived."
+        },
+        "70": {
+          "value": "#85468B",
+          "type": "color",
+          "description": "Palette color Purple 70."
+        },
+        "80": {
+          "value": "#713C76",
+          "type": "color",
+          "description": "Palette color Purple 80."
+        },
+        "90": {
+          "value": "#5E3262",
+          "type": "color",
+          "description": "Palette color Purple 90."
+        },
+        "100": {
+          "value": "#47264A",
+          "type": "color",
+          "description": "Palette color Purple 100."
+        }
+      }
+    },
+    "font-family": {
+      "heading": {
+        "type": "fontFamilies",
+        "value": "'Source Sans 3', 'Helvetica', 'Arial', sans-serif",
+        "description": "Font family for headings."
+      },
+      "label": {
+        "type": "fontFamilies",
+        "value": "'Source Sans 3', 'Helvetica', 'Arial', sans-serif",
+        "description": "Font family for label text used in forms."
+      },
+      "body": {
+        "type": "fontFamilies",
+        "value": "'Source Sans 3', 'Helvetica', 'Arial', sans-serif",
+        "description": "Font family for body text used in multi-line paragraphs."
+      },
+      "monospace": {
+        "type": "fontFamilies",
+        "value": "'Source Code Pro', 'Courier New', 'Courier', monospace",
+        "description": "Font family for monospace text use to represent code."
+      }
+    },
+    "font-size": {
+      "1": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.1}",
+        "description": "Recommended: use jds.font-size.f-2. Font Size 1."
+      },
+      "2": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.2}",
+        "description": "Recommended: use jds.font-size.f-1. Font Size 2."
+      },
+      "3": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.3}",
+        "description": "Recommended: use jds.font-size.f0. Font Size 3."
+      },
+      "4": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.4}",
+        "description": "Recommended: use jds.font-size.f1. Font Size 4."
+      },
+      "5": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.5}",
+        "description": "Recommended: use jds.font-size.f2. Font Size 5."
+      },
+      "6": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.6}",
+        "description": "Recommended: use jds.font-size.f3. Font Size 6."
+      },
+      "7": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.7}",
+        "description": "Recommended: use jds.font-size.f4. Font Size 7."
+      },
+      "8": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.8}",
+        "description": "Recommended: use jds.font-size.f5. Font Size 8."
+      },
+      "9": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.9}",
+        "description": "Recommended: use jds.font-size.f6. Font Size 9."
+      },
+      "10": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.10}",
+        "description": "Recommended: use jds.font-size.f7. Font Size 10."
+      },
+      "11": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.11}",
+        "description": "Recommended: use jds.font-size.f8. Font Size 11."
+      },
+      "12": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.12}",
+        "description": "Recommended: use jds.font-size.f9. Font Size 12."
+      },
+      "base": {
+        "type": "fontSizes",
+        "value": "14",
+        "description": "Base font size used in typographic scales."
+      },
+      "f-2": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.s-2}",
+        "description": "Font size 2 steps smaller than the base font size."
+      },
+      "f-1": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.s-1}",
+        "description": "Font size 1 step smaller than the base font size."
+      },
+      "f0": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.s0}",
+        "description": "Font size 0 equal to the base font size."
+      },
+      "f1": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.s1}",
+        "description": "Font size 1 step larger than the base font size."
+      },
+      "f2": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.s2}",
+        "description": "Font size 2 steps larger than the base font size."
+      },
+      "f3": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.s3}",
+        "description": "Font size 3 steps larger than the base font size."
+      },
+      "f4": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.s4}",
+        "description": "Font size 4 steps larger than the base font size."
+      },
+      "f5": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.s5}",
+        "description": "Font size 5 steps larger than the base font size."
+      },
+      "f6": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.s6}",
+        "description": "Font size 6 steps larger than the base font size."
+      },
+      "f7": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.s7}",
+        "description": "Font size 7 steps larger than the base font size."
+      },
+      "f8": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.s8}",
+        "description": "Font size 8 steps larger than the base font size."
+      },
+      "f9": {
+        "type": "fontSizes",
+        "value": "{jds.font-scale.fixed.s9}",
+        "description": "Font size 9 steps larger than the base font size."
+      }
+    },
+    "font-scale": {
+      "fixed": {
+        "1": {
+          "type": "sizing",
+          "value": "10",
+          "description": "Recommended: use jds.font-scale.fixed.s-2. Fixed font scale size 1."
+        },
+        "2": {
+          "type": "sizing",
+          "value": "12",
+          "description": "Recommended: use jds.font-scale.fixed.s-1. Fixed font scale size 2."
+        },
+        "3": {
+          "type": "sizing",
+          "value": "14",
+          "description": "Recommended: use jds.font-scale.fixed.s0. Fixed font scale size 3."
+        },
+        "4": {
+          "type": "sizing",
+          "value": "16",
+          "description": "Recommended: use jds.font-scale.fixed.s1. Fixed font scale size 4."
+        },
+        "5": {
+          "type": "sizing",
+          "value": "20",
+          "description": "Recommended: use jds.font-scale.fixed.s2. Fixed font scale size 5."
+        },
+        "6": {
+          "type": "sizing",
+          "value": "24",
+          "description": "Recommended: use jds.font-scale.fixed.s3. Fixed font scale size 6."
+        },
+        "7": {
+          "type": "sizing",
+          "value": "32",
+          "description": "Recommended: use jds.font-scale.fixed.s4. Fixed font scale size 7."
+        },
+        "8": {
+          "type": "sizing",
+          "value": "40",
+          "description": "Recommended: use jds.font-scale.fixed.s5. Fixed font scale size 8."
+        },
+        "9": {
+          "type": "sizing",
+          "value": "48",
+          "description": "Recommended: use jds.font-scale.fixed.s6. Fixed font scale size 9."
+        },
+        "10": {
+          "type": "sizing",
+          "value": "56",
+          "description": "Recommended: use jds.font-scale.fixed.s7. Fixed font scale size 10."
+        },
+        "11": {
+          "type": "sizing",
+          "value": "62",
+          "description": "Recommended: use jds.font-scale.fixed.s8. Fixed font scale size 11."
+        },
+        "12": {
+          "type": "sizing",
+          "value": "72",
+          "description": "Recommended: use jds.font-scale.fixed.s9. Fixed font scale size 12."
+        },
+        "s-2": {
+          "type": "fontSizes",
+          "value": "10",
+          "description": "Fixed font scale 2 steps smaller than the base font size."
+        },
+        "s-1": {
+          "type": "fontSizes",
+          "value": "12",
+          "description": "Fixed font scale 1 step smaller than the base font size."
+        },
+        "s0": {
+          "type": "fontSizes",
+          "value": "14",
+          "description": "Fixed font scale 0 equal to the base font size."
+        },
+        "s1": {
+          "type": "fontSizes",
+          "value": "16",
+          "description": "Fixed font scale 1 step larger than the base font size."
+        },
+        "s2": {
+          "type": "fontSizes",
+          "value": "20",
+          "description": "Fixed font scale 2 steps larger than the base font size."
+        },
+        "s3": {
+          "type": "fontSizes",
+          "value": "24",
+          "description": "Fixed font scale 3 steps larger than the base font size."
+        },
+        "s4": {
+          "type": "fontSizes",
+          "value": "32",
+          "description": "Fixed font scale 4 steps larger than the base font size."
+        },
+        "s5": {
+          "type": "fontSizes",
+          "value": "40",
+          "description": "Fixed font scale 5 steps larger than the base font size."
+        },
+        "s6": {
+          "type": "fontSizes",
+          "value": "48",
+          "description": "Fixed font scale 6 steps larger than the base font size."
+        },
+        "s7": {
+          "type": "fontSizes",
+          "value": "56",
+          "description": "Fixed font scale 7 steps larger than the base font size."
+        },
+        "s8": {
+          "type": "fontSizes",
+          "value": "62",
+          "description": "Fixed font scale 8 steps larger than the base font size."
+        },
+        "s9": {
+          "type": "fontSizes",
+          "value": "72",
+          "description": "Fixed font scale 9 steps larger than the base font size."
+        }
+      },
+      "harmonic": {
+        "1": {
+          "type": "sizing",
+          "value": "round({jds.font-scale.harmonic.2} / {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Recommended: use new harmonic font scale tokens with ‘s’ prefix. Harmonic font scale size 1."
+        },
+        "2": {
+          "type": "sizing",
+          "value": "round({jds.font-scale.harmonic.3} / {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Recommended: use new harmonic font scale tokens with ‘s’ prefix. Harmonic font scale size 2."
+        },
+        "3": {
+          "type": "sizing",
+          "value": "round({jds.font-scale.harmonic.4} / {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Recommended: use new harmonic font scale tokens with ‘s’ prefix. Harmonic font scale size 3 equal to the base font size."
+        },
+        "4": {
+          "type": "sizing",
+          "value": "{jds.font-size.base}",
+          "description": "Recommended: use new harmonic font scale tokens with ‘s’ prefix. Harmonic font scale size 4."
+        },
+        "5": {
+          "type": "sizing",
+          "value": "round({jds.font-scale.harmonic.4} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Recommended: use new harmonic font scale tokens with ‘s’ prefix. Harmonic font scale size 5."
+        },
+        "6": {
+          "type": "sizing",
+          "value": "round({jds.font-scale.harmonic.5} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Recommended: use new harmonic font scale tokens with ‘s’ prefix. Harmonic font scale size 6."
+        },
+        "7": {
+          "type": "sizing",
+          "value": "round({jds.font-scale.harmonic.6} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Recommended: use new harmonic font scale tokens with ‘s’ prefix. Harmonic font scale size 7."
+        },
+        "8": {
+          "type": "sizing",
+          "value": "round({jds.font-scale.harmonic.7} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Recommended: use new harmonic font scale tokens with ‘s’ prefix. Harmonic font scale size 8."
+        },
+        "9": {
+          "type": "sizing",
+          "value": "round({jds.font-scale.harmonic.8} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Recommended: use new harmonic font scale tokens with ‘s’ prefix. Harmonic font scale size 9."
+        },
+        "10": {
+          "type": "sizing",
+          "value": "round({jds.font-scale.harmonic.9} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Recommended: use new harmonic font scale tokens with ‘s’ prefix. Harmonic font scale size 10."
+        },
+        "11": {
+          "type": "sizing",
+          "value": "round({jds.font-scale.harmonic.10} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Recommended: use new harmonic font scale tokens with ‘s’ prefix. Harmonic font scale size 11."
+        },
+        "12": {
+          "type": "sizing",
+          "value": "round({jds.font-scale.harmonic.11} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Recommended: use new harmonic font scale tokens with ‘s’ prefix. Harmonic font scale size 12."
+        },
+        "s-2": {
+          "type": "fontSizes",
+          "value": "round({jds.font-scale.harmonic.s-1} / {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Harmonic font scale 2 steps smaller than the base font size."
+        },
+        "s-1": {
+          "type": "fontSizes",
+          "value": "round({jds.font-scale.harmonic.s0} / {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Harmonic font scale 1 step smaller than the base font size."
+        },
+        "s0": {
+          "type": "fontSizes",
+          "value": "{jds.font-size.base}",
+          "description": "Harmonic font scale size 0 equal to the base font size."
+        },
+        "s1": {
+          "type": "fontSizes",
+          "value": "round({jds.font-scale.harmonic.s0} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Harmonic font scale 1 step larger than the base font size."
+        },
+        "s2": {
+          "type": "fontSizes",
+          "value": "round({jds.font-scale.harmonic.s1} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Harmonic font scale 2 steps larger than the base font size."
+        },
+        "s3": {
+          "type": "fontSizes",
+          "value": "round({jds.font-scale.harmonic.s2} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Harmonic font scale 3 steps larger than the base font size."
+        },
+        "s4": {
+          "type": "fontSizes",
+          "value": "round({jds.font-scale.harmonic.s3} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Harmonic font scale 4 steps larger than the base font size."
+        },
+        "s5": {
+          "type": "fontSizes",
+          "value": "round({jds.font-scale.harmonic.s4} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Harmonic font scale 5 steps larger than the base font size."
+        },
+        "s6": {
+          "type": "fontSizes",
+          "value": "round({jds.font-scale.harmonic.s5} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Harmonic font scale 6 steps larger than the base font size."
+        },
+        "s7": {
+          "type": "fontSizes",
+          "value": "round({jds.font-scale.harmonic.s6} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Harmonic font scale 7 steps larger than the base font size."
+        },
+        "s8": {
+          "type": "fontSizes",
+          "value": "round({jds.font-scale.harmonic.s7} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Harmonic font scale 8 steps larger than the base font size."
+        },
+        "s9": {
+          "type": "fontSizes",
+          "value": "round({jds.font-scale.harmonic.s8} * {jds.font-scale.harmonic.ratios.selection})",
+          "description": "Harmonic font scale 9 steps larger than the base font size."
+        },
+        "ratios": {
+          "selection": {
+            "type": "other",
+            "value": "{jds.font-scale.harmonic.ratios.1250-major-third}",
+            "description": "Current selection of harmonic ratio to be applied to harmonic font scale."
+          },
+          "1067-minor-second": {
+            "type": "other",
+            "value": "1.067",
+            "description": "Harmonic scale 1.067 - Minor Second."
+          },
+          "1125-major-second": {
+            "type": "other",
+            "value": "1.125",
+            "description": "Harmonic scale 1.125 - Major Second."
+          },
+          "1200-minor-third": {
+            "type": "other",
+            "value": "1.200",
+            "description": "Harmonic scale 1.200 - Minor Third."
+          },
+          "1250-major-third": {
+            "type": "other",
+            "value": "1.250",
+            "description": "Harmonic scale 1.250 - Major Third."
+          },
+          "1333-perfect-fourth": {
+            "type": "other",
+            "value": "1.333",
+            "description": "Harmonic scale 1.333 - Perfect Fourth."
+          },
+          "1414-augmented-fourth": {
+            "type": "other",
+            "value": "1.414",
+            "description": "Harmonic scale 1.414 - Augmented Fourth."
+          },
+          "1500-perfect-fifth": {
+            "type": "other",
+            "value": "1.500",
+            "description": "Harmonic scale 1.500 - Perfect Fifth."
+          },
+          "1618-golden-ratio": {
+            "type": "other",
+            "value": "1.618",
+            "description": "Harmonic scale 1.618 - Golden Ratio."
+          }
+        }
+      },
+      "progressive": {
+        "1": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive.2} + (round((1-2) / 4) - 1) * 2",
+          "description": "Recommended: use jds.font-scale.progressive.s-2. Progressive font scale size 1."
+        },
+        "2": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive.3} + (round((2-2) / 4) - 1) * 2",
+          "description": "Recommended: use jds.font-scale.progressive.s-1. Progressive font scale size 2."
+        },
+        "3": {
+          "type": "sizing",
+          "value": "{jds.font-size.base}",
+          "description": "Recommended: use jds.font-scale.progressive.s0. Progressive font scale size 3 equal to the base font size."
+        },
+        "4": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive.3} + (round((4-2) / 4) + 1) * 2",
+          "description": "Recommended: use jds.font-scale.progressive.s1. Progressive font scale size 4."
+        },
+        "5": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive.4} + (round((5-2) / 4) + 1) * 2",
+          "description": "Recommended: use jds.font-scale.progressive.s2. Progressive font scale size 5."
+        },
+        "6": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive.5} + (round((6-2) / 4) + 1) * 2",
+          "description": "Recommended: use jds.font-scale.progressive.s3. Progressive font scale size 6."
+        },
+        "7": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive.6} + (round((7-2) / 4) + 1) * 2",
+          "description": "Recommended: use jds.font-scale.progressive.s4. Progressive font scale size 7."
+        },
+        "8": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive.7} + (round((8-2) / 4) + 1) * 2",
+          "description": "Recommended: use jds.font-scale.progressive.s5. Progressive font scale size 8."
+        },
+        "9": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive.8} + (round((9-2) / 4) + 1) * 2",
+          "description": "Recommended: use jds.font-scale.progressive.s6. Progressive font scale size 9."
+        },
+        "10": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive.9} + (round((10-2) / 4) + 1) * 2",
+          "description": "Recommended: use jds.font-scale.progressive.s7. Progressive font scale size 10."
+        },
+        "11": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive.10} + (round((11-2) / 4) + 1) * 2",
+          "description": "Recommended: use jds.font-scale.progressive.s8. Progressive font scale size 11."
+        },
+        "12": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive.11} + (round((12-2) / 4) + 1) * 2",
+          "description": "Recommended: use jds.font-scale.progressive.s9. Progressive font scale size 12."
+        },
+        "s-2": {
+          "type": "fontSizes",
+          "value": "{jds.font-scale.progressive.s-1} + (round((2-2) / 4) - 1) * 2",
+          "description": "Progressive font scale 2 steps smaller than the base font size."
+        },
+        "s-1": {
+          "type": "fontSizes",
+          "value": "{jds.font-scale.progressive.s0} + (round((2-2) / 4) - 1) * 2",
+          "description": "Progressive font scale 1 step smaller than the base font size."
+        },
+        "s0": {
+          "type": "fontSizes",
+          "value": "{jds.font-size.base}",
+          "description": "Progressive font scale size 0 equal to the base font size."
+        },
+        "s1": {
+          "type": "fontSizes",
+          "value": "{jds.font-scale.progressive.s0} + (round((4-2) / 4) + 1) * 2",
+          "description": "Progressive font scale 1 step larger than the base font size."
+        },
+        "s2": {
+          "type": "fontSizes",
+          "value": "{jds.font-scale.progressive.s1} + (round((5-2) / 4) + 1) * 2",
+          "description": "Progressive font scale 2 steps larger than the base font size."
+        },
+        "s3": {
+          "type": "fontSizes",
+          "value": "{jds.font-scale.progressive.s2} + (round((6-2) / 4) + 1) * 2",
+          "description": "Progressive font scale 3 steps larger than the base font size."
+        },
+        "s4": {
+          "type": "fontSizes",
+          "value": "{jds.font-scale.progressive.s3} + (round((7-2) / 4) + 1) * 2",
+          "description": "Progressive font scale 4 steps larger than the base font size."
+        },
+        "s5": {
+          "type": "fontSizes",
+          "value": "{jds.font-scale.progressive.s4} + (round((8-2) / 4) + 1) * 2",
+          "description": "Progressive font scale 5 steps larger than the base font size."
+        },
+        "s6": {
+          "type": "fontSizes",
+          "value": "{jds.font-scale.progressive.s5} + (round((9-2) / 4) + 1) * 2",
+          "description": "Progressive font scale 6 steps larger than the base font size."
+        },
+        "s7": {
+          "type": "fontSizes",
+          "value": "{jds.font-scale.progressive.s6} + (round((10-2) / 4) + 1) * 2",
+          "description": "Progressive font scale 7 steps larger than the base font size."
+        },
+        "s8": {
+          "type": "fontSizes",
+          "value": "{jds.font-scale.progressive.s7} + (round((11-2) / 4) + 1) * 2",
+          "description": "Progressive font scale 8 steps larger than the base font size."
+        },
+        "s9": {
+          "type": "fontSizes",
+          "value": "{jds.font-scale.progressive.s8} + (round((12-2) / 4) + 1) * 2",
+          "description": "Progressive font scale 9 steps larger than the base font size."
+        }
+      },
+      "progressive-ratio": {
+        "1": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive-ratio.2} + (round((1-2) / 4) - 1) * 2",
+          "description": "Not recommended. Progressive ratio font scale size 1."
+        },
+        "2": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive-ratio.3} + (round((2-2) / 4) - 1) * 2",
+          "description": "Not recommended. Progressive ratio font scale size 2."
+        },
+        "3": {
+          "type": "sizing",
+          "value": "{jds.font-size.base}",
+          "description": "Not recommended. Progressive ratio font scale size 0 equal to the base font size."
+        },
+        "4": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive-ratio.3} + (round((4-2) / 4) + 1) * 2",
+          "description": "Not recommended. Progressive ratio font scale 4."
+        },
+        "5": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive-ratio.4} + (round((5-2) / 4) + 1) * 2",
+          "description": "Not recommended. Progressive ratio font scale size 5."
+        },
+        "6": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive-ratio.5} + (round((6-2) / 4) + 1) * 2",
+          "description": "Not recommended. Progressive ratio font scale size 6."
+        },
+        "7": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive-ratio.6} + (round((7-2) / 4) + 1) * 2",
+          "description": "Not recommended. Progressive ratio font scale size 7."
+        },
+        "8": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive-ratio.7} + (round((8-2) / 4) + 1) * 2",
+          "description": "Not recommended. Progressive ratio font scale size 8."
+        },
+        "9": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive-ratio.8} + (round((9-2) / 4) + 1) * 2",
+          "description": "Not recommended. Progressive ratio font scale size 9."
+        },
+        "10": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive-ratio.9} + (round((10-2) / 4) + 1) * 2",
+          "description": "Not recommended. Progressive ratio font scale size 10."
+        },
+        "11": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive-ratio.10} + (round((11-2) / 4) + 1) * 2",
+          "description": "Not recommended. Progressive ratio font scale size 11."
+        },
+        "12": {
+          "type": "sizing",
+          "value": "{jds.font-scale.progressive-ratio.11} + (round((12-2) / 4) + 1) * 2",
+          "description": "Not recommended. Progressive ratio font scale size 12."
+        }
+      }
+    },
+    "line-height": {
+      "fixed": {
+        "1": {
+          "type": "lineHeights",
+          "value": "13",
+          "description": "Recommended: use jds.line-height.s-2. Fixed line height size 1."
+        },
+        "2": {
+          "type": "lineHeights",
+          "value": "15",
+          "description": "Recommended: use jds.line-height.s-1. Fixed line height size 2."
+        },
+        "3": {
+          "type": "lineHeights",
+          "value": "18",
+          "description": "Recommended: use jds.line-height.s0. Fixed line height size 3."
+        },
+        "4": {
+          "type": "lineHeights",
+          "value": "20",
+          "description": "Recommended: use jds.line-height.s1. Fixed line height size 4."
+        },
+        "5": {
+          "type": "lineHeights",
+          "value": "25",
+          "description": "Recommended: use jds.line-height.s2. Fixed line height size 5."
+        },
+        "6": {
+          "type": "lineHeights",
+          "value": "30",
+          "description": "Recommended: use jds.line-height.s3. Fixed line height size 6."
+        },
+        "7": {
+          "type": "lineHeights",
+          "value": "40",
+          "description": "Recommended: use jds.line-height.s4. Fixed line height size 7."
+        },
+        "8": {
+          "type": "lineHeights",
+          "value": "50",
+          "description": "Recommended: use jds.line-height.s5. Fixed line height size 8."
+        },
+        "9": {
+          "type": "lineHeights",
+          "value": "60",
+          "description": "Recommended: use jds.line-height.s6. Fixed line height size 9."
+        },
+        "10": {
+          "type": "lineHeights",
+          "value": "70",
+          "description": "Recommended: use jds.line-height.s7. Fixed line height size 10."
+        },
+        "11": {
+          "type": "lineHeights",
+          "value": "105",
+          "description": "Recommended: use jds.line-height.s8. Fixed line height size 11."
+        },
+        "12": {
+          "type": "lineHeights",
+          "value": "120",
+          "description": "Recommended: use jds.line-height.s9. Fixed line height size 12."
+        }
+      },
+      "heading": {
+        "type": "lineHeights",
+        "value": "125%",
+        "description": "Line height for headings."
+      },
+      "label": {
+        "type": "lineHeights",
+        "value": "150%",
+        "description": "Line height for label text used in forms."
+      },
+      "body": {
+        "type": "lineHeights",
+        "value": "150%",
+        "description": "Line height for body text used in multi-line paragraphs."
+      },
+      "monospace": {
+        "type": "lineHeights",
+        "value": "125%",
+        "description": "Line height for monospace text used to represent code."
+      },
+      "s-2": {
+        "type": "lineHeights",
+        "value": "13",
+        "description": "Line height for font scale 2 steps smaller than the base font size."
+      },
+      "s-1": {
+        "type": "lineHeights",
+        "value": "15",
+        "description": "Line height for font scale 1 step smaller than the base font size."
+      },
+      "s0": {
+        "type": "lineHeights",
+        "value": "18",
+        "description": "Line height for font scale equal to the base font size."
+      },
+      "s1": {
+        "type": "lineHeights",
+        "value": "20",
+        "description": "Line height for font scale 1 step larger than the base font size."
+      },
+      "s2": {
+        "type": "lineHeights",
+        "value": "25",
+        "description": "Line height for font scale 2 steps larger than the base font size."
+      },
+      "s3": {
+        "type": "lineHeights",
+        "value": "30",
+        "description": "Line height for font scale 3 steps larger than the base font size."
+      },
+      "s4": {
+        "type": "lineHeights",
+        "value": "40",
+        "description": "Line height for font scale 4 steps larger than the base font size."
+      },
+      "s5": {
+        "type": "lineHeights",
+        "value": "50",
+        "description": "Line height for font scale 5 steps larger than the base font size."
+      },
+      "s6": {
+        "type": "lineHeights",
+        "value": "60",
+        "description": "Line height for font scale 6 steps larger than the base font size."
+      },
+      "s7": {
+        "type": "lineHeights",
+        "value": "70",
+        "description": "Line height for font scale 7 steps larger than the base font size."
+      },
+      "s8": {
+        "type": "lineHeights",
+        "value": "105",
+        "description": "Line height for font scale 8 steps larger than the base font size."
+      },
+      "s9": {
+        "type": "lineHeights",
+        "value": "120",
+        "description": "Line height for font scale 9 steps larger than the base font size."
+      }
+    },
+    "text-case": {
+      "none": {
+        "type": "textCase",
+        "value": "none",
+        "description": "Text case none."
+      },
+      "capitalize": {
+        "type": "textCase",
+        "value": "capitalize",
+        "description": "Text case capitalize."
+      },
+      "uppercase": {
+        "type": "textCase",
+        "value": "uppercase",
+        "description": "Text case uppercase."
+      }
+    },
+    "font-weight": {
+      "100-thin": {
+        "type": "fontWeights",
+        "value": "100",
+        "description": "Font weight property for Thin (Hairline) text per OpenType specification. In case of mapping error, replace value with precise weight name. This weight is rarely used."
+      },
+      "200-extralight": {
+        "type": "fontWeights",
+        "value": "200",
+        "description": "Font weight property for Extra Light (Ultra Light) text per OpenType specification. In case of mapping error, replace value with precise weight name."
+      },
+      "300-light": {
+        "type": "fontWeights",
+        "value": "300",
+        "description": "Font weight property for Light text per OpenType specification. In case of mapping error, replace value with precise weight name."
+      },
+      "400-normal": {
+        "type": "fontWeights",
+        "value": "400",
+        "description": "Font weight property for Normal (Regular, Book) text per OpenType specification. In case of mapping error, replace value with precise weight name."
+      },
+      "500-medium": {
+        "type": "fontWeights",
+        "value": "500",
+        "description": "Font weight property for Medium text per OpenType specification. In case of mapping error, replace value with precise weight name."
+      },
+      "600-semibold": {
+        "type": "fontWeights",
+        "value": "600",
+        "description": "Font weight property for Semi Bold (Demi Bold) text per OpenType specification. In case of mapping error, replace value with precise weight name."
+      },
+      "700-bold": {
+        "type": "fontWeights",
+        "value": "700",
+        "description": "Font weight property for Bold text per OpenType specification. In case of mapping error, replace value with precise weight name."
+      },
+      "800-extrabold": {
+        "type": "fontWeights",
+        "value": "800",
+        "description": "Font weight property for Extra Bold (Ultra Bold) text per OpenType specification. In case of mapping error, replace value with precise weight name."
+      },
+      "900-black": {
+        "type": "fontWeights",
+        "value": "900",
+        "description": "Font weight property for Black (Heavy) text per OpenType specification. In case of mapping error, replace value with precise weight name."
+      },
+      "950-extrablack": {
+        "type": "fontWeights",
+        "value": "950",
+        "description": "Font weight property for Extra Black (Ultra Black) text per OpenType specification. In case of mapping error, replace value with precise weight name. This weight is rarely used."
+      }
+    },
+    "letter-spacing": {
+      "normal": {
+        "type": "letterSpacing",
+        "value": "0",
+        "description": "Letter spacing default for text."
+      }
+    },
+    "media-query": {
+      "phone": {
+        "type": "dimension",
+        "value": "580",
+        "description": "Small form factor for devices such as a phone in a vertical orientation."
+      },
+      "phone-wide": {
+        "type": "dimension",
+        "value": "768",
+        "description": "Medium form factor for devices such as a phone in horizontal orientation or a tablet in vertical orientation."
+      },
+      "tablet": {
+        "type": "dimension",
+        "value": "1024",
+        "description": "Large form factor for devices similar to a tablet in landscape orientation and smaller than desktop."
+      }
+    },
+    "paragraph-spacing": {
+      "normal": {
+        "type": "paragraphSpacing",
+        "value": "0",
+        "description": "Paragraph spacing default for text."
+      }
+    },
+    "size": {
+      "1": {
+        "type": "sizing",
+        "value": "8",
+        "description": "Recommended: use new size tokens prefixed with ‘x’. 1x unit of 8-pixel grid."
+      },
+      "2": {
+        "type": "sizing",
+        "value": "16",
+        "description": "Recommended: use new size tokens prefixed with ‘x’. 2x unit of 8-pixel grid."
+      },
+      "3": {
+        "type": "sizing",
+        "value": "24",
+        "description": "Recommended: use new size tokens prefixed with ‘x’. 3x unit of 8-pixel grid."
+      },
+      "4": {
+        "type": "sizing",
+        "value": "32",
+        "description": "Recommended: use new size tokens prefixed with ‘x’. 4x unit of 8-pixel grid."
+      },
+      "5": {
+        "type": "sizing",
+        "value": "48",
+        "description": "Recommended: use new size tokens prefixed with ‘x’. 6x unit of 8-pixel grid."
+      },
+      "6": {
+        "type": "sizing",
+        "value": "64",
+        "description": "Recommended: use new size tokens prefixed with ‘x’. 8x unit of 8-pixel grid."
+      },
+      "7": {
+        "type": "sizing",
+        "value": "80",
+        "description": "Recommended: use new size tokens prefixed with ‘x’. 10x unit of 8-pixel grid."
+      },
+      "x0": {
+        "value": "0px",
+        "type": "dimension",
+        "description": "Space for resetting default sizing styles."
+      },
+      "x0125": {
+        "value": "1px",
+        "type": "dimension",
+        "description": "Size used for small and compact elements of UI."
+      },
+      "x025": {
+        "value": "2px",
+        "type": "dimension",
+        "description": "Size used for small and compact elements of UI."
+      },
+      "x050": {
+        "value": "4px",
+        "type": "dimension",
+        "description": "Size used for small and compact elements of UI."
+      },
+      "x100": {
+        "value": "8px",
+        "type": "dimension",
+        "description": "Size used for small and compact elements of UI."
+      },
+      "x150": {
+        "value": "12px",
+        "type": "dimension",
+        "description": "Size used for small and compact elements of UI."
+      },
+      "x175": {
+        "value": "14px",
+        "type": "dimension",
+        "description": "Size used for small and compact elements of UI."
+      },
+      "x200": {
+        "value": "16px",
+        "type": "dimension",
+        "description": "Size used for small and compact elements of UI."
+      },
+      "x250": {
+        "value": "20px",
+        "type": "dimension",
+        "description": "Size used for small and compact elements of UI."
+      },
+      "x300": {
+        "value": "24px",
+        "type": "dimension",
+        "description": "Size used for small and compact elements of UI."
+      },
+      "x350": {
+        "value": "28px",
+        "type": "dimension",
+        "description": "Size used for small and compact elements of UI."
+      },
+      "x400": {
+        "value": "32px",
+        "type": "dimension",
+        "description": "Size used for small and compact elements of UI."
+      },
+      "x450": {
+        "value": "36px",
+        "type": "dimension",
+        "description": "Size used for small and compact elements of UI."
+      },
+      "x500": {
+        "value": "40px",
+        "type": "dimension",
+        "description": "Size used for larger elements of UI."
+      },
+      "x600": {
+        "value": "48px",
+        "type": "dimension",
+        "description": "Size used for larger elements of UI."
+      },
+      "x700": {
+        "value": "56px",
+        "type": "dimension",
+        "description": "Size used for larger elements of UI."
+      },
+      "x800": {
+        "value": "64px",
+        "type": "dimension",
+        "description": "Size used for larger elements of UI."
+      },
+      "x1000": {
+        "value": "80px",
+        "type": "dimension",
+        "description": "Size used for larger elements of UI."
+      }
+    },
+    "space": {
+      "1": {
+        "type": "spacing",
+        "value": "2",
+        "description": "Recommended: use new space tokens prefixed with ‘x’. One quarter unit of 8-pixel grid."
+      },
+      "2": {
+        "type": "spacing",
+        "value": "4",
+        "description": "Recommended: use new space tokens prefixed with ‘x’. One half unit of 8-pixel grid."
+      },
+      "3": {
+        "type": "spacing",
+        "value": "8",
+        "description": "Recommended: use new space tokens prefixed with ‘x’. Unit of 8-pixel grid."
+      },
+      "4": {
+        "type": "spacing",
+        "value": "12",
+        "description": "Recommended: use new space tokens prefixed with ‘x’. 150% of base unit of 8-pixel grid."
+      },
+      "5": {
+        "type": "spacing",
+        "value": "16",
+        "description": "Recommended: use new space tokens prefixed with ‘x’. 200% of base unit of 8-pixel grid."
+      },
+      "6": {
+        "type": "spacing",
+        "value": "20",
+        "description": "Recommended: use new space tokens prefixed with ‘x’. 250% of base unit of 8-pixel grid."
+      },
+      "7": {
+        "type": "spacing",
+        "value": "24",
+        "description": "Recommended: use new space tokens prefixed with ‘x’. 300% of base unit of 8-pixel grid."
+      },
+      "8": {
+        "type": "spacing",
+        "value": "28",
+        "description": "Recommended: use new space tokens prefixed with ‘x’. 350% of base unit of 8-pixel grid."
+      },
+      "9": {
+        "type": "spacing",
+        "value": "32",
+        "description": "Recommended: use new space tokens prefixed with ‘x’. 400% of base unit of 8-pixel grid."
+      },
+      "10": {
+        "type": "spacing",
+        "value": "40",
+        "description": "Recommended: use new space tokens prefixed with ‘x’. 500% of base unit of 8-pixel grid."
+      },
+      "11": {
+        "type": "spacing",
+        "value": "48",
+        "description": "Recommended: use new space tokens prefixed with ‘x’. 600% of base unit of 8-pixel grid"
+      },
+      "12": {
+        "type": "spacing",
+        "value": "64",
+        "description": "Recommended: use new space tokens prefixed with ‘x’. 800% of base unit of 8-pixel grid."
+      },
+      "13": {
+        "type": "spacing",
+        "value": "80",
+        "description": "Recommended: use new space tokens prefixed with ‘x’. 1000% of base unit of 8-pixel grid."
+      },
+      "14": {
+        "type": "spacing",
+        "value": "96",
+        "description": "Recommended: use new space tokens prefixed with ‘x’. 1200% of base unit of 8-pixel grid."
+      },
+      "15": {
+        "type": "spacing",
+        "value": "108",
+        "description": "Recommended: use new space tokens prefixed with ‘x’. 1350% of base unit of 8-pixel grid"
+      },
+      "x0": {
+        "value": "0px",
+        "type": "dimension",
+        "description": "Space for resetting default spacing styles."
+      },
+      "x025": {
+        "value": "2px",
+        "type": "dimension",
+        "description": "Spacing used for small and compact elements of UI."
+      },
+      "x050": {
+        "value": "4px",
+        "type": "dimension",
+        "description": "Spacing used for small and compact elements of UI."
+      },
+      "x075": {
+        "value": "6px",
+        "type": "dimension",
+        "description": "Spacing used for small and compact elements of UI."
+      },
+      "x100": {
+        "value": "8px",
+        "type": "dimension",
+        "description": "Spacing used for small and compact elements of UI."
+      },
+      "x125": {
+        "value": "10px",
+        "type": "dimension",
+        "description": "Spacing used for small and compact elements of UI."
+      },
+      "x150": {
+        "value": "12px",
+        "type": "dimension",
+        "description": "Spacing used for larger and less dense elements of UI."
+      },
+      "x200": {
+        "value": "16px",
+        "type": "dimension",
+        "description": "Spacing used for larger and less dense elements of UI."
+      },
+      "x250": {
+        "value": "20px",
+        "type": "dimension",
+        "description": "Spacing used for larger and less dense elements of UI."
+      },
+      "x300": {
+        "value": "24px",
+        "type": "dimension",
+        "description": "Spacing used for larger and less dense elements of UI."
+      },
+      "x400": {
+        "value": "32px",
+        "type": "dimension",
+        "description": "Spacing used for the largest elements of UI and for layout elements."
+      },
+      "x450": {
+        "value": "36px",
+        "type": "dimension",
+        "description": "Spacing used for the largest elements of UI and for layout elements."
+      },
+      "x500": {
+        "value": "40px",
+        "type": "dimension",
+        "description": "Spacing used for the largest elements of UI and for layout elements."
+      },
+      "x600": {
+        "value": "48px",
+        "type": "dimension",
+        "description": "Spacing used for the largest elements of UI and for layout elements."
+      },
+      "x800": {
+        "value": "64px",
+        "type": "dimension",
+        "description": "Spacing used for the largest elements of UI and for layout elements."
+      },
+      "x1000": {
+        "value": "80px",
+        "type": "dimension",
+        "description": "Spacing used for the largest elements of UI and for layout elements."
+      },
+      "x1200": {
+        "value": "96px",
+        "type": "dimension",
+        "description": "Spacing used for the largest elements of UI and for layout elements."
+      },
+      "negative": {
+        "x0125": {
+          "value": "-1px",
+          "type": "dimension",
+          "description": "Use to negate parent whitespace or overlap small pieces of UI."
+        }
+      }
+    },
+    "text-decoration": {
+      "none": {
+        "type": "textDecoration",
+        "value": "none",
+        "description": "Text decoration default."
+      },
+      "underline": {
+        "type": "textDecoration",
+        "value": "underline",
+        "description": "Text decoration underline."
+      },
+      "line-through": {
+        "type": "textDecoration",
+        "value": "line-through",
+        "description": "Text decoration line through."
+      }
+    },
+    "duration": {
+      "immediate": {
+        "value": "70ms",
+        "type": "duration",
+        "description": "Motion duration immediate."
+      },
+      "faster": {
+        "value": "110ms",
+        "type": "duration",
+        "description": "Motion duration faster."
+      },
+      "fast": {
+        "value": "150ms",
+        "type": "duration",
+        "description": "Motion duration fast."
+      },
+      "moderate": {
+        "value": "250ms",
+        "type": "duration",
+        "description": "Motion duration moderate."
+      },
+      "slow": {
+        "value": "400ms",
+        "type": "duration",
+        "description": "Motion duration slow."
+      },
+      "slower": {
+        "value": "700ms",
+        "type": "duration",
+        "description": "Motion duration slower."
+      }
+    },
+    "transition": {
+      "ease-in": {
+        "value": "cubic-bezier({jds.cubic-bezier.accelerate})",
+        "type": "other",
+        "description": "Recommended: do not use. Experimental transtion token."
+      },
+      "ease-out": {
+        "value": "cubic-bezier({jds.cubic-bezier.decelerate})",
+        "type": "other",
+        "description": "Recommended: do not use. Experimental transtion token."
+      },
+      "ease-in-out": {
+        "value": "cubic-bezier({jds.cubic-bezier.accelerate-decelerate})",
+        "type": "other",
+        "description": "Recommended: do not use. Experimental transtion token."
+      },
+      "ease-none": {
+        "value": "cubic-bezier(0, 0, 1, 1)",
+        "type": "other",
+        "description": "Recommended: do not use. Experimental transtion token."
+      }
+    },
+    "cubic-bezier": {
+      "accelerate": {
+        "value": "0.65, 0, 1, 1",
+        "type": "cubicBezier",
+        "description": "Cubic bézier accelerate."
+      },
+      "decelerate": {
+        "value": "0, 0, 0.35, 1",
+        "type": "cubicBezier",
+        "description": "Cubic bézier decelerate."
+      },
+      "accelerate-decelerate": {
+        "value": "0.5, 0, 0.5, 1",
+        "type": "cubicBezier",
+        "description": "Cubic bézier accelerate and decelerate."
+      }
+    }
+  }
+}

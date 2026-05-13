@@ -1,0 +1,23 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.fieldMessage {
+  font-weight: var(--GW-FONT-WEIGHT-LIGHT);
+  margin-top: var(--GW-SPACING-1);
+  display: inline-block;
+  font-size: var(--GW-FONT-SIZE-BODY);
+  line-height: var(--GW-LINE-HEIGHT-BODY);
+}
+.fieldMessage:empty {
+  display: none;
+}
+
+.error {
+  color: var(--GW-COLOR-ERROR);
+}
+
+.success {
+  color: var(--GW-FIELD-COMPONENT-VALID-COLOR);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/widgets/inputs/FieldComponent/OldFieldMessage.module.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/typography-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;EACA;EACA;ECqBA;EACA;;ADlBA;EACE;;;AAIJ;EACE;;;AAGF;EACE%22,%22file%22:%22OldFieldMessage.module.css%22%7D */

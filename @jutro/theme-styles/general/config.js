@@ -1,0 +1,1 @@
+import{generalColors}from"./colors-vars";import{generalFloorplans}from"./floorplans-vars";export const generalThemeConfig={name:"General",rootStyle:{...generalColors,...generalFloorplans},internalTheme:!0};

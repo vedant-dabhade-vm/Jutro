@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({ariaLabel:{id:"jutro-components.fields.CurrencyDisplay.ariaLabel",defaultMessage:"Currency Dropdown, selected currency {currency}"},currencyInputAriaLabel:{id:"jutro-components.fields.CurrencyInput.ariaLabel",defaultMessage:"{label} {currency}"}});

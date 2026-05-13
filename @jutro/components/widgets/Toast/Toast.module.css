@@ -1,0 +1,153 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+div.toast {
+  color: var(--JDS-TOAST-NOTIFICATION-TEXT-COLOR, var(--GW-TEXT-COLOR-1));
+  background-color: transparent;
+  border-radius: var(--JDS-TOAST-NOTIFICATION-BORDER-RADIUS, var(--GW-BORDER-RADIUS));
+  box-shadow: var(--JDS-TOAST-NOTIFICATION-SHADOW, var(--GW-SHADOW-2));
+  min-height: var(--JDS-TOAST-NOTIFICATION-MIN-HEIGHT, var(--GW-INLINE-NOTIFICATION-MIN-HEIGHT));
+  padding: 0;
+  margin-bottom: var(--GW-SPACING-4);
+  overflow: visible;
+}
+div.toast :last-child {
+  border-radius: var(--JDS-TOAST-NOTIFICATION-BORDER-RADIUS, var(--GW-BORDER-RADIUS));
+  border-width: var(--JDS-TOAST-NOTIFICATION-BORDER-WIDTH, var(--GW-INLINE-NOTIFICATION-BORDER-WIDTH));
+  margin-bottom: 0;
+}
+div.toast .dismissButton {
+  position: absolute;
+  place-self: baseline flex-end;
+  background-color: var(--JDS-TOAST-NOTIFICATION-CLOSE-CONTAINER-COLOR-BACKGROUND);
+  height: var(--JDS-TOAST-NOTIFICATION-CLOSE-CONTAINER-HEIGHT, var(--GW-NOTIFICATION-DISMISS-BUTTON-SIZE));
+  width: var(--JDS-TOAST-NOTIFICATION-CLOSE-CONTAINER-WIDTH, var(--GW-NOTIFICATION-DISMISS-BUTTON-SIZE));
+  right: var(--JDS-TOAST-NOTIFICATION-CLOSE-CONTAINER-PADDING-HORIZONTAL, calc((var(--GW-INLINE-NOTIFICATION-MIN-HEIGHT) - var(--GW-NOTIFICATION-DISMISS-BUTTON-SIZE)) / 2));
+  top: var(--JDS-TOAST-NOTIFICATION-CLOSE-CONTAINER-PADDING-VERTICAL, calc((var(--GW-INLINE-NOTIFICATION-MIN-HEIGHT) - var(--GW-NOTIFICATION-DISMISS-BUTTON-SIZE)) / 2));
+  padding: var(--JDS-TOAST-NOTIFICATION-CLOSE-ICON-PADDING, 0);
+  border-radius: var(--JDS-TOAST-NOTIFICATION-CLOSE-CONTAINER-BORDER-RADIUS, var(--GW-BORDER-RADIUS));
+}
+div.toast .dismissButton:focus {
+  background-color: var(--JDS-TOAST-NOTIFICATION-CLOSE-CONTAINER-COLOR-BACKGROUND-FOCUS, transparent);
+  box-shadow: var(--JDS-TOAST-NOTIFICATION-CLOSE-CONTAINER-SHADOW-FOCUS, 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT));
+  outline: none;
+}
+div.toast .dismissButton > svg {
+  color: var(--JDS-TOAST-NOTIFICATION-CLOSE-COLOR-ICON, var(--GW-CLICKABLE-ELEMENT-COLOR));
+}
+
+div.toastBody {
+  font-family: var(--JDS-TOAST-NOTIFICATION-FONT-FAMILY, var(--GW-FONT-FAMILY));
+  padding: 0;
+  width: 100%;
+}
+
+.toastContainer {
+  top: var(--JDS-TOAST-NOTIFICATION-POSITION-TOP, var(--GW-TOAST-TOP));
+  width: var(--JDS-TOAST-NOTIFICATION-WIDTH, var(--toastify-toast-width));
+}
+@media (max-width: 580px) {
+  .toastContainer {
+    width: 100%;
+    top: 0;
+    right: 0;
+    left: 0;
+    padding: var(--GW-SPACING-4);
+  }
+}
+
+.toastContent {
+  gap: var(--JDS-TOAST-NOTIFICATION-GAP);
+  min-width: 0;
+}
+.toastContent > span {
+  border-radius: var(--JDS-TOAST-NOTIFICATION-ICON-CONTAINER-BORDER-RADIUS, 0);
+  padding: var(--JDS-TOAST-NOTIFICATION-ICON-CONTAINER-PADDING, calc((var(--GW-INLINE-NOTIFICATION-MIN-HEIGHT) - var(--GW-NOTIFICATION-DISMISS-BUTTON-SIZE)) / 2));
+}
+.toastContent > span > svg {
+  color: var(--JDS-TOAST-NOTIFICATION-INFORMATION-COLOR-ICON, var(--GW-TEXT-COLOR-3));
+}
+.toastContent > div {
+  padding: var(--JDS-TOAST-NOTIFICATION-MESSAGE-CONTAINER-PADDING, var(--GW-SPACING-3) calc(2 * var(--GW-SPACING-6)) var(--GW-SPACING-3) var(--GW-SPACING-4));
+}
+
+.toastContentInfo {
+  background-color: var(--JDS-TOAST-NOTIFICATION-INFORMATION-COLOR-BACKGROUND, var(--GW-COLOR-INFO-BACKGROUND-TINT));
+  border-color: var(--JDS-TOAST-NOTIFICATION-INFORMATION-COLOR-BORDER, var(--GW-COLOR-INFO));
+  color: var(--JDS-TOAST-NOTIFICATION-INFORMATION-COLOR-TEXT, var(--GW-TEXT-COLOR-1));
+}
+.toastContentInfo > span {
+  background-color: var(--JDS-TOAST-NOTIFICATION-INFORMATION-ICON-CONTAINER-COLOR-BACKGROUND, var(--GW-COLOR-INFO));
+}
+.toastContentInfo > span > svg {
+  color: var(--JDS-TOAST-NOTIFICATION-INFORMATION-COLOR-ICON, var(--GW-TEXT-COLOR-3));
+}
+
+.toastContentSuccess {
+  background-color: var(--JDS-TOAST-NOTIFICATION-SUCCESS-COLOR-BACKGROUND, var(--GW-COLOR-SUCCESS-BACKGROUND-TINT));
+  border-color: var(--JDS-TOAST-NOTIFICATION-SUCCESS-COLOR-BORDER, var(--GW-COLOR-SUCCESS));
+  color: var(--JDS-TOAST-NOTIFICATION-SUCCESS-COLOR-TEXT, var(--GW-TEXT-COLOR-1));
+}
+.toastContentSuccess > span {
+  background-color: var(--JDS-TOAST-NOTIFICATION-SUCCESS-ICON-CONTAINER-COLOR-BACKGROUND, var(--GW-COLOR-SUCCESS));
+}
+.toastContentSuccess > span > svg {
+  color: var(--JDS-TOAST-NOTIFICATION-SUCCESS-COLOR-ICON, var(--GW-TEXT-COLOR-3));
+}
+
+.toastContentWarning {
+  background-color: var(--JDS-TOAST-NOTIFICATION-WARNING-COLOR-BACKGROUND, var(--GW-COLOR-WARNING-BACKGROUND-TINT));
+  border-color: var(--JDS-TOAST-NOTIFICATION-WARNING-COLOR-BORDER, var(--GW-COLOR-WARNING));
+  color: var(--JDS-TOAST-NOTIFICATION-WARNING-COLOR-TEXT, var(--GW-TEXT-COLOR-1));
+}
+.toastContentWarning > span {
+  background-color: var(--JDS-TOAST-NOTIFICATION-WARNING-ICON-CONTAINER-COLOR-BACKGROUND, var(--GW-COLOR-WARNING));
+}
+.toastContentWarning > span > svg {
+  color: var(--JDS-TOAST-NOTIFICATION-WARNING-COLOR-ICON, var(--GW-TEXT-COLOR-1));
+}
+
+.toastContentError {
+  background-color: var(--JDS-TOAST-NOTIFICATION-ERROR-COLOR-BACKGROUND, var(--GW-COLOR-ERROR-BACKGROUND-TINT));
+  border-color: var(--JDS-TOAST-NOTIFICATION-ERROR-COLOR-BORDER, var(--GW-COLOR-ERROR));
+  color: var(--JDS-TOAST-NOTIFICATION-ERROR-COLOR-TEXT, var(--GW-TEXT-COLOR-1));
+}
+.toastContentError > span {
+  background-color: var(--JDS-TOAST-NOTIFICATION-ERROR-ICON-CONTAINER-COLOR-BACKGROUND, var(--GW-COLOR-ERROR));
+}
+.toastContentError > span > svg {
+  color: var(--JDS-TOAST-NOTIFICATION-ERROR-COLOR-ICON, var(--GW-TEXT-COLOR-3));
+}
+
+@keyframes jutroToastSlideInRight {
+  from {
+    transform: translate3d(110%, 0, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+@keyframes jutroToastSlideOutRight {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    visibility: hidden;
+    transform: translate3d(110%, 0, 0);
+  }
+}
+.jutroToastSlideEnterTopRight {
+  animation-name: jutroToastSlideInRight;
+  animation-fill-mode: both;
+  animation-duration: 0.5s;
+}
+
+.jutroToastSlideExitTopRight {
+  animation-name: jutroToastSlideOutRight;
+  animation-fill-mode: both;
+  animation-timing-function: ease-in;
+  animation-duration: 0.3s;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/widgets/Toast/Toast.module.scss%22,%22../../../../../node_modules/@jutro/theme/assets/sass/mixins/breakpoints-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACqBA;EACE;EACA;EACA;EAIA;EACA;EAIA;EACA;EACA;;AAEA;EACE;EAIA;EAIA;;AAGF;EACE;EACA;EACA;EAGA;EAIA;EAIA;EAIA;EAIA;EACA;;AAKA;EACE;EAIA;EAIA;;AAGF;EACE;;;AAQN;EACE;EACA;EACA;;;AAGF;EACE;EAGA;;AC9DE;ED0DJ;IAQI;IACA;IACA;IACA;IACA;;;;AAIJ;EACE;EAGA;;AAEA;EACE;EAIA;;AAKA;EACE;;AAOJ;EACE;;;AAQJ;EACE;EAIA;EAIA;;AAKA;EACE;;AAKA;EACE;;;AAQN;EACE;EAIA;EAIA;;AAKA;EACE;;AAKA;EACE;;;AAQN;EACE;EAIA;EAIA;;AAKA;EACE;;AAKA;EACE;;;AAQN;EACE;EAIA;EAIA;;AAEA;EACE;;AAKA;EACE;;;AAQN;EACE;IACE;IACA;;EAGF;IACE;;;AAIJ;EACE;IACE;;EAGF;IACE;IACA;;;AAIJ;EACE;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA%22,%22file%22:%22Toast.module.css%22%7D */

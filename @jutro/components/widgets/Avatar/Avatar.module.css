@@ -1,0 +1,75 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.avatar {
+  position: relative;
+  padding: 0;
+  color: var(--JDS-AVATAR-COLOR-TEXT-INVERSE, var(--GW-AVATAR-COLOR));
+  text-align: center;
+  border: none;
+  white-space: nowrap;
+  text-transform: uppercase;
+  overflow: hidden;
+  cursor: pointer;
+  border-radius: var(--GW-BORDER-RADIUS-FULL);
+  width: var(--JDS-AVATAR-SIZE, var(--GW-AVATAR-SIZE));
+  min-width: var(--JDS-AVATAR-SIZE, var(--GW-AVATAR-SIZE));
+  height: var(--JDS-AVATAR-SIZE, var(--GW-AVATAR-SIZE));
+  font-size: var(--GW-ICON-FONT-SIZE-3);
+  line-height: var(--JDS-ICON-SIZE-LARGE, var(--GW-ICON-LINE-HEIGHT));
+}
+.avatar.withBackground {
+  background-color: var(--JDS-AVATAR-COLOR-BACKGROUND, var(--GW-AVATAR-BACKGROUND-COLOR));
+}
+.avatar.withBackground:hover {
+  background-color: var(--JDS-AVATAR-COLOR-BACKGROUND-HOVER, var(--GW-AVATAR-BACKGROUND-COLOR-HOVER));
+}
+.avatar.withBackground:active {
+  background-color: var(--JDS-AVATAR-COLOR-BACKGROUND-ACTIVE, var(--GW-AVATAR-BACKGROUND-COLOR-ACTIVE));
+}
+.avatar:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT);
+}
+
+.border {
+  border: solid var(--GW-BORDER-WIDTH) var(--JDS-AVATAR-COLOR-BORDER, var(--GW-AVATAR-BORDER-COLOR));
+}
+
+.image {
+  padding: 0;
+}
+.image .userImage {
+  height: inherit;
+  width: inherit;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: #28333f;
+}
+
+:not(:hover, :active) > .overlay {
+  display: none;
+}
+
+:hover > .overlay {
+  opacity: 0.1;
+}
+
+:active > .overlay {
+  opacity: 0.2;
+}
+
+.notButtonAvatar {
+  display: grid;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatarIcon {
+  vertical-align: middle;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/widgets/Avatar/Avatar.module.scss%22,%22../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACIA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;;AAKA;EACE;;AAMF;EACE;;ACjCJ;EAUA;EAKE,YAPU;;;ADmCd;EACE;;;AAIF;EACE;;AAEA;EACE;EACA;;;AAIJ;EACE;EACA;EACA,kBA5De;;;AA+DjB;EACE;;;AAGF;EACE;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE%22,%22file%22:%22Avatar.module.css%22%7D */

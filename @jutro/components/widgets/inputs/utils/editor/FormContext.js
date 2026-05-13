@@ -1,0 +1,1 @@
+import React,{useContext}from"react";export const FormContext=React.createContext(void 0);export const useFormContext=()=>{const contextValue=useContext(FormContext);if(!contextValue)throw new Error("Please check that your page is wrapped in FormContainer");return contextValue};

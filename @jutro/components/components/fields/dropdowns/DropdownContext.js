@@ -1,0 +1,1 @@
+import{createContext,useContext}from"react";export const DropdownContext=createContext({isMulti:!1});export const useDropdownContext=()=>useContext(DropdownContext);"development"===process.env.NODE_ENV&&(DropdownContext.displayName="DropdownContext");

@@ -1,0 +1,101 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.accordion {
+  display: block;
+}
+.accordion .accordionFrame {
+  outline: none;
+  border: 1px solid transparent;
+  border-bottom-color: var(--GW-SEPARATOR-COLOR);
+}
+.accordion .accordionFrame:first-child:not(.isFocused) {
+  border-top-color: var(--GW-SEPARATOR-COLOR);
+}
+.accordion.disabled {
+  opacity: var(--GW-OPACITY-DISABLED);
+  cursor: not-allowed;
+}
+.accordion.disabled .cardHeading,
+.accordion.disabled .cardBody {
+  pointer-events: none;
+}
+.accordion .headerFocused {
+  border: var(--GW-ACCORDION-BORDER-FOCUS);
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT);
+}
+.accordion .headerFocused.headerError {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-ERROR-COLOR-LIGHT);
+}
+.accordion .headerError {
+  border: var(--GW-ACCORDION-BORDER-ERROR);
+}
+
+.normalFont .cardTitle {
+  font-weight: var(--GW-FONT-WEIGHT-LIGHT);
+}
+
+.header {
+  flex-grow: 1;
+}
+.header:not(:last-child) {
+  margin-right: var(--GW-SPACING-2);
+}
+
+.cardTitle {
+  display: flex;
+  align-items: center;
+  min-height: var(--GW-ACCORDION-MIN-HEIGHT);
+  outline: none;
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  border: 1px solid transparent;
+  padding-left: var(--GW-SPACING-4);
+  padding-right: var(--GW-SPACING-4);
+}
+
+.cardCollapse {
+  display: none;
+}
+
+.cardHeading {
+  appearance: none;
+  width: 100%;
+  display: block;
+  border: 0;
+  padding: 0;
+  background: none;
+  text-align: left;
+}
+.cardHeading:focus {
+  outline: none;
+}
+
+.cardBody {
+  margin: var(--GW-SPACING-6) var(--GW-SPACING-10);
+  font-size: var(--GW-FONT-SIZE-BODY);
+  line-height: var(--GW-LINE-HEIGHT-BODY);
+}
+
+.accordionToggle {
+  cursor: pointer;
+}
+
+.errorIcon {
+  color: var(--GW-COLOR-ERROR);
+  top: var(--GW-SPACING-3);
+  right: var(--GW-SPACING-3);
+  margin-right: var(--GW-SPACING-2);
+  font-size: var(--GW-ICON-FONT-SIZE-3);
+  line-height: var(--JDS-ICON-SIZE-LARGE, var(--GW-ICON-LINE-HEIGHT));
+}
+.errorIcon:not(:last-child) {
+  margin-right: var(--GW-SPACING-2);
+}
+
+.chevron:not(:last-child) {
+  margin-right: var(--GW-SPACING-2);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/internal/accordion/Accordion.module.scss%22,%22../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22,%22../../../../../node_modules/@jutro/theme/assets/sass/mixins/typography-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;;AAEA;EACE;EACA;EACA;;AAEA;EACE;;AAIJ;EACE;EACA;;AAEA;AAAA;EAEE;;AAIJ;EACE;ECdF;EAKE,YAPU;;ADoBV;EClBF;EAKE,YAPU;;ADyBZ;EACE;;;AAKF;EACE;;;AAIJ;EACE;;AAEA;EACE;;;AAIJ;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;;;AAIJ;EACE;EE1DA;EACA;;;AF8DF;EACE;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;;;AAKF;EACE%22,%22file%22:%22Accordion.module.css%22%7D */

@@ -1,0 +1,44 @@
+.loader,
+.loaderOnly {
+  position: relative;
+  display: inline-block;
+}
+
+.loader::after,
+.loaderOnly::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+
+.underLoader {
+  opacity: 0;
+  height: 0;
+  margin: 0;
+}
+
+.ellipsis {
+  animation: blink 1.4s infinite;
+}
+
+.ellipsisSecondDot {
+  animation-delay: 0.2s;
+}
+
+.ellipsisThirdDot {
+  animation-delay: 0.4s;
+}
+
+@keyframes blink {
+  0% {
+    opacity: 0.2;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.2;
+  }
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../src/AsyncAction/AsyncAction.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;EAEE;EACA;;;AAGF;AAAA;EAEE;EACA;EACA;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;;;AAGF;EACE;;;AAGF;EACE;IACE;;EAGF;IACE;;EAGF;IACE%22,%22file%22:%22AsyncAction.module.css%22%7D */

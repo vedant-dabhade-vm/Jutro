@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({countryDropdown:{id:"jutro-components.fields.countryDropdown",defaultMessage:"Country Dropdown, selected country {country}"}});

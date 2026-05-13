@@ -1,0 +1,1 @@
+export const getTokens=oidc=>{const tokens=oidc.getTokens();return null!==tokens?{accessToken:tokens.accessToken,idToken:tokens.idToken}:null};export const getIsAuthenticated=(oidc,oidcUser)=>null!==oidc.getTokens()&&null!==oidcUser;export const getIsPending=(oidc,oidcUser,isLoginPending,isLogoutPending)=>isLoginPending||isLogoutPending||null!==oidc.getTokens()&&null===oidcUser;

@@ -1,0 +1,1 @@
+import React from"react";import{logDeprecationMessage}from"@jutro/platform";import{ThemeContext}from"../Contexts";export const renderWithTheme=renderProp=>(logDeprecationMessage("ThemeProvider: renderWithTheme",void 0,"Please use useTheme hook instead."),React.createElement(ThemeContext.Consumer,null,(theme=>renderProp(theme))));

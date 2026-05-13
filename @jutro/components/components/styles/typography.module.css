@@ -1,0 +1,11 @@
+.labelMedium {
+  font-family: var(--JDS-FONT-LABEL-MEDIUM-FONT-FAMILY-INTERNAL);
+  font-size: var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE-INTERNAL);
+  font-weight: var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT-INTERNAL);
+  line-height: var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT-INTERNAL);
+  text-decoration: var(--JDS-FONT-LABEL-MEDIUM-TEXT-DECORATION-INTERNAL);
+  text-transform: var(--JDS-FONT-LABEL-MEDIUM-TEXT-CASE-INTERNAL);
+  letter-spacing: var(--JDS-FONT-LABEL-MEDIUM-LETTER-SPACING-INTERNAL);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../src/components/styles/typography.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EACA;EACA;EACA;EACA;EACA;EACA%22,%22file%22:%22typography.module.css%22%7D */

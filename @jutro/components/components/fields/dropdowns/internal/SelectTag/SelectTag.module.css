@@ -1,0 +1,92 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.tag {
+  pointer-events: auto;
+  padding: 1px 8px;
+  gap: 2px;
+  min-height: 20px;
+  background-color: #f0f3f6;
+  font-family: var(--JDS-FONT-LABEL-SMALL-FONT-FAMILY-INTERNAL);
+  font-size: var(--JDS-FONT-LABEL-SMALL-FONT-SIZE-INTERNAL);
+  font-weight: var(--JDS-FONT-LABEL-SMALL-FONT-WEIGHT-INTERNAL);
+  line-height: var(--JDS-FONT-LABEL-SMALL-LINE-HEIGHT-INTERNAL);
+  border-radius: 4px;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+.tag:hover {
+  background-color: #e1e6ec;
+}
+.tag:focus-within {
+  box-shadow: inset var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL);
+  outline: none;
+}
+.tag:active {
+  background-color: #d1d9e2;
+}
+.tag.tagHidden {
+  display: none;
+}
+
+.tagLabel {
+  max-width: 6.75rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.tagDisabled {
+  cursor: not-allowed;
+  pointer-events: none;
+}
+.tagDisabled:hover, .tagDisabled:active {
+  box-shadow: none;
+  background-color: #f0f3f6;
+}
+.tagDisabled:focus {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.tagButton {
+  border: none;
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+}
+.tagButton:focus {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.tagButtonDisabled {
+  cursor: not-allowed;
+}
+
+.tagIcon {
+  padding: 0;
+  border: none;
+  width: 14px;
+  height: 14px;
+}
+.tagIcon, .tagIcon:hover, .tagIcon:active {
+  background-color: transparent;
+}
+.tagIcon:focus {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.comboboxInput {
+  min-width: 6.75rem;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../../../src/components/fields/dropdowns/internal/SelectTag/SelectTag.module.scss%22,%22../../../../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACYA;EACE;EACA,SANY;EAOZ,KALQ;EAMR,YAPe;EAQf,kBAfqB;EAgBrB;EACA;EACA;EACA;EACA,eAfkB;EAgBlB;EACA;EACA;EACA;;AAEA;EACE,kBA1ByB;;AA6B3B;EACE;EACA;;AAGF;EACE,kBAlC0B;;AAwC5B;EACE;;;AAIJ;EACE,WA5CoB;EA6CpB;EACA;EACA;;;AAGF;EACE;EACA;;AAEA;EAEE;EACA,kBA7DmB;;AAgErB;EACE;EC5CF;EACA;;;ADiDF;EACE;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;EC3DF;EACA;;;ADgEF;EACE;;;AAGF;EACE;EACA;EACA,OA1Fc;EA2Fd,QA3Fc;;AA6Fd;EAGE;;AAGF;EACE;EClFF;EACA;;;ADuFF;EACE,WA1GoB%22,%22file%22:%22SelectTag.module.css%22%7D */

@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({languageSelectorLabel:{id:"jutro-components.widgets.LanguageSelector.languageswitcher",defaultMessage:"Selected language"}});

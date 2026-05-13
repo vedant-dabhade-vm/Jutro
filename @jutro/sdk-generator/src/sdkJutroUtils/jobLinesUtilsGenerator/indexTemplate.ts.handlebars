@@ -1,0 +1,44 @@
+import React, { createContext, useState, useMemo, useContext, ReactNode, Dispatch, SetStateAction } from 'react';
+
+import type { JobLines } from '{{ jobLinesTypePath }}';
+
+type JobLinesContextType = {
+    jobLinesState: JobLines;
+    setJobLinesState: Dispatch<SetStateAction<JobLines>>;
+};
+
+const jobLinesContext = createContext<JobLinesContextType | null>(null);
+
+export const JobLinesProvider = ({
+    children,
+    defaultValue = {} as JobLines,
+}: {
+    children: ReactNode;
+    defaultValue?: JobLines;
+}) => {
+    const [jobLinesState, setJobLinesState] = useState<JobLines>(defaultValue);
+
+    const contextValue = useMemo(
+        () => ({
+            jobLinesState,
+            setJobLinesState,
+        }),
+        [jobLinesState, setJobLinesState]
+    );
+
+    return (
+        <jobLinesContext.Provider value={contextValue}>
+            {children}
+        </jobLinesContext.Provider>
+    );
+};
+
+export const useJobLines = () => {
+    const context = useContext(jobLinesContext);
+
+    if (!context) {
+        throw new Error('useJobLines must be used within a JobLinesProvider');
+    }
+
+    return context;
+};

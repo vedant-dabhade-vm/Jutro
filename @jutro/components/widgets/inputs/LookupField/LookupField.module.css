@@ -1,0 +1,232 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.control {
+  min-height: var(--JDS-INPUT-FIELD-HEIGHT, var(--GW-FIELD-COMPONENT-HEIGHT));
+  padding: var(--JDS-INPUT-FIELD-PADDING, 0 var(--GW-SPACING-3));
+}
+.control div {
+  flex-wrap: nowrap;
+}
+
+.placeholder {
+  font-family: var(--JDS-FONT-LABEL-MEDIUM-FONT-FAMILY);
+  font-size: var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE, var(--GW-FONT-SIZE-INPUT));
+  font-weight: var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT);
+  line-height: var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT, var(--GW-LINE-HEIGHT-INPUT));
+  text-decoration: var(--JDS-FONT-LABEL-MEDIUM-TEXT-DECORATION);
+  text-transform: var(--JDS-FONT-LABEL-MEDIUM-TEXT-CASE);
+  letter-spacing: var(--JDS-FONT-LABEL-MEDIUM-LETTER-SPACING);
+}
+
+.labelDisabled {
+  opacity: var(--JDS-OPACITY-DISABLED);
+}
+
+.labelContainer {
+  margin-bottom: var(--JDS-LABEL-GAP-TOP, var(--GW-SPACING-2));
+}
+
+.labelLeftContainer {
+  margin-right: var(--JDS-LABEL-GAP-SIDE-LARGE, var(--GW-SPACING-3));
+}
+
+.errorValidationIcon {
+  color: var(--JDS-COLOR-ICON-ERROR, var(--GW-COLOR-ERROR));
+  font-size: var(--JDS-VALIDATION-ICON-SIZE, var(--GW-ICON-FONT-SIZE-3));
+  margin: var(--JDS-LOOKUP-FIELD-VALIDATION-ICON-CONTAINER-PADDING, var(--GW-SPACING-2) var(--GW-SPACING-2) 0 0);
+}
+
+.errorMessage {
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT, var(--GW-COLOR-ERROR));
+  font-family: var(--JDS-FONT-LABEL-MEDIUM-FONT-FAMILY);
+  font-size: var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE, var(--GW-FONT-SIZE-BODY));
+  line-height: var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT, var(--GW-LINE-HEIGHT-BODY));
+  text-decoration: var(--JDS-FONT-LABEL-MEDIUM-TEXT-DECORATION);
+  text-transform: var(--JDS-FONT-LABEL-MEDIUM-TEXT-CASE);
+  letter-spacing: var(--JDS-FONT-LABEL-MEDIUM-LETTER-SPACING);
+  margin: var(--JDS-LOOKUP-FIELD-VALIDATION-MESSAGE-CONTAINER-PADDING, var(--GW-SPACING-1) 0 0 0);
+}
+
+.errorMessageOldValidation {
+  font-weight: var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT, var(--GW-FONT-WEIGHT-LIGHT));
+}
+
+.errorMessageNewValidation {
+  font-weight: var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT, var(--GW-FONT-WEIGHT-REGULAR));
+}
+
+.errorMessageContainer {
+  margin-top: var(--JDS-VALIDATION-GAP-BOTTOM, 0);
+}
+
+.requiredSymbol span[class*=requiredSymbol] {
+  font-weight: var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT, var(--GW-FONT-WEIGHT-BOLD));
+  margin-right: var(--JDS-LABEL-GAP-INNER, var(--GW-SPACING-1));
+}
+
+svg.selectIcon {
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT, var(--GW-FIELD-COMPONENT-COLOR));
+  font-size: var(--GW-ICON-FONT-SIZE-3);
+  line-height: var(--JDS-ICON-SIZE-LARGE, var(--GW-ICON-LINE-HEIGHT));
+}
+
+.cancel {
+  pointer-events: initial;
+  display: inline-flex;
+  width: var(--JDS-LOOKUP-FIELD-CANCEL-BUTTON-SIZE, 1em);
+  height: var(--JDS-LOOKUP-FIELD-CANCEL-BUTTON-SIZE, 1em);
+  border-radius: var(--JDS-LOOKUP-FIELD-CANCEL-BUTTON-BORDER-RADIUS, var(--GW-SPACING-5));
+  padding: 0;
+  font-size: var(--GW-ICON-FONT-SIZE-3);
+  line-height: var(--JDS-ICON-SIZE-LARGE, var(--GW-ICON-LINE-HEIGHT));
+}
+
+.cancelIcon.cancelIcon.cancelIcon {
+  color: var(--JDS-COLOR-ICON-REGULAR, var(--GW-CLICKABLE-ELEMENT-COLOR));
+}
+
+.item {
+  min-width: 0;
+}
+
+.option,
+.value {
+  align-items: center;
+}
+.option .title,
+.option .subtitle,
+.value .title,
+.value .subtitle {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.icon {
+  min-width: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-ICON-SIZE, var(--GW-LOOKUP-FIELD-ICON-BACKGROUND-SIZE));
+  height: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-ICON-SIZE, var(--GW-LOOKUP-FIELD-ICON-BACKGROUND-SIZE));
+  font-size: var(--GW-ICON-FONT-SIZE-1);
+  line-height: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-ICON-SIZE, var(--GW-LOOKUP-FIELD-ICON-BACKGROUND-SIZE));
+  text-align: center;
+  border-radius: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-ICON-BORDER-RADIUS, 50%);
+  background-color: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-ICON-COLOR-BACKGROUND, var(--GW-LOOKUP-FIELD-ICON-COLOR));
+  color: var(--JDS-INPUT-FIELD-COLOR-BACKGROUND, var(--GW-FIELD-COMPONENT-BACKGROUND-COLOR));
+}
+
+.optionDisabled {
+  opacity: var(--JDS-OPACITY-DISABLED, var(--GW-OPACITY-DISABLED));
+}
+
+.option {
+  display: flex;
+  padding: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-PADDING, var(--GW-SPACING-2) var(--GW-SPACING-5));
+  color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-TEXT, var(--GW-DROPDOWN-OPTION-COLOR));
+  cursor: pointer;
+}
+.option .title {
+  font-weight: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-FONT-TITLE-FONT-WEIGHT, var(--GW-FONT-WEIGHT-REGULAR));
+  font-size: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-FONT-TITLE-FONT-SIZE, var(--GW-FONT-SIZE-INPUT));
+  line-height: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-FONT-TITLE-LINE-HEIGHT, var(--GW-LINE-HEIGHT-INPUT));
+  font-family: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-FONT-TITLE-FONT-FAMILY);
+  letter-spacing: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-FONT-TITLE-LETTER-SPACING);
+  text-transform: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-FONT-TITLE-TEXT-CASE);
+  text-decoration: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-FONT-TITLE-TEXT-DECORATION);
+}
+.option .subtitle {
+  font-weight: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-FONT-SUBTITLE-FONT-WEIGHT, var(--GW-FONT-WEIGHT-REGULAR));
+  font-size: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-FONT-SUBTITLE-FONT-SIZE, var(--GW-FONT-SIZE-INPUT));
+  line-height: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-FONT-SUBTITLE-LINE-HEIGHT, var(--GW-LINE-HEIGHT-INPUT));
+  font-family: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-FONT-SUBTITLE-FONT-FAMILY);
+  letter-spacing: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-FONT-SUBTITLE-LETTER-SPACING);
+  text-transform: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-FONT-SUBTITLE-TEXT-CASE);
+  text-decoration: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-FONT-SUBTITLE-TEXT-DECORATION);
+}
+.option.focused {
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-HOVER, var(--GW-DROPDOWN-OPTION-BACKGROUND-COLOR-HOVER));
+}
+.option:active {
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-ACTIVE, var(--GW-DROPDOWN-OPTION-BACKGROUND-COLOR-ACTIVE));
+}
+.option.selected {
+  color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-TEXT-SELECTED, var(--GW-DROPDOWN-OPTION-SELECTED-COLOR));
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-SELECTED, var(--GW-DROPDOWN-OPTION-SELECTED-BACKGROUND-COLOR));
+}
+.option.selected .icon {
+  box-shadow: 0 0 0 1px var(--JDS-DROPDOWN-LIST-ITEM-COLOR-TEXT-SELECTED, var(--GW-DROPDOWN-OPTION-SELECTED-COLOR));
+}
+.option.selected.focused {
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-SELECTED-HOVER, var(--GW-DROPDOWN-OPTION-SELECTED-BACKGROUND-COLOR-HOVER));
+}
+.option.selected:active {
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-SELECTED-ACTIVE, var(--GW-DROPDOWN-OPTION-SELECTED-BACKGROUND-COLOR-ACTIVE));
+}
+.option .icon {
+  margin: var(--JDS-LOOKUP-FIELD-DROPDOWN-LIST-ITEM-ICON-PADDING, 0 var(--GW-SPACING-3) 0 0);
+}
+
+.value {
+  display: flex;
+  min-width: 0;
+  grid-area: 1/1/2/3;
+}
+.value .icon {
+  border-radius: var(--JDS-LOOKUP-FIELD-VALUE-ICON-BORDER-RADIUS, var(--GW-BORDER-RADIUS-FULL));
+  overflow: hidden;
+  margin: var(--JDS-LOOKUP-FIELD-VALUE-ICON-PADDING, 0 var(--GW-SPACING-2) 0 0);
+}
+.value .title {
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT, var(--GW-FIELD-COMPONENT-COLOR));
+  margin: var(--JDS-LOOKUP-FIELD-VALUE-TITLE-PADDING, 0 0 0 var(--GW-SPACING-2));
+  font-weight: var(--JDS-FONT-LABEL-MEDIUM-STRONG-FONT-WEIGHT, var(--GW-FONT-WEIGHT-REGULAR));
+  font-size: var(--JDS-FONT-LABEL-MEDIUM-STRONG-FONT-SIZE, var(--GW-FONT-SIZE-INPUT));
+  line-height: var(--JDS-FONT-LABEL-MEDIUM-STRONG-LINE-HEIGHT, var(--GW-LINE-HEIGHT-INPUT));
+  font-family: var(--JDS-FONT-LABEL-MEDIUM-STRONG-FONT-FAMILY);
+  letter-spacing: var(--JDS-FONT-LABEL-MEDIUM-STRONG-LETTER-SPACING);
+  text-transform: var(--JDS-FONT-LABEL-MEDIUM-STRONG-TEXT-CASE);
+  text-decoration: var(--JDS-FONT-LABEL-MEDIUM-STRONG-TEXT-DECORATION);
+}
+
+.addLink {
+  background-color: transparent;
+  border: 0;
+  width: 100%;
+  padding: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-PADDING, var(--GW-SPACING-2) var(--GW-SPACING-5));
+  display: flex;
+  align-items: center;
+  color: var(--JDS-LABEL-COLOR-TEXT-SECONDARY, var(--GW-FIELD-COMPONENT-COLOR-SECONDARY));
+  font-weight: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-FONT-TEXT-FONT-WEIGHT);
+  font-size: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-FONT-TEXT-FONT-SIZE, var(--GW-FONT-SIZE-INPUT));
+  line-height: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-FONT-TEXT-LINE-HEIGHT, var(--GW-LINE-HEIGHT-INPUT));
+  font-family: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-FONT-TEXT-FONT-FAMILY);
+  letter-spacing: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-FONT-TEXT-LETTER-SPACING);
+  text-transform: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-FONT-TEXT-TEXT-CASE);
+  text-decoration: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-FONT-TEXT-TEXT-DECORATION);
+}
+.addLink > * {
+  margin-right: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-GAP, var(--GW-SPACING-3));
+  font-weight: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-FONT-TEXT-FONT-WEIGHT);
+  font-size: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-FONT-TEXT-FONT-SIZE, var(--GW-FONT-SIZE-INPUT));
+  line-height: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-FONT-TEXT-LINE-HEIGHT, var(--GW-LINE-HEIGHT-INPUT));
+  font-family: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-FONT-TEXT-FONT-FAMILY);
+  letter-spacing: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-FONT-TEXT-LETTER-SPACING);
+  text-transform: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-FONT-TEXT-TEXT-CASE);
+  text-decoration: var(--JDS-LOOKUP-FIELD-DROPDOWN-ADD-ITEM-BUTTON-FONT-TEXT-TEXT-DECORATION);
+}
+.addLink:active {
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-ACTIVE, var(--GW-DROPDOWN-OPTION-BACKGROUND-COLOR-ACTIVE));
+}
+
+.recentBar {
+  background-color: var(--JDS-LOOKUP-FIELD-RECENT-BAR-COLOR-BACKGROUND, var(--GW-LOOKUP-FIELD-RECENT-BAR-BACKGROUND-COLOR));
+  padding: var(--JDS-LOOKUP-FIELD-RECENT-BAR-PADDING, 0.25rem var(--GW-SPACING-4) 0.25rem);
+  font-weight: var(--JDS-LOOKUP-FIELD-RECENT-BAR-FONT-TEXT-FONT-WEIGHT);
+  font-size: var(--JDS-LOOKUP-FIELD-RECENT-BAR-FONT-TEXT-FONT-SIZE, var(--GW-FONT-SIZE-SUBTEXT));
+  line-height: var(--JDS-LOOKUP-FIELD-RECENT-BAR-FONT-TEXT-LINE-HEIGHT, var(--GW-LINE-HEIGHT-SUBTEXT));
+  font-family: var(--JDS-LOOKUP-FIELD-RECENT-BAR-FONT-TEXT-FONT-FAMILY);
+  letter-spacing: var(--JDS-LOOKUP-FIELD-RECENT-BAR-FONT-TEXT-LETTER-SPACING);
+  text-transform: var(--JDS-LOOKUP-FIELD-RECENT-BAR-FONT-TEXT-TEXT-CASE);
+  text-decoration: var(--JDS-LOOKUP-FIELD-RECENT-BAR-FONT-TEXT-TEXT-DECORATION);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/widgets/inputs/LookupField/LookupField.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;EACA;;AAEA;EACE;;;AAIJ;EACE;EACA;EACA;EACA;EAIA;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;;;AAMF;EACE;EACA;EACA;EACA;EAIA;EACA;EACA;EACA;;;AAMF;EACE;;;AAMF;EACE;;;AAMF;EACE;;;AAIA;EACE;EAIA;;;AAIJ;EACE;EAIA;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;EAIA;EACA;EACA;;;AAIF;EACE;;;AAGF;EACE;;;AAGF;AAAA;EAEE;;AAEA;AAAA;AAAA;AAAA;EAEE;EACA;EACA;;;AAIJ;EACE;EAIA;EAIA;EACA;EAIA;EACA;EAIA;EAIA;;;AAMF;EACE;;;AAGF;EACE;EACA;EAIA;EAIA;;AAEA;EACE;EAIA;EAIA;EAIA;EAGA;EAGA;EAGA;;AAKF;EACE;EAIA;EAIA;EAIA;EAGA;EAGA;EAGA;;AAKF;EACE;;AAMF;EACE;;AAMF;EACE;EAIA;;AAKA;EACE;;AAOF;EACE;;AAMF;EACE;;AAOJ;EACE;;;AAOJ;EACE;EACA;EAGA;;AAEA;EACE;EAIA;EACA;;AAMF;EACE;EAIA;EAIA;EAIA;EAIA;EAIA;EACA;EACA;EACA;;;AAIJ;EACE;EACA;EACA;EACA;EAIA;EACA;EACA;EAIA;EAGA;EAIA;EAIA;EAGA;EAGA;EAGA;;AAIA;EACE;EAIA;EAGA;EAIA;EAIA;EAGA;EAGA;EAGA;;AAKF;EACE;;;AAOJ;EACE;EAIA;EAKA;EACA;EAIA;EAIA;EACA;EACA;EACA%22,%22file%22:%22LookupField.module.css%22%7D */

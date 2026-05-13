@@ -1,0 +1,1 @@
+import{deprecateComponent}from"@jutro/platform";import{StepperFieldInternal}from"./StepperFieldInternal";export const StepperField=deprecateComponent(StepperFieldInternal,{deprecated:"StepperField",alternative:"Stepper from @jutro/components/new"});

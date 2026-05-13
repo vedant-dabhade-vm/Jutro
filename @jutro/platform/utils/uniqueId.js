@@ -1,0 +1,1 @@
+let uniqueIdForComponents=0;export const generateComponentId=id=>"".concat(id,"_").concat((()=>{const currentId=uniqueIdForComponents;return uniqueIdForComponents+=1,currentId})());

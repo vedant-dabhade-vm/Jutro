@@ -1,0 +1,1 @@
+import React,{useContext}from"react";const AccordionContext=React.createContext({hideDivider:!1,chevronPosition:"left",cardHeadingLevel:3});export const AccordionProvider=AccordionContext.Provider;export const useAccordion=()=>useContext(AccordionContext);"development"===process.env.NODE_ENV&&(AccordionContext.displayName="AccordionContext");

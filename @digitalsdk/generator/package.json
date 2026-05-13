@@ -1,0 +1,35 @@
+{
+  "name": "@digitalsdk/generator",
+  "version": "10.10.10",
+  "description": "The Digital SDK generator",
+  "author": "Guidewire",
+  "license": "Guidewire Proprietary",
+  "main": "src/index",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/api/npm/digitalsdk-npm-dev-local"
+  },
+  "dependencies": {
+    "@babel/runtime-corejs3": "7.26.10",
+    "@digitalsdk/internal": "10.10.10",
+    "@prettier/sync": "0.3.0",
+    "ajv": "8.12.0",
+    "ajv-formats": "3.0.1",
+    "axios": "0.30.2",
+    "chalk": "4.1.2",
+    "core-js": "3.39.0",
+    "fs-extra": "10.1.0",
+    "handlebars": "4.7.8",
+    "lodash": "4.17.21",
+    "openapi-types": "1.3.5",
+    "prettier": "3.3.2",
+    "prettier-plugin-organize-imports": "4.1.0",
+    "terser": "5.16.2",
+    "tslib": "2.8.1"
+  },
+  "engines": {
+    "node": ">=8.0.0"
+  },
+  "files": [
+    "*"
+  ]
+}

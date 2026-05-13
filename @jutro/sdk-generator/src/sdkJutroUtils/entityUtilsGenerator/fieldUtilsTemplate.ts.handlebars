@@ -1,0 +1,87 @@
+import { Dispatch, SetStateAction, useMemo } from 'react';
+import type { DynamicSchemaError, JSONSchemaWithFields, JSONSchemaField } from '@digitalsdk/internal';
+import { getFieldErrors, isDisabled, getLabel, isReadOnly, isRequired, getTitle, getMaxLength, getMinLength } from '@jutro/sdk-internal';
+
+import type { {{ entityName }} } from '{{ entitySdkPath }}';
+
+export type FieldUtilsType = {
+    {{#each entityFields}}
+    {{ this }}: {
+        state?: {{ ../entityName }}['{{ this }}'];
+        setState: Dispatch<SetStateAction<{{ ../entityName }}['{{ this }}']>>;
+        errors: DynamicSchemaError[];
+        fieldSchema: JSONSchemaField;
+        disabled: boolean;
+        label: string | undefined;
+        readOnly: boolean;
+        required: boolean;
+        title: string | undefined;
+        maxLength: number | undefined;
+        minLength: number | undefined;
+    };
+    {{/each}}
+}
+
+export const useFields = ({
+    state,
+    setState,
+    entityErrors,
+    entitySchema,
+}: {
+    state: {{ entityName }};
+    setState: Dispatch<SetStateAction<{{ entityName }}>>;
+    entityErrors: DynamicSchemaError[];
+    entitySchema: JSONSchemaWithFields
+}): FieldUtilsType => {
+    {{#each entityFields}}
+    const {{ this }}FieldSchema = entitySchema?.properties?.{{ this }};
+    const {{ this }}FieldState = useMemo(() => state.{{ this }}, [state.{{ this }}]);
+    const {{ this }}FieldSetState = useMemo(() => createFieldSetter('{{ this }}', setState), [setState]);
+    const {{ this }}FieldErrors = useMemo(() => getFieldErrors('{{ this }}', entityErrors), [entityErrors]);
+    const {{ this }}FieldDisabled = useMemo(() => isDisabled(entitySchema, '{{ this }}'), [entitySchema]);
+    const {{ this }}FieldLabel = useMemo(() => getLabel({{ this }}FieldSchema), [{{ this }}FieldSchema]);
+    const {{ this }}FieldReadOnly = useMemo(() => isReadOnly({{ this }}FieldSchema), [{{ this }}FieldSchema]);
+    const {{ this }}FieldRequired = useMemo(() => isRequired(entitySchema, '{{ this }}'), [entitySchema]);
+    const {{ this }}FieldTitle = useMemo(() => getTitle({{ this }}FieldSchema), [{{ this }}FieldSchema]);
+    const {{ this }}FieldMaxLength = useMemo(() => getMaxLength({{ this }}FieldSchema), [{{ this }}FieldSchema]);
+    const {{ this }}FieldMinLength = useMemo(() => getMinLength({{ this }}FieldSchema), [{{ this }}FieldSchema]);
+    const {{ this }}Field = useMemo(() => ({
+        state: {{ this }}FieldState,
+        setState: {{ this }}FieldSetState,
+        errors: {{ this }}FieldErrors,
+        fieldSchema: {{ this }}FieldSchema,
+        disabled: {{ this }}FieldDisabled,
+        label: {{ this }}FieldLabel,
+        readOnly: {{ this }}FieldReadOnly,
+        required: {{ this }}FieldRequired,
+        title: {{ this }}FieldTitle,
+        maxLength: {{ this }}FieldMaxLength,
+        minLength: {{ this }}FieldMinLength  
+    }),[{{ this }}FieldState, {{ this }}FieldSetState, {{ this }}FieldErrors, {{ this }}FieldSchema, {{ this }}FieldDisabled, {{ this }}FieldLabel, {{ this }}FieldReadOnly, {{ this }}FieldRequired, {{ this }}FieldTitle, {{ this }}FieldMaxLength, {{ this }}FieldMinLength]);
+
+    {{/each}}
+    const fields = useMemo(() => ({
+        {{#each entityFields}}
+        {{ this }}: {{ this }}Field,
+        {{/each}}
+    }),[{{#each entityFields}}{{ this }}Field{{#unless @last}}, {{/unless}}{{/each}}]);
+
+    return fields;
+};
+
+const createFieldSetter = <T extends keyof {{ entityName }}>(
+    fieldName: T,
+    setEntityState: Dispatch<SetStateAction<{{ entityName }}>>
+): Dispatch<SetStateAction<{{ entityName }}[T]>> => {
+    return (setFieldStateParam: SetStateAction<{{ entityName }}[T]>) => {
+        setEntityState(prevState => {
+            const value = typeof setFieldStateParam === 'function'
+                ? setFieldStateParam(prevState[fieldName])
+                : setFieldStateParam;
+            return {
+                ...prevState,
+                [fieldName]: value,
+            };
+        });
+    };
+};

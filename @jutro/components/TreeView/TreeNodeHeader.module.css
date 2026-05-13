@@ -1,0 +1,25 @@
+.header {
+  padding: var(--GW-SPACING-3) var(--GW-SPACING-2);
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+.header > :first-child:not(.labelWrapper) {
+  flex: 0 0 auto;
+}
+
+.labelWrapper {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.iconMargin {
+  margin-left: var(--GW-SPACING-2);
+}
+
+.highlight {
+  background-color: var(--GW-TREE-VIEW-HIGHLIGHT-BACKGROUND-COLOR);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../src/TreeView/TreeNodeHeader.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EACA;EACA;EACA;;AAEA;EACE;;;AAIJ;EACE;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE%22,%22file%22:%22TreeNodeHeader.module.css%22%7D */

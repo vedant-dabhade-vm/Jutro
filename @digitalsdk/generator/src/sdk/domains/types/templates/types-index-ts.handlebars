@@ -1,0 +1,13 @@
+{{#each generatedTypeFiles}}
+export type { {{this}} } from './{{this}}';
+{{/each}}
+{{~#if (eq domainName "Composite")}}
+export type { CompositeSubRequestWithBodyType } from './CompositeRequestWithTypedSubRequests';
+{{~/if}}
+{{~#if optionTypes}}
+export type {
+    {{#each optionTypes}}
+    {{this}},
+    {{/each}}
+} from './{{domainName}}QueryTypes';
+{{~/if}}

@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({startOfRange:{id:"jutro-components.widgets.inputs.Slider.StartOfRange",defaultMessage:"Start of Range"},endOfRange:{id:"jutro-components.widgets.inputs.Slider.EndOfRange",defaultMessage:"End of Range"}});

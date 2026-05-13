@@ -1,0 +1,36 @@
+
+import type {
+{{#each uniqueImports}}
+    {{this}},
+{{/each}}
+    BatchSubRequest,
+    BatchRequest,
+} from '.';
+
+type BatchSubRequestWithoutBody = Omit<
+    BatchSubRequest,
+    'body'
+> & {
+    disableRequestWrapper?: boolean | undefined;
+};
+
+{{#each report.importedTypes}}
+type {{upper_first ../domainName}}{{upper_first this.functionName}}BatchSubRequestWithBodyType = BatchSubRequestWithoutBody & {
+    funct: "{{this.functionName}}";
+    {{#if this.argumentType}}
+    body: {{this.argumentType}};
+    {{/if}}
+}    
+{{/each}}
+
+type BatchSubRequestWithBodyType =
+{{#each report.importedTypes}}
+| {{upper_first ../domainName}}{{upper_first this.functionName}}BatchSubRequestWithBodyType
+{{/each}}
+
+export type BatchRequestWith{{upper_first report.domainName}}TypedSubRequests = Omit<
+    BatchRequest,
+    'requests'
+> & {
+    requests: BatchSubRequestWithBodyType[];
+};

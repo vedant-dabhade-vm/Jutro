@@ -1,0 +1,121 @@
+ul.options {
+  width: 100%;
+  list-style-type: none;
+  background: var(--JDS-DROPDOWN-CARD-COLOR-BACKGROUND-INTERNAL);
+  padding: 0;
+  margin: 0;
+  box-shadow: var(--JDS-DROPDOWN-CARD-SHADOW-INTERNAL);
+  border-radius: var(--JDS-DROPDOWN-CARD-BORDER-RADIUS-INTERNAL);
+  outline: 0;
+  overflow: hidden auto;
+  max-height: var(--JDS-DROPDOWN-MAX-HEIGHT-INTERNAL);
+  max-width: 100vw;
+}
+ul.options:focus .optionHover {
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-HOVER-INTERNAL);
+}
+
+.option {
+  height: var(--JDS-DROPDOWN-LIST-ITEM-HEIGHT-INTERNAL);
+  padding: var(--JDS-DROPDOWN-LIST-ITEM-PADDING-INTERNAL);
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-INTERNAL);
+  color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-TEXT-INTERNAL);
+  display: flex;
+  align-items: center;
+  outline: 0;
+  gap: var(--JDS-DROPDOWN-LIST-ITEM-GAP-INTERNAL);
+  cursor: pointer;
+  flex-grow: 1;
+}
+
+.optionHover {
+  outline: 2px solid var(--JDS-COLOR-BORDER-FOCUS-INTERNAL);
+  outline-offset: -2px;
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-HOVER-INTERNAL);
+}
+.optionHover:active {
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-ACTIVE-INTERNAL);
+}
+
+.optionDisabled {
+  opacity: var(--JDS-OPACITY-DISABLED, 0.4);
+  cursor: not-allowed;
+}
+
+.optionSelected {
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-SELECTED-INTERNAL);
+  color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-TEXT-SELECTED-INTERNAL);
+}
+.optionSelected .symbol {
+  color: var(--JDS-DROPDOWN-LIST-ITEM-SYMBOL-COLOR-SELECTED, var(--JDS-COLOR-TEXT-INVERSE-INTERNAL));
+}
+
+.optionHoverSelected {
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-SELECTED-HOVER-INTERNAL);
+}
+.optionHoverSelected:active {
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-SELECTED-ACTIVE-INTERNAL);
+}
+
+.optionPlaceholder {
+  color: var(--JDS-DROPDOWN-LIST-ITEM-PLACEHOLDER-COLOR-TEXT-INTERNAL);
+}
+
+.optionText {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  font-family: var(--JDS-DROPDOWN-LIST-ITEM-FONT-FAMILY, var(--JDS-FONT-LABEL-MEDIUM-FONT-FAMILY-INTERNAL));
+  font-size: var(--JDS-DROPDOWN-LIST-ITEM-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE-INTERNAL));
+  font-weight: var(--JDS-DROPDOWN-LIST-ITEM-FONT-WEIGHT, var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT-INTERNAL));
+  line-height: var(--JDS-DROPDOWN-LIST-ITEM-LINE-HEIGHT, var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT-INTERNAL));
+  text-decoration: var(--JDS-DROPDOWN-LIST-ITEM-TEXT-DECORATION, var(--JDS-FONT-LABEL-MEDIUM-TEXT-DECORATION-INTERNAL));
+  text-transform: var(--JDS-DROPDOWN-LIST-ITEM-TEXT-CASE, var(--JDS-FONT-LABEL-MEDIUM-TEXT-CASE-INTERNAL));
+  letter-spacing: var(--JDS-DROPDOWN-LIST-ITEM-LETTER-SPACING, var(--JDS-FONT-LABEL-MEDIUM-LETTER-SPACING-INTERNAL));
+}
+
+.truncated {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.symbol {
+  font-family: var(--JDS-DROPDOWN-LIST-ITEM-FONT-FAMILY, var(--JDS-FONT-LABEL-SMALL-FONT-FAMILY-INTERNAL));
+  font-size: var(--JDS-DROPDOWN-LIST-ITEM-FONT-SIZE, var(--JDS-FONT-LABEL-SMALL-FONT-SIZE-INTERNAL));
+  font-weight: var(--JDS-DROPDOWN-LIST-ITEM-FONT-WEIGHT, var(--JDS-FONT-LABEL-SMALL-FONT-WEIGHT-INTERNAL));
+  line-height: var(--JDS-DROPDOWN-LIST-ITEM-LINE-HEIGHT, var(--JDS-FONT-LABEL-SMALL-LINE-HEIGHT-INTERNAL));
+  color: var(--JDS-DROPDOWN-LIST-ITEM-SYMBOL-COLOR, var(--JDS-COLOR-TEXT-SUBTLE-INTERNAL));
+  overflow: visible;
+}
+
+.right {
+  margin-left: auto;
+}
+
+.left {
+  margin-right: auto;
+}
+
+.enterFromAnimation {
+  opacity: 0;
+}
+
+.enterToAnimation {
+  opacity: 1;
+}
+
+.enterAnimation {
+  transition: opacity var(--JDS-DURATION-MODERATE-INTERNAL);
+}
+
+.icon {
+  transition: transform var(--JDS-DURATION-MODERATE-INTERNAL);
+  transform: rotate(0deg);
+}
+
+.iconOpen {
+  transform: rotate(180deg);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../src/components/fields/internal/dropdowns/DropdownGeneric.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAYA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAOE;EACE;;;AAON;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;;AAIA;EACE;;;AAMJ;EACE;EACA;;;AAGF;EACE;EAGA;;AAEA;EACE;;;AAOJ;EACE;;AAIA;EACE;;;AAMJ;EACE;;;AAGF;EACE;EACA;EACA;EACA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;;;AAMF;EACE;EACA;EACA;;;AAGF;EACE;EAIA;EAIA;EAIA;EAIA;EAIA;;;AAGF;EACE;;;AAGF;EACE;;;AAGF;EACE;;;AAGF;EACE;;;AAGF;EACE;;;AAGF;EACE;EACA;;;AAGF;EACE%22,%22file%22:%22DropdownGeneric.module.css%22%7D */

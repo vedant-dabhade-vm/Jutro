@@ -1,0 +1,1 @@
+import{useRef}from"react";import isEqual from"lodash/isEqual";export const useDeepMemoize=value=>{const prevValueRef=useRef(value);return isEqual(prevValueRef.current,value)||(prevValueRef.current=value),prevValueRef.current};

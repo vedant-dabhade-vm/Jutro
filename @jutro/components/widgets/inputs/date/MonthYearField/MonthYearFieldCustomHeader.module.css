@@ -1,0 +1,21 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.currentYear {
+  background-color: var(--GW-MONTH-YEAR-FIELD-CURRENT-YEAR-BACKGROUND-COLOR);
+  border-radius: var(--GW-BORDER-RADIUS);
+  padding: var(--GW-SPACING-2) var(--GW-SPACING-10);
+  cursor: pointer;
+}
+.currentYear:active {
+  background-color: var(--GW-MONTH-YEAR-FIELD-CURRENT-YEAR-BACKGROUND-COLOR-ACTIVE);
+}
+.currentYear:hover {
+  background-color: var(--GW-MONTH-YEAR-FIELD-CURRENT-YEAR-BACKGROUND-COLOR-HOVER);
+}
+.currentYear:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../../src/widgets/inputs/date/MonthYearField/MonthYearFieldCustomHeader.module.scss%22,%22../../../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;EACA;EACA;EACA;;AAEA;EACE;;AAKF;EACE;;AAKF;ECRA;EAKE,YAPU%22,%22file%22:%22MonthYearFieldCustomHeader.module.css%22%7D */

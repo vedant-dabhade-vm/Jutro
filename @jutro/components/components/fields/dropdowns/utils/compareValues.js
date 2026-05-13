@@ -1,0 +1,1 @@
+export const compareValues=(first,second)=>null!==first&&null!==second&&first.id===second.id;

@@ -1,0 +1,694 @@
+{
+    "simpleDatatypeComponentMap": {
+        "boolean": "ToggleField",
+        "checkbox": "CheckboxField",
+        "currency": "CurrencyField",
+        "number": "InputNumberField",
+        "integer": "InputNumberField",
+        "radio": "RadioButtonField",
+        "select": "DropdownSelectField",
+        "string": "InputField",
+        "tel": "PhoneNumberField",
+        "text": "InputField",
+        "textarea": "TextAreaField",
+        "typelist": "DropdownSelectField",
+        "date": "DateField",
+        "year": "YearField",
+        "yesno": "ToggleField"
+    },
+    "simpleNamedComponentMap": {
+        "Accordion": {
+            "component": "Accordion",
+            "metadataType": "container"
+        },
+        "AccordionCard": {
+            "component": "AccordionCard",
+            "metadataType": "container"
+        },
+        "Address": {
+            "component": "Address",
+            "metadataType": null
+        },
+        "AsyncLink": {
+            "component": "AsyncLink",
+            "metadataType": "action"
+        },
+        "AsyncButtonLink": {
+            "component": "AsyncButtonLink",
+            "metadataType": "action"
+        },
+        "Avatar": {
+            "component": "Avatar",
+            "metadataType": "action"
+        },
+        "Badge": {
+            "component": "Badge",
+            "metadataType": "element"
+        },
+        "Breadcrumb": {
+            "component": "Breadcrumb",
+            "metadataType": "action"
+        },
+        "Button": {
+            "component": "Button",
+            "metadataType": "action"
+        },
+        "ButtonLink": {
+            "component": "ButtonLink",
+            "metadataType": "action"
+        },
+        "IconButton": {
+            "component": "IconButton",
+            "metadataType": "action"
+        },
+        "Toggle": {
+            "component": "ToggleField",
+            "metadataType": "field"
+        },
+        "Card": {
+            "component": "Card",
+            "metadataType": "container"
+        },
+        "ClickableCard": {
+            "component": "ClickableCard",
+            "metadataType": "container"
+        },
+        "Checkbox": {
+            "component": "CheckboxField",
+            "metadataType": "field"
+        },
+        "CheckboxGroup": {
+            "component": "CheckboxGroupField",
+            "metadataType": "field"
+        },
+        "Chevron": {
+            "component": "Chevron",
+            "metadataType": "element"
+        },
+        "ColumnsLayout": {
+            "component": "ColumnsLayout",
+            "metadataType": "layout"
+        },
+        "SingleColumnLayout": {
+            "component": "SingleColumnLayout",
+            "metadataType": "layout"
+        },
+        "OneToOneColumnLayout": {
+            "component": "OneToOneColumnLayout",
+            "metadataType": "layout"
+        },
+        "TwoToOneColumnLayout": {
+            "component": "TwoToOneColumnLayout",
+            "metadataType": "layout"
+        },
+        "Currency": {
+            "component": "CurrencyField",
+            "metadataType": "field"
+        },
+        "CurrencyValue": {
+            "component": "CurrencyValue",
+            "metadataType": "element"
+        },
+        "DateValue": {
+            "component": "DateValue",
+            "metadataType": "element"
+        },
+        "DropdownMenu": {
+            "component": "DropdownMenu",
+            "metadataType": "container"
+        },
+        "DropdownMenuAvatar": {
+            "component": "DropdownMenuAvatar",
+            "metadataType": "container"
+        },
+        "DropdownMenuButton": {
+            "component": "DropdownMenuButton",
+            "metadataType": "action"
+        },
+        "DropdownMenuHeader": {
+            "component": "DropdownMenuHeader",
+            "metadataType": "container"
+        },
+        "DropdownMenuLink": {
+            "component": "DropdownMenuLink",
+            "metadataType": "action"
+        },
+        "DropdownMenuSeparator": {
+            "component": "DropdownMenuSeparator",
+            "metadataType": "element"
+        },
+        "ErrorBoundary": {
+            "component": "ErrorBoundary",
+            "metadataType": "container"
+        },
+        "FieldIcon": {
+            "component": "FieldIcon",
+            "metadataType": "element"
+        },
+        "FieldValue": {
+            "component": "FieldValue",
+            "metadataType": "element"
+        },
+        "Flex": {
+            "component": "Flex",
+            "metadataType": "layout"
+        },
+        "FlexItem": {
+            "component": "FlexItem",
+            "metadataType": "layout"
+        },
+        "FormattedCurrency": {
+            "component": "FormattedCurrency",
+            "metadataType": "element"
+        },
+        "FormattedDate": {
+            "component": "FormattedDate",
+            "metadataType": "element"
+        },
+        "FormattedDateRange": {
+            "component": "FormattedDateRange",
+            "metadataType": "element"
+        },
+        "FormattedNumber": {
+            "component": "FormattedNumber",
+            "metadataType": "element"
+        },
+        "FormattedPhoneNumber": {
+            "component": "FormattedPhoneNumber",
+            "metadataType": "element"
+        },
+        "Fragment": {
+            "component": "Symbol",
+            "metadataType": null
+        },
+        "Grid": {
+            "component": "Grid",
+            "metadataType": "layout"
+        },
+        "GridItem": {
+            "component": "GridItem",
+            "metadataType": "layout"
+        },
+        "GridLayout": {
+            "component": "GridLayout",
+            "metadataType": "layout"
+        },
+        "Icon": {
+            "component": "Icon",
+            "metadataType": "element"
+        },
+        "Image": {
+            "component": "Image",
+            "metadataType": "element"
+        },
+        "ImageRadioButton": {
+            "component": "ImageRadioButtonField",
+            "metadataType": "field"
+        },
+        "InfoLabel": {
+            "component": "InfoLabel",
+            "metadataType": "element"
+        },
+        "InlineNotification": {
+            "component": "InlineNotification",
+            "metadataType": "element"
+        },
+        "Input": {
+            "component": "InputField",
+            "metadataType": "field"
+        },
+        "InputMask": {
+            "component": "InputMaskField",
+            "metadataType": "field"
+        },
+        "InputNumber": {
+            "component": "InputNumberField",
+            "metadataType": "field"
+        },
+        "PhoneNumber": {
+            "component": "PhoneNumberField",
+            "metadataType": "field"
+        },
+        "PhoneNumberValue": {
+            "component": "PhoneNumberValue",
+            "metadataType": "element"
+        },
+        "FileUpload": {
+            "component": "FileUploadField",
+            "metadataType": "field"
+        },
+        "Link": {
+            "component": "Link",
+            "metadataType": "action"
+        },
+        "Loader": {
+            "component": "Loader",
+            "metadataType": "element"
+        },
+        "Location": {
+            "component": "Location",
+            "metadataType": null
+        },
+        "Lookup": {
+            "component": "LookupField",
+            "metadataType": "field"
+        },
+        "GlobalizationChooser": {
+            "component": "GlobalizationChooser",
+            "metadataType": "element"
+        },
+        "MapArea": {
+            "component": "MapArea",
+            "metadataType": "field"
+        },
+        "MonthYear": {
+            "component": "MonthYearField",
+            "metadataType": "field"
+        },
+        "MultipleLocation": {
+            "component": "MultipleLocation",
+            "metadataType": null
+        },
+        "NotificationAction": {
+            "component": "NotificationAction",
+            "metadataType": "action"
+        },
+        "NumberValue": {
+            "component": "NumberValue",
+            "metadataType": "element"
+        },
+        "RadioButtonCard": {
+            "component": "RadioButtonCardField",
+            "metadataType": "field"
+        },
+        "RadioButton": {
+            "component": "RadioButtonField",
+            "metadataType": "field"
+        },
+        "DropdownSelect": {
+            "component": "DropdownSelectField",
+            "metadataType": "field"
+        },
+        "Stepper": {
+            "component": "StepperField",
+            "metadataType": "field"
+        },
+        "StepperField": {
+            "component": "StepperField",
+            "metadataType": "field"
+        },
+        "Switch": {
+            "component": "SwitchField",
+            "metadataType": "field"
+        },
+        "Slider": {
+            "component": "Slider",
+            "metadataType": "field"
+        },
+        "TabSet": {
+            "component": "TabSet",
+            "metadataType": "container"
+        },
+        "Tab": {
+            "component": "Tab",
+            "metadataType": "container"
+        },
+        "TextArea": {
+            "component": "TextAreaField",
+            "metadataType": "field"
+        },
+        "ThemeChooser": {
+            "component": "ThemeChooser",
+            "metadataType": "element"
+        },
+        "TypeaheadMultiSelect": {
+            "component": "TypeaheadMultiSelectField",
+            "metadataType": "field"
+        },
+        "Date": {
+            "component": "DateField",
+            "metadataType": "field"
+        },
+        "DateRange": {
+            "component": "DateRangeField",
+            "metadataType": "field"
+        },
+        "DateTime": {
+            "component": "DateTimeField",
+            "metadataType": "field"
+        },
+        "DateTimeZone": {
+            "component": "DateTimeZoneField",
+            "metadataType": "field"
+        },
+        "Year": {
+            "component": "YearField",
+            "metadataType": "field"
+        },
+        "Table": {
+            "component": "Table",
+            "metadataType": "container"
+        },
+        "TableColumn": {
+            "component": "TableColumn",
+            "metadataType": "container"
+        },
+        "Header": {
+            "component": "Header",
+            "metadataType": "container"
+        },
+        "HelpHeading": {
+            "component": "HelpHeading",
+            "metadataType": "element"
+        },
+        "HelpLink": {
+            "component": "HelpLink",
+            "metadataType": "element"
+        },
+        "HelpParagraph": {
+            "component": "HelpParagraph",
+            "metadataType": "element"
+        },
+        "TopNavigation": {
+            "component": "TopNavigation",
+            "metadataType": "container"
+        },
+        "SideNavigation": {
+            "component": "SideNavigation",
+            "metadataType": "container"
+        },
+        "InlineLoader": {
+            "component": "InlineLoader",
+            "metadataType": "element"
+        },
+        "IFrame": {
+            "component": "IFrame",
+            "metadataType": "container"
+        },
+        "IntlElement": {
+            "component": "IntlElement",
+            "metadataType": "element"
+        },
+        "Tag": {
+            "component": "Tag",
+            "metadataType": "element"
+        },
+        "TagCollection": {
+            "component": "TagCollection",
+            "metadataType": null
+        },
+        "ActionColumn": {
+            "component": "ActionColumn",
+            "metadataType": "container"
+        },
+        "ActionItem": {
+            "component": "ActionItem",
+            "metadataType": "action"
+        },
+        "DisplayColumn": {
+            "component": "DisplayColumn",
+            "metadataType": "container"
+        },
+        "FieldColumn": {
+            "component": "FieldColumn",
+            "metadataType": "container"
+        },
+        "FilterBar": {
+            "component": "FilterBar",
+            "metadataType": "container"
+        },
+        "RadioColumn": {
+            "component": "RadioColumn",
+            "metadataType": "container"
+        },
+        "DataTable": {
+            "component": "DataTable",
+            "metadataType": "container"
+        },
+        "SimpleProgressBar": {
+            "component": "SimpleProgressBar",
+            "metadataType": null
+        },
+        "PhaseProgressBar": {
+            "component": "PhaseProgressBar",
+            "metadataType": null
+        },
+        "StepProgressBar": {
+            "component": "StepProgressBar",
+            "metadataType": null
+        },
+        "IntlPhoneNumber": {
+            "component": "IntlPhoneNumberField",
+            "metadataType": "field"
+        },
+        "SettingsCard": {
+            "component": "SettingsCard",
+            "metadataType": "container"
+        },
+        "ThemeSettingsCard": {
+            "component": "ThemeSettingsCard",
+            "metadataType": "container"
+        },
+        "GlobalizationSettingsCard": {
+            "component": "GlobalizationSettingsCard",
+            "metadataType": "container"
+        },
+        "LanguageSelector": {
+            "component": "LanguageSelector",
+            "metadataType": "element"
+        },
+        "Radio": {
+            "component": "RadioField",
+            "metadataType": "field"
+        },
+        "SimpleDate": {
+            "component": "SimpleDateField",
+            "metadataType": "field"
+        },
+        "SimpleMonthYear": {
+            "component": "SimpleMonthYearField",
+            "metadataType": "field"
+        },
+        "TreeNode": {
+            "component": "TreeNode",
+            "metadataType": "container"
+        },
+        "TreeView": {
+            "component": "TreeView",
+            "metadataType": "container"
+        },
+        "AddressWithMapper": {
+            "component": "AddressWithMapper",
+            "metadataType": null
+        },
+        "LocationWithMapper": {
+            "component": "LocationWithMapper",
+            "metadataType": null
+        },
+        "ListView": {
+            "component": "ListView",
+            "metadataType": "container"
+        },
+        "TableView": {
+            "component": "TableView",
+            "metadataType": "container"
+        },
+        "DataViewColumns": {
+            "component": "DataViewColumns",
+            "metadataType": null
+        },
+        "DataViewTitle": {
+            "component": "DataViewTitle",
+            "metadataType": null
+        },
+        "DataViewPagination": {
+            "component": "DataViewPagination",
+            "metadataType": null
+        },
+        "DataViewSorting": {
+            "component": "DataViewSorting",
+            "metadataType": null
+        },
+        "DataViewSelection": {
+            "component": "DataViewSelection",
+            "metadataType": null
+        },
+        "DataViewExpandable": {
+            "component": "DataViewExpandable",
+            "metadataType": null
+        },
+        "BooleanColumn": {
+            "component": "BooleanColumn",
+            "metadataType": null
+        },
+        "CurrencyColumn": {
+            "component": "CurrencyColumn",
+            "metadataType": "container"
+        },
+        "DateTimeColumn": {
+            "component": "DateTimeColumn",
+            "metadataType": "field"
+        },
+        "GenericColumn": {
+            "component": "GenericColumn",
+            "metadataType": "container"
+        },
+        "NumberColumn": {
+            "component": "NumberColumn",
+            "metadataType": "container"
+        },
+        "PhoneColumn": {
+            "component": "PhoneColumn",
+            "metadataType": "container"
+        },
+        "TextColumn": {
+            "component": "TextColumn",
+            "metadataType": "container"
+        },
+        "CategoryColumn": {
+            "component": "CategoryColumn",
+            "metadataType": "container"
+        },
+        "Pagination": {
+            "component": "Pagination",
+            "metadataType": null
+        },
+        "LoadMore": {
+            "component": "LoadMore",
+            "metadataType": null
+        },
+        "ActionsColumn": {
+            "component": "ActionsColumn",
+            "metadataType": null
+        },
+        "Action": {
+            "component": "Action",
+            "metadataType": null
+        },
+        "AdaptiveDataView": {
+            "component": "AdaptiveDataView",
+            "metadataType": null
+        },
+        "DataViewFiltering": {
+            "component": "DataViewFiltering",
+            "metadataType": null
+        },
+        "DataViewEditing": {
+            "component": "DataViewEditing",
+            "metadataType": null
+        },
+        "EditAction": {
+            "component": "EditAction",
+            "metadataType": null
+        },
+        "DataViewHeaderActions": {
+            "component": "DataViewHeaderActions",
+            "metadataType": null
+        },
+        "DataViewColumnsConfig": {
+            "component": "DataViewColumnsConfig",
+            "metadataType": null
+        },
+        "DataViewSearch": {
+            "component": "DataViewSearch",
+            "metadataType": null
+        },
+        "HeaderAction": {
+            "component": "HeaderAction",
+            "metadataType": null
+        },
+        "DataViewOverlay": {
+            "component": "DataViewOverlay",
+            "metadataType": null
+        },
+        "TableAdapter": {
+            "component": "TableAdapter",
+            "metadataType": null
+        },
+        "TableColumnAdapter": {
+            "component": "TableColumnAdapter",
+            "metadataType": null
+        },
+        "DisplayColumnAdapter": {
+            "component": "DisplayColumnAdapter",
+            "metadataType": null
+        },
+        "FieldColumnAdapter": {
+            "component": "FieldColumnAdapter",
+            "metadataType": null
+        },
+        "ActionColumnAdapter": {
+            "component": "ActionColumnAdapter",
+            "metadataType": null
+        },
+        "ActionItemAdapter": {
+            "component": "ActionItemAdapter",
+            "metadataType": null
+        },
+        "RadioColumnAdapter": {
+            "component": "RadioColumnAdapter",
+            "metadataType": null
+        },
+        "QuickViewProvider": {
+            "component": "QuickViewProvider",
+            "metadataType": null
+        },
+        "QuickView": {
+            "component": "QuickView",
+            "metadataType": null
+        },
+        "QuickViewHeader": {
+            "component": "QuickViewHeader",
+            "metadataType": null
+        },
+        "QuickViewHeaderActions": {
+            "component": "QuickViewHeaderActions",
+            "metadataType": null
+        },
+        "QuickViewHeaderAction": {
+            "component": "QuickViewHeaderAction",
+            "metadataType": null
+        },
+        "QuickViewBody": {
+            "component": "QuickViewBody",
+            "metadataType": null
+        },
+        "QuickViewFooter": {
+            "component": "QuickViewFooter",
+            "metadataType": null
+        },
+        "HeaderActions": {
+            "component": "HeaderActions",
+            "metadataType": "container"
+        },
+        "LogoTitle": {
+            "component": "LogoTitle",
+            "metadataType": "element"
+        },
+        "Footer": {
+            "component": "Footer",
+            "metadataType": "container"
+        },
+        "FooterCopyright": {
+            "component": "FooterCopyright",
+            "metadataType": "element"
+        },
+        "FooterNavBar": {
+            "component": "FooterNavBar",
+            "metadataType": "container"
+        },
+        "FooterNavLink": {
+            "component": "FooterNavLink",
+            "metadataType": "action"
+        },
+        "FooterText": {
+            "component": "FooterText",
+            "metadataType": "element"
+        },
+        "StickyFooter": {
+            "component": "StickyFooter",
+            "metadataType": "container"
+        }
+    },
+    "externals": []
+}

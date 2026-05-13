@@ -1,0 +1,49 @@
+.gridInputContainer {
+  display: grid;
+  gap: 0 var(--JDS-INPUT-FIELD-COMPOUND-FIELD-GAP-INTERNAL);
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: min-content;
+}
+
+.flexInputContainer {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--JDS-INPUT-FIELD-COMPOUND-FIELD-GAP-INTERNAL);
+}
+
+.startDateColumn {
+  grid-column: 1;
+  grid-row: 1;
+  display: contents;
+}
+
+.endDateColumn {
+  grid-column: 2;
+  grid-row: 1;
+  display: contents;
+}
+
+.startDateMessage {
+  grid-row: 3;
+  grid-column: 1;
+}
+
+.endDateMessage {
+  grid-row: 3;
+  grid-column: 2;
+}
+
+.messageLabelLeft {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.fieldLayout {
+  width: 100%;
+}
+
+.inputContainer {
+  grid-row: 2;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../src/components/fields/date/DateRangePicker/DateRangePicker.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;;;AAGF;EACE%22,%22file%22:%22DateRangePicker.module.css%22%7D */

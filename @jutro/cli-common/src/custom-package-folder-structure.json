@@ -1,0 +1,26 @@
+[
+  {
+    "path": "packages",
+    "children": [
+      {
+        "pattern": "*",
+        "children": [
+          {
+            "path": "src",
+            "children": [
+              {
+                "path": "index.ts"
+              }
+            ]
+          },
+          {
+            "path": "package.json"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "package.json"
+  }
+]

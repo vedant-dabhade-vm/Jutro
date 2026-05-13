@@ -1,0 +1,95 @@
+import { Dispatch, SetStateAction, useMemo } from 'react';
+import type { DynamicSchemaError, JSONSchemaScheduledItem, JSONSchemaField, JSONSchemaTerm } from '@digitalsdk/internal';
+import { getScheduledItemPropertyErrors, isDisabled, getLabel, isReadOnly, isRequired, getTitle, getMaxLength, getMinLength } from '@jutro/sdk-internal';
+
+import type { {{ entityName }} } from '{{ entitySdkPath }}';
+
+{{#each scheduledItemProperties}}
+type Type_{{ propertyName }} = NonNullable<NonNullable<{{ ../entityName }}['properties']>['{{ propertyName }}']>;
+{{/each}}
+
+export type ScheduledItemPropUtilsType = {
+    {{#each scheduledItemProperties}}
+    {{ propertyName }}: {
+        state?: Type_{{ propertyName }}['{{ valuePropField }}'];
+        setState: Dispatch<SetStateAction<Type_{{ propertyName }}['{{ valuePropField }}']>>;
+        errors: DynamicSchemaError[];
+        fieldSchema: JSONSchemaField;
+        itemPropSchema: JSONSchemaTerm;
+        disabled: boolean;
+        required: boolean;
+        label: string | undefined;
+        title: string | undefined;
+        readOnly: boolean;
+        maxLength: number | undefined;
+        minLength: number | undefined;
+    };
+    {{/each}}
+}
+
+export const useScheduledItemProperties = ({
+    state,
+    setState,
+    entityErrors,
+    scheduledItemSchema,
+}: {
+    state: {{ entityName }};
+    setState: Dispatch<SetStateAction<{{ entityName }}>>;
+    entityErrors: DynamicSchemaError[];
+    scheduledItemSchema: JSONSchemaScheduledItem;
+}): ScheduledItemPropUtilsType => {
+    const scheduledItemPropertiesSchema = scheduledItemSchema?.properties?.properties;
+
+    {{#each scheduledItemProperties}}
+    const {{ propertyName }}Schema = scheduledItemPropertiesSchema?.properties?.{{ propertyName }} as JSONSchemaTerm;
+    const {{ propertyName }}ValuePropFieldSchema = {{ propertyName }}Schema?.properties?.{{ valuePropField }} as JSONSchemaField;
+    const {{ propertyName }}State = useMemo(() => state?.properties?.{{ propertyName }}?.{{ valuePropField }}, [state?.properties?.{{ propertyName }}?.{{ valuePropField }}]);
+    const {{ propertyName }}SetState = useMemo(() => (setFieldStateParam: SetStateAction<Type_{{ propertyName }}['{{ valuePropField }}']>) => {
+        setState(prevState => {
+            const value = typeof setFieldStateParam === 'function'
+                ? setFieldStateParam(prevState.properties?.{{ propertyName }}?.{{ valuePropField }})
+                : setFieldStateParam;
+            return {
+                ...prevState,
+                properties: {
+                    ...prevState.properties,
+                    {{ propertyName }}: {
+                        ...prevState.properties?.{{ propertyName }},
+                        {{ valuePropField }}: value,
+                    },
+                },
+            };
+        });
+    }, [setState]);
+    const {{ propertyName }}Errors = useMemo(() => getScheduledItemPropertyErrors('{{ valuePropField }}', '{{ propertyName }}', entityErrors), [entityErrors]);
+    const {{ propertyName }}Disabled = useMemo(() => isDisabled(scheduledItemPropertiesSchema, '{{ propertyName }}'), [scheduledItemPropertiesSchema]);
+    const {{ propertyName }}Required = useMemo(() => isRequired(scheduledItemPropertiesSchema, '{{ propertyName }}'), [scheduledItemPropertiesSchema]);
+    const {{ propertyName }}Label = useMemo(() => getLabel({{ propertyName }}Schema), [{{ propertyName }}Schema]);
+    const {{ propertyName }}Title = useMemo(() => getTitle({{ propertyName }}Schema), [{{ propertyName }}Schema]);
+    const {{ propertyName }}ReadOnly = useMemo(() => isReadOnly({{ propertyName }}ValuePropFieldSchema), [{{ propertyName }}ValuePropFieldSchema]);
+    const {{ propertyName }}MaxLength = useMemo(() => getMaxLength({{ propertyName }}ValuePropFieldSchema), [{{ propertyName }}ValuePropFieldSchema]);
+    const {{ propertyName }}MinLength = useMemo(() => getMinLength({{ propertyName }}ValuePropFieldSchema), [{{ propertyName }}ValuePropFieldSchema]);
+    const {{ propertyName }} = useMemo(() => ({
+        state: {{ propertyName }}State,
+        setState: {{ propertyName }}SetState,
+        errors: {{ propertyName }}Errors,
+        fieldSchema: {{ propertyName }}ValuePropFieldSchema,
+        itemPropSchema: {{ propertyName }}Schema,
+        disabled: {{ propertyName }}Disabled,
+        required: {{ propertyName }}Required,
+        label: {{ propertyName }}Label,
+        title: {{ propertyName }}Title,
+        readOnly: {{ propertyName }}ReadOnly,
+        maxLength: {{ propertyName }}MaxLength,
+        minLength: {{ propertyName }}MinLength,
+    }),[{{ propertyName }}State, {{ propertyName }}SetState, {{ propertyName }}Errors, {{ propertyName }}ValuePropFieldSchema, {{ propertyName }}Schema, {{ propertyName }}Disabled, {{ propertyName }}Required, {{ propertyName }}Label, {{ propertyName }}Title, {{ propertyName }}ReadOnly, {{ propertyName }}MaxLength, {{ propertyName }}MinLength]);
+    
+    {{/each}}
+    const scheduledItemProperties = useMemo(() => ({
+        {{#each scheduledItemProperties}}
+        {{ propertyName }},
+        {{/each}}
+    }),[{{#each scheduledItemProperties}}{{ propertyName }}{{#unless @last}}, {{/unless}}{{/each}}]);
+
+    return scheduledItemProperties;
+};

@@ -1,0 +1,87 @@
+{{#templateConfig}}
+{
+    "filename": "{{ upperFirst name }}/{{upperFirst name}}.tsx"
+}
+{{/templateConfig}}
+
+import React, { useState, useContext, useCallback } from 'react';
+import { set } from 'lodash';
+import cx from 'classnames';
+import { ModalNextContext } from '@jutro/components';
+import { MetadataForm } from '@jutro/uiconfig/internal';
+import styles from './{{upperFirst name}}.module.scss';
+import uiMetadata from './{{upperFirst name}}.metadata.json5';
+import messages from './{{upperFirst name}}.messages';
+
+type {{upperFirst name}}Props = {
+    className?: string;
+};
+
+type IntlMessageObject = {
+    id?: string;
+    defaultMessage?: string;
+    args?: Record<string, string>;
+};
+
+export const {{upperFirst name}}: React.FC<{{upperFirst name}}Props> = ({ className }) => {
+    const { showAlert } = useContext(ModalNextContext);
+
+    const showSuccess = (msg: IntlMessageObject) => {
+        showAlert({
+            status: 'success',
+            title: messages.genericSuccessMessage,
+            message: msg,
+        });
+    };
+
+    const showError = (msg: IntlMessageObject) => {
+        showAlert({
+            status: 'error',
+            title: messages.genericErrorMessage,
+            message: msg,
+        });
+    };
+    const [isValid, setIsValid] = useState(false);
+    const [submitted, setSubmitted] = useState(false);
+    const [formData, setFormData] = useState({});
+
+    const onValidationChange = useCallback(newIsValid => {
+        setIsValid(newIsValid);
+    }, []);
+
+    const writeValue = (value: unknown, path: string) => {
+        setFormData(prevState => {
+            const newState = { ...prevState };
+
+            set(newState, path, value);
+
+            return newState;
+        });
+    };
+
+    const saveForm = () => {
+        if (isValid) {
+            showSuccess(messages.formSavedSuccessfully);
+        } else {
+            showError(messages.formValidationError);
+            setSubmitted(true);
+        }
+    };
+
+    return (
+        <div className={cx(styles.{{lowerFirst name}}, className)}>
+            <MetadataForm
+                uiProps={uiMetadata['a.b.{{lowerFirst name}}']}
+                data={formData}
+                onValidationChange={onValidationChange}
+                onDataChange={writeValue}
+                showErrors={submitted}
+                showOptional
+                classNameMap={styles}
+                callbackMap=\{{
+                    saveForm,
+                }}
+            />
+        </div>
+    );
+};

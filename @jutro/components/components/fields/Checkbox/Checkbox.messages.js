@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({yes:{id:"jutro-components.fields.Checkbox.yes",defaultMessage:"Yes"},no:{id:"jutro-components.fields.Checkbox.no",defaultMessage:"No"}});

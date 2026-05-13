@@ -1,0 +1,10 @@
+{
+    "__dirname": false,
+    "babelBuildPaths": ["src"],
+    "babelEnv": "cli",
+    "noDefaultEntryPoint": true,
+    "platformPackage": "true",
+    "process": true,
+    "skipSass": true,
+    "flatten": false
+}

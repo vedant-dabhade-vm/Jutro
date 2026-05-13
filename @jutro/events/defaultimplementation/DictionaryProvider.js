@@ -1,0 +1,1 @@
+export default{create:config=>event=>Object.keys(event).reduce(((result,key)=>{var _config$eventKeys;const value=event[key];if(null!=config&&null!==(_config$eventKeys=config.eventKeys)&&void 0!==_config$eventKeys&&_config$eventKeys[key]){return result[config.eventKeys[key]]=value,result}return result[key]=value,result}),{})};

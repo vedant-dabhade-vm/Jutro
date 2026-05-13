@@ -1,0 +1,34 @@
+.rightSideBar {
+  background-color: var(--GW-RIGHT-SIDEBAR-SIDE-BACKGROUND-COLOR);
+}
+
+.bar {
+  background-color: var(--GW-RIGHT-SIDEBAR-BAR-BACKGROUND-COLOR);
+  box-shadow: var(--GW-SHADOW-SIDE);
+  z-index: 0;
+}
+
+.icons {
+  flex: 1;
+}
+
+.footer {
+  text-align: center;
+  padding: var(--GW-SPACING-3);
+  border-top: var(--GW-BORDER-COLOR) 1px solid;
+}
+
+.hiddenSide {
+  display: none;
+}
+
+.contentWrapper {
+  width: var(--GW-RIGHT-SIDEBAR-SIDE-WIDTH);
+  background-color: var(--GW-RIGHT-SIDEBAR-SIDE-BACKGROUND-COLOR);
+}
+
+.collapseOuterContentWrapper {
+  box-shadow: var(--GW-SHADOW-SIDE);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../src/RightSideBar/RightSideBar.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;;;AAGF;EAEE;EACA;;;AAGF;EACE%22,%22file%22:%22RightSideBar.module.css%22%7D */

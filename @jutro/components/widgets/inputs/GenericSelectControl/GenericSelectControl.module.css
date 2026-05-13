@@ -1,0 +1,149 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.genericSelect:global(.disabled) {
+  opacity: var(--GW-OPACITY-DISABLED);
+  pointer-events: auto;
+}
+.genericSelect:global(.disabled),
+.genericSelect:global(.disabled) .control {
+  cursor: not-allowed;
+}
+
+.control {
+  padding: var(--GW-SPACING-1) 0.75rem;
+  min-height: var(--JDS-INPUT-FIELD-HEIGHT, var(--GW-FIELD-COMPONENT-HEIGHT));
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT, var(--GW-FIELD-COMPONENT-COLOR));
+  background-color: var(--JDS-INPUT-FIELD-COLOR-BACKGROUND, var(--GW-FIELD-COMPONENT-BACKGROUND-COLOR));
+  border: 1px solid var(--GW-BORDER-COLOR);
+  border-radius: var(--GW-BORDER-RADIUS);
+  transition-duration: var(--GW-ANIMATION-DURATION);
+  transition-property: color, background-color, border-color, box-shadow;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  outline: none;
+  max-height: var(--GW-GENERIC-SELECT-MAX-HEIGHT);
+  overflow: auto;
+  cursor: pointer;
+  font-size: var(--GW-FONT-SIZE-INPUT);
+  line-height: var(--GW-LINE-HEIGHT-INPUT);
+}
+.control:global(.invalid) {
+  border-color: var(--GW-COLOR-ERROR);
+}
+.control:global(.warning) {
+  border-color: var(--GW-COLOR-WARNING);
+}
+.control div {
+  padding: 0;
+  margin: 0;
+}
+.control div[class*=-Input] {
+  position: relative;
+  overflow: hidden;
+}
+.control div[class*=-Input] input {
+  cursor: pointer;
+}
+
+.controlFocused {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT);
+  border-color: var(--JDS-COLOR-BORDER-FOCUS, var(--GW-FIELD-COMPONENT-BORDER-COLOR-FOCUS));
+}
+
+.optionDisabled {
+  opacity: var(--GW-OPACITY-DISABLED);
+}
+
+.focusedInvalid:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FIELD-COMPONENT-SHADOW-COLOR-FOCUS-ERROR, var(--GW-FOCUS-ERROR-COLOR-DARK));
+}
+
+.focusedWarning {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-WARNING-COLOR-LIGHT);
+}
+
+.labpreviewBorder {
+  border: 2px solid var(--GW-COLOR-ERROR);
+}
+
+.selectIcon svg {
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT, var(--GW-FIELD-COMPONENT-COLOR));
+  z-index: var(--GW-Z-INDEX-2);
+  pointer-events: none;
+  font-size: var(--GW-ICON-FONT-SIZE-3);
+  line-height: var(--JDS-ICON-SIZE-LARGE, var(--GW-ICON-LINE-HEIGHT));
+}
+
+.stickySelectIcon {
+  position: sticky;
+  top: 0;
+  align-self: center;
+}
+
+div.placeholder {
+  color: var(--JDS-INPUT-FIELD-PLACEHOLDER-COLOR-TEXT, var(--GW-FIELD-COMPONENT-PLACEHOLDER-COLOR));
+  max-width: calc(100% - var(--GW-SPACING-2));
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+div.menu {
+  border-radius: var(--GW-BORDER-RADIUS);
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND, var(--GW-DROPDOWN-OPTION-BACKGROUND-COLOR));
+  box-shadow: var(--GW-SHADOW-2);
+  margin: var(--GW-SPACING-1) 0;
+  z-index: var(--GW-Z-INDEX-3);
+}
+
+ul.menuList.menuList {
+  margin-bottom: 0;
+}
+
+.menuList {
+  padding: var(--GW-SPACING-2) 0;
+  box-sizing: border-box;
+  overflow-y: auto;
+  position: relative;
+  max-height: var(--GW-GENERIC-SELECT-MENU-MAX-HEIGHT);
+}
+
+div.option {
+  padding: var(--GW-SPACING-2) var(--GW-SPACING-4);
+  color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-TEXT, var(--GW-DROPDOWN-OPTION-COLOR));
+  cursor: pointer;
+  font-size: var(--GW-FONT-SIZE-INPUT);
+  line-height: var(--GW-LINE-HEIGHT-INPUT);
+}
+div.option:active {
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-ACTIVE, var(--GW-DROPDOWN-OPTION-BACKGROUND-COLOR-ACTIVE));
+}
+div.option li {
+  list-style: none;
+}
+
+div.optionFocused {
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-HOVER, var(--GW-DROPDOWN-OPTION-BACKGROUND-COLOR-HOVER));
+}
+
+div.optionFocused:active {
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-ACTIVE, var(--GW-DROPDOWN-OPTION-BACKGROUND-COLOR-ACTIVE));
+}
+
+div.optionSelected {
+  color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-TEXT-SELECTED, var(--GW-DROPDOWN-OPTION-SELECTED-COLOR));
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-SELECTED, var(--GW-DROPDOWN-OPTION-SELECTED-BACKGROUND-COLOR));
+}
+div.optionSelected:hover {
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-SELECTED-HOVER, var(--GW-DROPDOWN-OPTION-SELECTED-BACKGROUND-COLOR-HOVER));
+}
+div.optionSelected:hover:active {
+  background-color: var(--JDS-DROPDOWN-LIST-ITEM-COLOR-BACKGROUND-SELECTED-ACTIVE, var(--GW-DROPDOWN-OPTION-SELECTED-BACKGROUND-COLOR-ACTIVE));
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/widgets/inputs/GenericSelectControl/GenericSelectControl.module.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/typography-mixins.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACGE;EACE;EACA;;AAEA;AAAA;EAEE;;;AAKN;EACE;EACA;EACA;EAIA;EAIA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;ECWA;EACA;;ADRA;EACE;;AAGF;EACE;;AAGF;EACE;EACA;;AAIF;EACE;EACA;;AAEA;EACE;;;AAKN;EEnDE;EAKE,YAPU;EFwDZ;;;AAMF;EACE;;;AEvEA;EAUA;EAKE,YAPU;;;AF2Ed;EEzEE;EAKE,YAPU;;;AF+Ed;EACE;;;AAIA;EACE;EAIA;EACA;EACA;EACA;;;AAIJ;EACE;EACA;EACA;;;AAGF;EACE;EAIA;EACA;EACA;EACA;;;AAGF;EACE;EACA;EAIA;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA;EAIA;EC1GA;EACA;;AD6GA;EACE;;AAMF;EACE;;;AAIJ;EACE;;;AAMF;EACE;;;AAMF;EACE;EAIA;;AAKA;EACE;;AAMF;EACE%22,%22file%22:%22GenericSelectControl.module.css%22%7D */

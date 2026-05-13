@@ -1,0 +1,7 @@
+#!/usr/bin/env node
+
+process.env.IS_PLATFORM_CLI = true
+
+require('@oclif/command').run()
+.then(require('@oclif/command/flush'))
+.catch(require('@oclif/errors/handle'))

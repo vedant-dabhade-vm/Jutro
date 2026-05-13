@@ -1,0 +1,1 @@
+export const calculateWidth=function(scrollWidth){let inputBorderWidthLeft=arguments.length>1&&void 0!==arguments[1]?arguments[1]:"0",inputBorderWidthRight=arguments.length>2&&void 0!==arguments[2]?arguments[2]:"0";return"calc(".concat(scrollWidth,"px + ").concat(inputBorderWidthLeft," + ").concat(inputBorderWidthRight,")")};

@@ -1,0 +1,41 @@
+import { useMemo, SetStateAction } from 'react';
+import type { {{ entityName }} } from '{{ entitySdkPath }}';
+import { useJobLines } from '../JobLines';
+import { cloneDeep, get, set } from 'lodash';
+
+export const useEntityState = ({
+    path
+
+}: {
+    path: string
+}) => {
+
+    const { jobLinesState, setJobLinesState } = useJobLines();
+
+    const state = useMemo(
+        () => get(jobLinesState, path) ?? {},
+        [jobLinesState, path]
+    );
+
+    const setState = useMemo(
+        () => (setterParam: SetStateAction<{{ entityName }}>) => {
+            setJobLinesState(prevJobLinesState => {
+                const newJobLinesState = cloneDeep(prevJobLinesState);
+                const newEntityState = typeof setterParam === 'function'
+                    ? setterParam(get(newJobLinesState, path) ?? {})
+                    : setterParam;
+                set(newJobLinesState, path, newEntityState);
+                return newJobLinesState;
+            });
+        },
+        [setJobLinesState, path]
+    );
+
+    return useMemo(
+        () => ({
+            state,
+            setState
+        }),
+        [state, setState]
+    );
+}

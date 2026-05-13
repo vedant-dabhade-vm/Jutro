@@ -1,0 +1,76 @@
+.day {
+  background-color: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-BACKGROUND-INTERNAL);
+  border: none;
+  box-shadow: none;
+  position: relative;
+  border-radius: var(--JDS-DATE-PICKER-CALENDAR-DAY-BORDER-RADIUS-INTERNAL);
+  color: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-TEXT-INTERNAL);
+  width: var(--JDS-DATE-PICKER-DAY-WIDTH-INTERNAL);
+  height: var(--JDS-DATE-PICKER-ELEMENTS-HEIGHT-INTERNAL);
+  font-weight: var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT-INTERNAL);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.day:hover {
+  background: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-BACKGROUND-HOVER-INTERNAL);
+}
+.day:active {
+  background: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-BACKGROUND-ACTIVE-INTERNAL);
+}
+.day:focus {
+  box-shadow: var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL);
+  outline: none;
+  z-index: 1;
+}
+
+.selected {
+  font-weight: var(--JDS-FONT-LABEL-MEDIUM-STRONG-FONT-WEIGHT-INTERNAL);
+  background-color: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-BACKGROUND-SELECTED-INTERNAL);
+  color: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-TEXT-SELECTED-INTERNAL);
+}
+.selected:hover {
+  background: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-BACKGROUND-SELECTED-HOVER-INTERNAL);
+}
+.selected:active {
+  background: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-COLOR-BACKGROUND-SELECTED-ACTIVE-INTERNAL);
+}
+
+.outsideMonth {
+  color: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-PREVIOUS-NEXT-MONTH-COLOR-TEXT-INTERNAL);
+}
+.outsideMonth:hover:not(.selected) {
+  color: var(--JDS-DATE-PICKER-CALENDAR-DAY-MONTH-YEAR-PREVIOUS-NEXT-MONTH-COLOR-TEXT-INTERNAL);
+}
+
+.currentDay {
+  font-weight: var(--JDS-FONT-LABEL-MEDIUM-STRONG-FONT-WEIGHT-INTERNAL);
+  background-color: var(--JDS-DATE-PICKER-CALENDAR-TODAY-COLOR-BACKGROUND-INTERNAL);
+}
+.currentDay::after {
+  content: "";
+  display: block;
+  width: var(--JDS-DATE-PICKER-TODAY-WIDTH-INTERNAL);
+  height: var(--JDS-DATE-PICKER-TODAY-HEIGHT-INTERNAL);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-style: solid;
+  border-width: var(--JDS-DATE-PICKER-CALENDAR-TODAY-BORDER-WIDTH-INTERNAL);
+  border-color: var(--JDS-DATE-PICKER-CALENDAR-TODAY-COLOR-BORDER-INTERNAL);
+  border-radius: var(--JDS-DATE-PICKER-CALENDAR-TODAY-BORDER-RADIUS-INTERNAL);
+}
+
+.currentDayOutsideMonth::after {
+  border-color: var(--JDS-DATE-PICKER-CALENDAR-TODAY-PREVIOUS-NEXT-MONTH-COLOR-BORDER-INTERNAL);
+}
+
+.selectedCurrentDay {
+  background-color: var(--JDS-DATE-PICKER-CALENDAR-TODAY-COLOR-BACKGROUND-SELECTED-INTERNAL);
+}
+.selectedCurrentDay::after {
+  border-color: var(--JDS-DATE-PICKER-CALENDAR-TODAY-COLOR-BORDER-SELECTED-INTERNAL);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../../src/components/fields/date/calendars/utils/styles/GenericDayCell.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EAGA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;;AAKF;EACE;;AAKF;EACE;EACA;EACA;;;AAIJ;EACE;EACA;EAGA;;AAIA;EACE;;AAKF;EACE;;;AAMJ;EACE;;AAKE;EACE;;;AAON;EACE;EACA;;AAIA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;AAKF;EACE;;;AAMJ;EACE;;AAIA;EACE%22,%22file%22:%22GenericDayCell.module.css%22%7D */

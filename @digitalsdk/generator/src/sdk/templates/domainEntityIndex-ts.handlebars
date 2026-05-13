@@ -1,0 +1,21 @@
+import { {{this.schemaFunctionName}} } from '../schema';
+{{#if this.availableFunctions}}
+
+import {
+    {{#each this.availableFunctions}}{{this}}{{#unless @last}},
+    {{/unless}}{{/each}}
+} from '../api';
+{{/if}}
+{{~#if this.hasType}}
+
+import type { {{this.schemaName}} } from '../types';
+{{/if}}
+
+export {
+    {{this.schemaFunctionName}}{{#each this.availableFunctions}}, 
+    {{this}}{{/each}}
+};
+{{#if this.hasType}}
+
+export type { {{this.schemaName}} };
+{{/if}}

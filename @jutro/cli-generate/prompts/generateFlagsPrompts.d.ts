@@ -1,0 +1,15 @@
+export declare const packageConfirmationPrompt: () => Promise<boolean>;
+export declare const componentNamePrompt: () => Promise<string>;
+export declare const formNamePrompt: () => Promise<string>;
+export declare const pageNamePrompt: () => Promise<string>;
+export declare const wizardNamePrompt: () => Promise<string>;
+export declare const componentPathPrompt: () => Promise<string>;
+export declare const workDirectoryPrompt: () => Promise<string>;
+export declare const versionPrompt: () => Promise<string>;
+export declare const ignoredScopePrompt: () => Promise<string>;
+export declare const issuePrefixesPrompt: () => Promise<string>;
+export declare const forAllTagsPrompt: () => Promise<boolean>;
+export declare const pagePathPrompt: () => Promise<string>;
+export declare const pathToComponentMapPrompt: () => Promise<string>;
+export declare const pathToAppRoutesPrompt: () => Promise<string>;
+export declare const pageTypePrompt: () => Promise<string>;

@@ -1,0 +1,175 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.inlineNotification {
+  border-radius: var(--JDS-INLINE-NOTIFICATION-BORDER-RADIUS, var(--GW-BORDER-RADIUS));
+  border: var(--JDS-INLINE-NOTIFICATION-BORDER-WIDTH, var(--GW-INLINE-NOTIFICATION-BORDER-WIDTH)) solid;
+  min-height: var(--JDS-INLINE-NOTIFICATION-MIN-HEIGHT, var(--GW-INLINE-NOTIFICATION-MIN-HEIGHT));
+  min-width: var(--JDS-INLINE-NOTIFICATION-MIN-WIDTH);
+  width: var(--JDS-INLINE-NOTIFICATION-WIDTH, 100%);
+  display: flex;
+  position: relative;
+  gap: var(--JDS-INLINE-NOTIFICATION-GAP, normal);
+}
+.inlineNotification:empty {
+  display: none;
+}
+
+.messageDefault {
+  font-weight: var(--JDS-INLINE-NOTIFICATION-TITLE-FONT-WEIGHT, var(--JDS-FONT-WEIGHT-700-BOLD, var(--GW-FONT-WEIGHT-BOLD)));
+  padding: var(--JDS-INLINE-NOTIFICATION-TITLE-GAP, 0 var(--GW-SPACING-2) 0 0);
+}
+
+.messageSuccessInfo {
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  padding-right: var(--GW-SPACING-2);
+}
+
+.singleErrorMessage {
+  font-weight: var(--GW-FONT-WEIGHT-REGULAR);
+  padding-right: var(--GW-SPACING-2);
+}
+
+.message {
+  padding: var(--JDS-INLINE-NOTIFICATION-MESSAGE-CONTAINER-PADDING, var(--GW-SPACING-3) calc(2 * var(--GW-SPACING-6)) var(--GW-SPACING-3) var(--GW-SPACING-4));
+  word-break: break-word;
+  font-weight: var(--JDS-INLINE-NOTIFICATION-MESSAGE-FONT-WEIGHT, var(--JDS-FONT-WEIGHT-400-BOLD, var(--GW-FONT-WEIGHT-REGULAR)));
+  line-height: var(--JDS-INLINE-NOTIFICATION-MESSAGE-LINE-HEIGHT, calc(var(--JDS-INLINE-NOTIFICATION-MIN-HEIGHT, var(--GW-INLINE-NOTIFICATION-MIN-HEIGHT)) - 2 * var(--GW-SPACING-3)));
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.inlineNotification .dismissButton {
+  position: absolute;
+  right: calc((var(--JDS-INLINE-NOTIFICATION-MIN-HEIGHT, var(--GW-INLINE-NOTIFICATION-MIN-HEIGHT)) - var(--GW-NOTIFICATION-DISMISS-BUTTON-SIZE)) / 2);
+  top: calc((var(--JDS-INLINE-NOTIFICATION-MIN-HEIGHT, var(--GW-INLINE-NOTIFICATION-MIN-HEIGHT)) - var(--GW-NOTIFICATION-DISMISS-BUTTON-SIZE)) / 2);
+  width: var(--JDS-INLINE-NOTIFICATION-CLOSE-BUTTON-SIZE, var(--GW-NOTIFICATION-DISMISS-BUTTON-SIZE));
+  height: var(--JDS-INLINE-NOTIFICATION-CLOSE-BUTTON-SIZE, var(--GW-NOTIFICATION-DISMISS-BUTTON-SIZE));
+  padding: 0;
+  color: var(--JDS-INLINE-NOTIFICATION-CLOSE-COLOR-ICON, var(--GW-TEXT-COLOR-1));
+  background-color: var(--JDS-INLINE-NOTIFICATION-CLOSE-CONTAINER-COLOR-BACKGROUND, inherit);
+}
+
+.iconWrapper {
+  padding: var(--JDS-INLINE-NOTIFICATION-ICON-CONTAINER-PADDING, calc((var(--JDS-INLINE-NOTIFICATION-MIN-HEIGHT, var(--GW-INLINE-NOTIFICATION-MIN-HEIGHT)) - var(--GW-NOTIFICATION-DISMISS-BUTTON-SIZE)) / 2) 0 calc((var(--JDS-INLINE-NOTIFICATION-MIN-HEIGHT, var(--GW-INLINE-NOTIFICATION-MIN-HEIGHT)) - var(--GW-NOTIFICATION-DISMISS-BUTTON-SIZE)) / 2) calc((var(--JDS-INLINE-NOTIFICATION-MIN-HEIGHT, var(--GW-INLINE-NOTIFICATION-MIN-HEIGHT)) - var(--GW-NOTIFICATION-DISMISS-BUTTON-SIZE)) / 2));
+  display: flex;
+}
+
+.inlineNotificationInfo {
+  border-color: var(--JDS-INLINE-NOTIFICATION-INFORMATION-COLOR-BORDER, var(--GW-COLOR-INFO));
+  background-color: var(--JDS-INLINE-NOTIFICATION-INFORMATION-COLOR-BACKGROUND, var(--GW-COLOR-INFO-BACKGROUND-TINT));
+  color: var(--JDS-INLINE-NOTIFICATION-INFORMATION-COLOR-TEXT, var(--GW-TEXT-COLOR-1));
+}
+
+.inlineNotificationSuccess {
+  border-color: var(--JDS-INLINE-NOTIFICATION-SUCCESS-COLOR-BORDER, var(--GW-COLOR-SUCCESS));
+  background-color: var(--JDS-INLINE-NOTIFICATION-SUCCESS-COLOR-BACKGROUND, var(--GW-COLOR-SUCCESS-BACKGROUND-TINT));
+  color: var(--JDS-INLINE-NOTIFICATION-SUCCESS-COLOR-TEXT, var(--GW-TEXT-COLOR-1));
+}
+
+.inlineNotificationWarning {
+  border-color: var(--JDS-INLINE-NOTIFICATION-WARNING-COLOR-BORDER, var(--GW-COLOR-WARNING));
+  background-color: var(--JDS-INLINE-NOTIFICATION-WARNING-COLOR-BACKGROUND, var(--GW-COLOR-WARNING-BACKGROUND-TINT));
+  color: var(--JDS-INLINE-NOTIFICATION-WARNING-COLOR-TEXT, var(--GW-TEXT-COLOR-1));
+}
+
+.inlineNotificationError {
+  border-color: var(--JDS-INLINE-NOTIFICATION-ERROR-COLOR-BORDER, var(--GW-COLOR-ERROR));
+  background-color: var(--JDS-INLINE-NOTIFICATION-ERROR-COLOR-BACKGROUND, var(--GW-COLOR-ERROR-BACKGROUND-TINT));
+  color: var(--JDS-INLINE-NOTIFICATION-ERROR-COLOR-TEXT, var(--GW-TEXT-COLOR-1));
+}
+
+.iconWrapperError {
+  color: var(--JDS-INLINE-NOTIFICATION-ERROR-COLOR-ICON, var(--GW-COLOR-ERROR));
+  background-color: var(--JDS-INLINE-NOTIFICATION-ERROR-ICON-CONTAINER-COLOR-BACKGROUND, transparent);
+}
+
+.iconWrapperWarning {
+  color: var(--JDS-INLINE-NOTIFICATION-WARNING-COLOR-ICON, var(--GW-COLOR-WARNING));
+  background-color: var(--JDS-INLINE-NOTIFICATION-WARNING-ICON-CONTAINER-COLOR-BACKGROUND, transparent);
+}
+
+.iconWrapperSuccess {
+  color: var(--JDS-INLINE-NOTIFICATION-SUCCESS-COLOR-ICON, var(--GW-COLOR-SUCCESS));
+  background-color: var(--JDS-INLINE-NOTIFICATION-SUCCESS-ICON-CONTAINER-COLOR-BACKGROUND, transparent);
+}
+
+.iconWrapperInfo {
+  color: var(--JDS-INLINE-NOTIFICATION-INFORMATION-COLOR-ICON, var(--GW-COLOR-INFO));
+  background-color: var(--JDS-INLINE-NOTIFICATION-INFORMATION-ICON-CONTAINER-COLOR-BACKGROUND, transparent);
+}
+
+.tooltipContainer {
+  /*! autoprefixer: off */
+  /* stylelint-disable property-no-unknown */
+  -webkit-box-orient: vertical;
+  box-orient: vertical;
+  display: -webkit-box;
+  display: box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  /* stylelint-enable property-no-unknown */
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.linkSize {
+  font-size: var(--JDS-INLINE-NOTIFICATION-TOOLTIP-LINK-FONT-SIZE, var(--GW-FONT-SIZE-SUBTEXT));
+}
+
+.activeLink {
+  color: var(--JDS-INLINE-NOTIFICATION-TOOLTIP-LINK-COLOR-TEXT-ACTIVE, var(--GW-LINK-COLOR));
+}
+
+.linkUnderline {
+  text-decoration: underline;
+}
+
+.bundledMessages {
+  display: block;
+}
+
+.showAllButton {
+  color: var(--GW-LINK-COLOR);
+  display: block;
+  align-items: flex-start;
+  justify-content: flex-start;
+  background: none;
+  padding: 0;
+  font-weight: var(--GW-FONT-WEIGHT-REGULAR);
+  height: var(--GW-LINK-HEIGHT);
+}
+.showAllButton:hover {
+  background: none;
+}
+.showAllButton:active, .showAllButton:active:focus, .showAllButton:active:focus:hover, .showAllButton.activeKeypress, .showAllButton.activeKeypress:focus {
+  background: none;
+}
+
+.messageCard {
+  padding-left: var(--GW-SPACING-4);
+  background: var(--GW-BACKGROUND-COLOR);
+  display: flex;
+  border-bottom: 1px solid var(--GW-BORDER-COLOR-LIGHT);
+}
+
+.messageCard:last-of-type {
+  border-bottom-left-radius: var(--GW-BORDER-RADIUS);
+  border-bottom-right-radius: var(--GW-BORDER-RADIUS);
+  border-bottom: 0;
+}
+
+.notificationContainer {
+  display: flex;
+}
+
+.toggleField {
+  background: var(--GW-BACKGROUND-COLOR);
+  padding: var(--GW-SPACING-3) var(--GW-SPACING-2) var(--GW-SPACING-3) var(--GW-SPACING-6);
+}
+.toggleField div {
+  display: inline-flex;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/widgets/inlineNotification/InlineNotification.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACkBA;EACE;EAIA;EAKA;EAIA;EACA;EACA;EACA;EACA;;AAEA;EACE;;;AAIJ;EACE;EAIA;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;;;AAGF;EACE;EAKA;EACA;EAIA;EASA;EACA;EACA;;;AAGF;EACE;EACA,OA/EgB;EAgFhB,KAhFgB;EAiFhB;EAIA;EAIA;EACA;EAIA;;;AAMF;EACE;EAIA;;;AAGF;EACE;EAIA;EAIA;;;AAMF;EACE;EAIA;EAIA;;;AAMF;EACE;EAIA;EAIA;;;AAMF;EACE;EAIA;EAIA;;;AAMF;EACE;EACA;;;AAMF;EACE;EAIA;;;AAMF;EACE;EAIA;;;AAMF;EACE;EAIA;;;AAMF;AACE;AACA;EACA;EACA;EACA;EACA;EACA;EACA;AACA;EACA;EACA;;;AAGF;EACE;;;AAMF;EACE;;;AAMF;EACE;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;;AAGF;EAKE;;;AAIJ;EACE;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;EACA;;AAGA;EACE%22,%22file%22:%22InlineNotification.module.css%22%7D */

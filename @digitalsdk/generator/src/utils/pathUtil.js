@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.workspaceTempSchemasEntitiesDirPath = exports.workspaceTempSchemasDirPath = exports.workspaceOutputDirPath = exports.sdkRootPath = void 0;
+const path_1 = require("path");
+const sdkRootPath = (0, path_1.resolve)(require.resolve('@digitalsdk/generator'), '../../');
+exports.sdkRootPath = sdkRootPath;
+const workspaceOutputDirPath = (outputPath = '') => (0, path_1.join)(outputPath, 'temp');
+exports.workspaceOutputDirPath = workspaceOutputDirPath;
+const workspaceTempSchemasDirPath = (outputPath) => (0, path_1.join)(outputPath, 'temp', 'workspace', 'openapischemas');
+exports.workspaceTempSchemasDirPath = workspaceTempSchemasDirPath;
+const workspaceTempSchemasEntitiesDirPath = (outputPath) => (0, path_1.join)(outputPath, 'temp', 'workspace', 'schema-entities');
+exports.workspaceTempSchemasEntitiesDirPath = workspaceTempSchemasEntitiesDirPath;

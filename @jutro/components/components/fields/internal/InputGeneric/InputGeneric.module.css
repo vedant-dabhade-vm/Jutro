@@ -1,0 +1,93 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.input {
+  width: 100%;
+  height: var(--JDS-INPUT-FIELD-HEIGHT-INTERNAL);
+  background-color: var(--JDS-INPUT-FIELD-COLOR-BACKGROUND-INTERNAL);
+  border-style: solid;
+  border-width: var(--JDS-INPUT-FIELD-BORDER-WIDTH-INTERNAL);
+  border-color: var(--JDS-INPUT-FIELD-COLOR-BORDER-INTERNAL);
+  border-radius: var(--JDS-INPUT-FIELD-BORDER-RADIUS-INTERNAL);
+  box-shadow: none;
+  padding: var(--JDS-INPUT-FIELD-PADDING-INTERNAL);
+  white-space: nowrap;
+  caret-color: currentcolor;
+  text-align: inherit;
+  cursor: inherit;
+  outline: none;
+  font-family: var(--JDS-INPUT-FIELD-FONT-FAMILY, var(--JDS-FONT-LABEL-MEDIUM-FONT-FAMILY-INTERNAL));
+  font-size: var(--JDS-INPUT-FIELD-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE-INTERNAL));
+  font-weight: var(--JDS-INPUT-FIELD-FONT-WEIGHT, var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT-INTERNAL));
+  line-height: var(--JDS-INPUT-FIELD-LINE-HEIGHT, var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT-INTERNAL));
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR, var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT-INTERNAL));
+  text-decoration: var(--JDS-INPUT-FIELD-TEXT-DECORATION, var(--JDS-FONT-LABEL-MEDIUM-TEXT-DECORATION-INTERNAL));
+  text-transform: var(--JDS-INPUT-FIELD-TEXT-CASE, var(--JDS-FONT-LABEL-MEDIUM-TEXT-CASE-INTERNAL));
+  letter-spacing: var(--JDS-INPUT-FIELD-TEXT-LETTER-SPACING, var(--JDS-FONT-LABEL-MEDIUM-LETTER-SPACING-INTERNAL));
+}
+.input:hover {
+  border-width: var(--JDS-INPUT-FIELD-BORDER-WIDTH-HOVER-INTERNAL);
+  background-color: var(--JDS-INPUT-FIELD-COLOR-BACKGROUND-HOVER-INTERNAL);
+}
+.input:focus, .input.focused, .input[data-headlessui-state=open] {
+  box-shadow: var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL);
+  border-width: var(--JDS-INPUT-FIELD-BORDER-WIDTH-FOCUS-INTERNAL);
+  border-color: var(--JDS-COLOR-BORDER-FOCUS-INTERNAL);
+}
+.input:active {
+  border-width: var(--JDS-INPUT-FIELD-BORDER-WIDTH-ACTIVE-INTERNAL);
+  background-color: var(--JDS-INPUT-FIELD-COLOR-BACKGROUND-ACTIVE-INTERNAL);
+}
+.input::placeholder {
+  color: var(--JDS-INPUT-FIELD-PLACEHOLDER-COLOR-TEXT-INTERNAL);
+  font-family: var(--JDS-INPUT-FIELD-PLACEHOLDER-FONT-FAMILY);
+  font-size: var(--JDS-INPUT-FIELD-PLACEHOLDER-FONT-SIZE);
+  font-weight: var(--JDS-INPUT-FIELD-PLACEHOLDER-FONT-WEIGHT);
+  line-height: var(--JDS-INPUT-FIELD-PLACEHOLDER-LINE-HEIGHT);
+  text-decoration: var(--JDS-INPUT-FIELD-PLACEHOLDER-TEXT-DECORATION);
+  text-transform: var(--JDS-INPUT-FIELD-PLACEHOLDER-TEXT-CASE);
+  letter-spacing: var(--JDS-INPUT-FIELD-PLACEHOLDER-TEXT-LETTER-SPACING);
+}
+
+.inputText {
+  font-family: var(--JDS-INPUT-FIELD-FONT-FAMILY, var(--JDS-FONT-LABEL-MEDIUM-FONT-FAMILY-INTERNAL));
+  font-size: var(--JDS-INPUT-FIELD-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE-INTERNAL));
+  font-weight: var(--JDS-INPUT-FIELD-FONT-WEIGHT, var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT-INTERNAL));
+  line-height: var(--JDS-INPUT-FIELD-LINE-HEIGHT, var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT-INTERNAL));
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR, var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT-INTERNAL));
+  text-decoration: var(--JDS-INPUT-FIELD-TEXT-DECORATION, var(--JDS-FONT-LABEL-MEDIUM-TEXT-DECORATION-INTERNAL));
+  text-transform: var(--JDS-INPUT-FIELD-TEXT-CASE, var(--JDS-FONT-LABEL-MEDIUM-TEXT-CASE-INTERNAL));
+  letter-spacing: var(--JDS-INPUT-FIELD-TEXT-LETTER-SPACING, var(--JDS-FONT-LABEL-MEDIUM-LETTER-SPACING-INTERNAL));
+}
+
+.inputContainer:focus-within {
+  box-shadow: var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL);
+  border-width: var(--JDS-INPUT-FIELD-BORDER-WIDTH-FOCUS-INTERNAL);
+  border-color: var(--JDS-COLOR-BORDER-FOCUS-INTERNAL);
+}
+
+.disabled {
+  opacity: var(--JDS-OPACITY-DISABLED-INTERNAL);
+}
+
+.error:not(.disabled) {
+  border-color: var(--JDS-COLOR-BORDER-ERROR-INTERNAL);
+}
+.error:not(.disabled):focus, .error:not(.disabled).focused, .error:not(.disabled)[data-headlessui-state=open] {
+  box-shadow: var(--JDS-FOCUS-SHADOW-ERROR-INTERNAL);
+  border-color: var(--JDS-COLOR-BORDER-ERROR-INTERNAL);
+}
+
+.readOnly {
+  background: var(--JDS-INPUT-FIELD-COLOR-BACKGROUND-READ-ONLY-INTERNAL);
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT-READ-ONLY-INTERNAL);
+  border-width: var(--JDS-INPUT-FIELD-READ-ONLY-BORDER-WIDTH-INTERNAL);
+  border-color: var(--JDS-INPUT-FIELD-COLOR-BORDER-READ-ONLY-INTERNAL);
+  cursor: text;
+}
+.readOnly:hover, .readOnly:active {
+  border-width: var(--JDS-INPUT-FIELD-READ-ONLY-BORDER-WIDTH-INTERNAL);
+  background: var(--JDS-INPUT-FIELD-COLOR-BACKGROUND-READ-ONLY-INTERNAL);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../../src/components/fields/internal/InputGeneric/InputGeneric.module.scss%22,%22../../../../../src/components/styles/granularityMixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACGA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;ECiCA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;;ADzDA;EACE;EACA;;AAGF;EAKE;EACA;EACA;;AAGF;EACE;EACA;;AAGF;ECqJA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;ADvJF;ECIE;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;EAIA;;;AD1BA;EACE;EACA;EACA;;;AAIJ;EACE;;;AAGF;EACE;;AAEA;EAKE;EACA;;;AAIJ;EACE;EACA;EACA;EACA;EACA;;AAEA;EAEE;EACA%22,%22file%22:%22InputGeneric.module.css%22%7D */

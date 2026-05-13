@@ -1,0 +1,51 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.tooltip :global {
+  position: relative;
+  color: var(--JDS-TOOLTIP-COLOR-TEXT, var(--GW-TOOLTIP-COLOR));
+  border-radius: var(--JDS-TOOLTIP-BORDER-RADIUS, var(--GW-BORDER-RADIUS));
+  background-color: var(--JDS-TOOLTIP-COLOR-BACKGROUND, var(--GW-TOOLTIP-BACKGROUND-COLOR));
+  will-change: transform;
+  text-align: left;
+  box-shadow: var(--JDS-TOOLTIP-SHADOW, var(--JDS-ELEVATION-SHADOW-RAISED, var(--GW-SHADOW-2)));
+  overflow-wrap: break-word;
+  min-height: var(--JDS-TOOLTIP-MIN-HEIGHT, 0);
+  font-size: var(--JDS-TOOLTIP-FONT-SIZE, var(--JDS-FONT-LABEL-SMALL, var(--GW-FONT-SIZE-SUBTEXT)));
+  line-height: var(--JDS-TOOLTIP-LINE-HEIGHT, var(--GW-LINE-HEIGHT-SUBTEXT));
+}
+.tooltip :global a {
+  color: var(--JDS-TOOLTIP-COLOR-LINK-COLOR-TEXT, var(--GW-TOOLTIP-LINK-COLOR));
+  text-decoration: none;
+}
+.tooltip :global a:focus {
+  outline: none;
+  box-shadow: var(--JDS-TOOLTIP-LINK-SHADOW-FOCUS, var(--JDS-FOCUS-SHADOW-REGULAR, 0 0 0 2px var(--JDS-UTILITY-COLOR-SHADOW-FOCUS-REGULAR, var(--GW-FOCUS-COLOR-LIGHT))));
+}
+.tooltip :global a:hover {
+  color: var(--JDS-TOOLTIP-COLOR-LINK-COLOR-TEXT-HOVER, var(--GW-TOOLTIP-LINK-COLOR-HOVER));
+  text-decoration: underline;
+}
+.tooltip :global a:active {
+  color: var(--JDS-TOOLTIP-COLOR-LINK-COLOR-TEXT-ACTIVE, var(--GW-TOOLTIP-LINK-COLOR-ACTIVE));
+  text-decoration: none;
+}
+.tooltip :global .tippy-content {
+  white-space: normal;
+  padding: var(--JDS-TOOLTIP-PADDING, 5px 9px);
+  max-width: var(--JDS-TOOLTIP-MAX-WIDTH, 350px);
+}
+.tooltip[data-placement^=top] :global .tippy-arrow::before {
+  border-top-color: var(--JDS-TOOLTIP-COLOR-BACKGROUND, var(--GW-TOOLTIP-BACKGROUND-COLOR));
+}
+.tooltip[data-placement^=bottom] :global .tippy-arrow::before {
+  border-bottom-color: var(--JDS-TOOLTIP-COLOR-BACKGROUND, var(--GW-TOOLTIP-BACKGROUND-COLOR));
+}
+.tooltip[data-placement^=left] :global .tippy-arrow::before {
+  border-left-color: var(--JDS-TOOLTIP-COLOR-BACKGROUND, var(--GW-TOOLTIP-BACKGROUND-COLOR));
+}
+.tooltip[data-placement^=right] :global .tippy-arrow::before {
+  border-right-color: var(--JDS-TOOLTIP-COLOR-BACKGROUND, var(--GW-TOOLTIP-BACKGROUND-COLOR));
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/widgets/Tooltip/Tooltip.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACWE;EACE;EACA;EACA;EACA;EAIA;EACA;EACA;EAIA;EACA;EACA;EAIA;;AAEA;EACE;EAIA;;AAEA;EACE;EACA;;AAcJ;EACE;EAIA;;AAGF;EACE;EAIA;;AAGF;EACE;EACA;EACA;;AAOE;EACE;;AADF;EACE;;AADF;EACE;;AADF;EACE%22,%22file%22:%22Tooltip.module.css%22%7D */

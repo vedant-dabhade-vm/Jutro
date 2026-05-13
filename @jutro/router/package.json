@@ -1,0 +1,46 @@
+{
+  "name": "@jutro/router",
+  "description": "Provides router components for React",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@jutro/components": "10.10.10",
+    "@jutro/events": "10.10.10",
+    "@jutro/icons": "10.10.10",
+    "@jutro/layout": "10.10.10",
+    "@jutro/locale": "10.10.10",
+    "@jutro/logger": "10.10.10",
+    "@jutro/platform": "10.10.10",
+    "@jutro/prop-types": "10.10.10",
+    "@jutro/theme": "10.10.10",
+    "classnames": "2.5.1",
+    "fontfaceobserver": "2.3.0",
+    "lodash": "4.17.21",
+    "memoize-one": "6.0.0",
+    "prop-types": "15.8.1",
+    "react-focus-lock": "2.13.2",
+    "react-helmet-async": "2.0.5"
+  },
+  "peerDependencies": {
+    "@jutro/auth": "10.10.10",
+    "core-js": "3.39.0",
+    "history": "4.10.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-intl": "6.8.6",
+    "react-router-dom": "5.3.4",
+    "react-transition-group": "4.4.5"
+  },
+  "peerDependenciesMeta": {
+    "@jutro/auth": {
+      "optional": true
+    }
+  },
+  "sideEffects": false,
+  "engines": {},
+  "module": "./index.js"
+}

@@ -1,0 +1,63 @@
+/* stylelint-disable sh-waqar/declaration-use-variable */
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.dateHeader {
+  display: flex;
+  align-items: center;
+  margin: 0 var(--GW-SPACING-2);
+}
+
+.monthDropdownSelect {
+  flex: 3;
+}
+
+.yearDropdownSelect {
+  flex: 2;
+}
+* + .yearDropdownSelect {
+  margin-left: var(--GW-SPACING-2);
+}
+
+.monthDropdownSelect,
+.yearDropdownSelect {
+  border-radius: var(--GW-BORDER-RADIUS);
+}
+.monthDropdownSelect .control,
+.yearDropdownSelect .control {
+  border: none;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  text-align: left;
+  background-color: var(--GW-DATE-FIELD-MONTH-YEAR-CONTROLS-BACKGROUND-COLOR);
+}
+.monthDropdownSelect .control:hover,
+.yearDropdownSelect .control:hover {
+  background-color: var(--GW-DATE-FIELD-MONTH-YEAR-CONTROLS-BACKGROUND-COLOR-HOVER);
+}
+.monthDropdownSelect .controlFocused,
+.yearDropdownSelect .controlFocused {
+  background-color: var(--GW-DATE-FIELD-MONTH-YEAR-CONTROLS-BACKGROUND-COLOR-FOCUS);
+}
+.monthDropdownSelect .menu,
+.yearDropdownSelect .menu {
+  max-height: 13rem;
+  text-align: left;
+}
+.monthDropdownSelect .option,
+.yearDropdownSelect .option {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+.monthDropdownSelect .selectIcon,
+.yearDropdownSelect .selectIcon {
+  padding-left: 0;
+}
+
+.pickersWrapper {
+  display: flex;
+  flex: 1 1 auto;
+  margin: 0 var(--GW-SPACING-2);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../src/widgets/inputs/date/DateField/CustomHeader.module.scss%22,%22../../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;ACAA;AAAA;AAAA;ADGA;EACE;EACA;EACA;;;AAGF;EACE;;;AAGF;EACE;;AAEA;EACE;;;AAIJ;AAAA;EAEE;;AAEA;AAAA;EACE;EACA;EACA;EACA;EACA;;AAEA;AAAA;EACE;;AAMJ;AAAA;EACE;;AAKF;AAAA;EACE;EACA;;AAGF;AAAA;EACE;EACA;;AAGF;AAAA;EACE;;;AAIJ;EACE;EACA;EACA%22,%22file%22:%22CustomHeader.module.css%22%7D */

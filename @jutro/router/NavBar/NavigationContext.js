@@ -1,0 +1,1 @@
+import{createContext}from"react";import noop from"lodash/noop";export const NavigationContext=createContext({activeRoute:"",setActiveRoute:noop,isCollapsed:!1,expand:noop,collapse:noop});

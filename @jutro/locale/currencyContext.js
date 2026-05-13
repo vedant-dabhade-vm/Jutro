@@ -1,0 +1,1 @@
+import{createContext}from"react";import{getDefaultCurrency}from"./config";const CurrencyContext=createContext({get defaultCurrency(){return getDefaultCurrency()}});export const CurrencyContextProvider=CurrencyContext.Provider;export const CurrencyContextConsumer=CurrencyContext.Consumer;export default CurrencyContext;

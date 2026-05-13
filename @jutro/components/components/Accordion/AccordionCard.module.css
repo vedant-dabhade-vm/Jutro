@@ -1,0 +1,96 @@
+.accordionCard {
+  background-color: var(--JDS-ACCORDION-CARD-CONTENT-COLOR-BACKGROUND-INTERNAL);
+}
+
+.disabled {
+  opacity: var(--JDS-OPACITY-DISABLED-INTERNAL);
+  cursor: not-allowed;
+}
+
+.accordionFrame {
+  border-bottom: 1px solid var(--JDS-ACCORDION-ITEM-DIVIDER-COLOR-BORDER-INTERNAL);
+}
+.accordionFrame:first-child:not(:focus) {
+  border-top: 1px solid var(--JDS-ACCORDION-ITEM-DIVIDER-COLOR-BORDER-INTERNAL);
+}
+
+.cardHeader {
+  color: var(--JDS-ACCORDION-CARD-HEADER-TITLE-COLOR-TEXT-INTERNAL);
+  appearance: none;
+  width: 100%;
+  display: flex;
+  border: 1px solid transparent;
+  padding: var(--JDS-ACCORDION-CARD-HEADER-PADDING-INTERNAL);
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--JDS-FONT-LABEL-MEDIUM-STRONG-FONT-FAMILY-INTERNAL);
+  font-size: var(--JDS-FONT-LABEL-MEDIUM-STRONG-FONT-SIZE-INTERNAL);
+  font-weight: var(--JDS-FONT-LABEL-MEDIUM-STRONG-FONT-WEIGHT-INTERNAL);
+  line-height: var(--JDS-FONT-LABEL-MEDIUM-STRONG-LINE-HEIGHT-INTERNAL);
+  align-items: center;
+  min-height: var(--JDS-ACCORDION-CARD-HEADER-HEIGHT-INTERNAL);
+  background-color: var(--JDS-ACCORDION-CARD-HEADER-COLOR-BACKGROUND-INTERNAL);
+}
+.cardHeader:focus {
+  outline: none;
+  box-shadow: var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL);
+  position: relative;
+}
+.cardHeader:focus.focusDividerVisible {
+  border: 1px solid var(--JDS-COLOR-BORDER-FOCUS-INTERNAL);
+}
+.cardHeader:hover:not(:disabled) {
+  background-color: var(--JDS-ACCORDION-CARD-HEADER-COLOR-BACKGROUND-HOVER-INTERNAL);
+  color: var(--JDS-ACCORDION-CARD-HEADER-TITLE-COLOR-TEXT-HOVER-INTERNAL);
+}
+.cardHeader:hover:not(:disabled) .chevron {
+  fill: var(--JDS-ACCORDION-CARD-HEADER-COLOR-ACTION-ICON-HOVER-INTERNAL);
+}
+.cardHeader:disabled {
+  cursor: not-allowed;
+  opacity: var(--JDS-OPACITY-DISABLED-INTERNAL);
+}
+.cardHeader:active:not(:disabled) {
+  background-color: var(--JDS-ACCORDION-CARD-HEADER-COLOR-BACKGROUND-ACTIVE-INTERNAL);
+  color: var(--JDS-ACCORDION-CARD-HEADER-TITLE-COLOR-TEXT-ACTIVE-INTERNAL);
+}
+.cardHeader:active:not(:disabled) .chevron {
+  fill: var(--JDS-ACCORDION-CARD-HEADER-COLOR-ACTION-ICON-ACTIVE-INTERNAL);
+}
+
+.contentContainer {
+  padding: var(--JDS-ACCORDION-CARD-CONTENT-PADDING-INTERNAL);
+}
+
+.headerContentContainer {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.headerTitle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.chevron {
+  transition-duration: var(--JDS-DURATION-MODERATE-INTERNAL);
+  transition-property: transform;
+  transform-origin: center;
+  outline: none;
+  fill: var(--JDS-ACCORDION-CARD-HEADER-COLOR-ACTION-ICON-INTERNAL);
+}
+.chevron:first-child {
+  margin-right: var(--JDS-ACCORDION-CARD-HEADER-GAP-INTERNAL);
+}
+.chevron:last-child {
+  margin-left: var(--JDS-ACCORDION-CARD-HEADER-GAP-INTERNAL);
+}
+
+.chevronOpened {
+  transform: rotate(90deg);
+  transition-duration: var(--JDS-DURATION-MODERATE-INTERNAL);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../src/components/Accordion/AccordionCard.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;;;AAGF;EACE;EACA;;;AAGF;EACE;;AAGA;EACE;;;AAKJ;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;EACA;EACA;;AAEA;EACE;;AAKF;EACE;EAGA;;AAEA;EACE;;AAKN;EACE;EACA;;AAIA;EACE;EAGA;;AAEA;EACE;;;AAQR;EACE;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;;AAEA;EACE;;AAGF;EACE;;;AAIJ;EACE;EACA%22,%22file%22:%22AccordionCard.module.css%22%7D */

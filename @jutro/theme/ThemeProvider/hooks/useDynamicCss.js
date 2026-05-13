@@ -1,0 +1,1 @@
+import{useEffect}from"react";import{DynamicStyleSheet}from"../../DynamicStyleSheet";export const useDynamicCss=styles=>{useEffect((()=>{if(!styles)return()=>{};const customStyleSheet=new DynamicStyleSheet;return customStyleSheet.mount(),customStyleSheet.applyRules(styles),()=>{customStyleSheet.styleTag&&customStyleSheet.unmount()}}),[styles])};

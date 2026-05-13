@@ -1,0 +1,42 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.stepper {
+  display: flex;
+  align-items: center;
+}
+
+.hidden {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+}
+
+.input {
+  text-align: center;
+  padding: 0;
+  width: var(--GW-STEPPER-FIELD-WIDTH);
+  margin-right: var(--GW-SPACING-2);
+  margin-left: var(--GW-SPACING-2);
+  appearance: textfield;
+  font-size: var(--GW-FONT-SIZE-INPUT);
+  line-height: var(--GW-LINE-HEIGHT-INPUT);
+}
+.input:focus {
+  background-color: var(--JDS-INPUT-FIELD-COLOR-BACKGROUND, var(--GW-FIELD-COMPONENT-BACKGROUND-COLOR));
+}
+.input:not(:focus) {
+  border: none;
+  text-overflow: ellipsis;
+}
+.input::-webkit-outer-spin-button, .input::-webkit-inner-spin-button {
+  appearance: none;
+  margin: 0;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/widgets/inputs/StepperField/StepperField.module.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22,%22../../../../../../node_modules/@jutro/theme/assets/sass/mixins/typography-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;EACA;;;AAGF;ECuBE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;AD1BF;EACE;EACA;EACA;EACA;EACA;EACA;EE6BA;EACA;;AF1BA;EACE;;AAMF;EACE;EACA;;AAGF;EAEE;EACA%22,%22file%22:%22StepperField.module.css%22%7D */

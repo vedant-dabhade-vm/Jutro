@@ -1,0 +1,33 @@
+import React from 'react';
+import { InputRef } from '../types';
+export declare const ToggleButtonGroup: React.ForwardRefExoticComponent<{
+    initialValue?: string | undefined;
+    value?: string | null | undefined;
+    onChange?: import("../../..").FieldOnChangeProp<React.ChangeEvent<HTMLInputElement>, string, undefined> | undefined;
+    className?: string | undefined;
+    label: import("@jutro/prop-types").IntlMessageShape;
+    labelPosition?: "left" | "top" | undefined;
+    secondaryLabel?: import("@jutro/prop-types").IntlMessageShape | undefined;
+    tooltip?: import("@jutro/prop-types").FieldsTooltipShape | undefined;
+    stateMessages?: import("../internal/FieldMessage/types").StateMessages | undefined;
+    id?: string | undefined;
+    hideLabel?: boolean | undefined;
+    required?: boolean | undefined;
+    disabled?: boolean | undefined;
+    displayOnly?: boolean | undefined;
+} & Omit<React.FieldsetHTMLAttributes<HTMLFieldSetElement>, "readOnly" | keyof {
+    initialValue?: string | undefined;
+    value?: string | null | undefined;
+    onChange?: import("../../..").FieldOnChangeProp<React.ChangeEvent<HTMLInputElement>, string, undefined> | undefined;
+    className?: string | undefined;
+    label: import("@jutro/prop-types").IntlMessageShape;
+    labelPosition?: "left" | "top" | undefined;
+    secondaryLabel?: import("@jutro/prop-types").IntlMessageShape | undefined;
+    tooltip?: import("@jutro/prop-types").FieldsTooltipShape | undefined;
+    stateMessages?: import("../internal/FieldMessage/types").StateMessages | undefined;
+    id?: string | undefined;
+    hideLabel?: boolean | undefined;
+    required?: boolean | undefined;
+    disabled?: boolean | undefined;
+    displayOnly?: boolean | undefined;
+}> & React.RefAttributes<InputRef>>;

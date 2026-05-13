@@ -1,0 +1,1 @@
+import{isMonthAfter}from"../../../internal/utils/isDateAfter";import{isMonthBefore}from"../../../internal/utils/isDateBefore";import{isJutroMonth}from"../../../internal/utils/typeGuards";export const isMonthInRange=(value,minMonth,maxMonth)=>!!isJutroMonth(value)&&(!isMonthBefore(value,minMonth)&&!isMonthAfter(value,maxMonth));

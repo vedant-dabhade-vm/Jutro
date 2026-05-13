@@ -1,0 +1,22 @@
+.collection {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex: 1;
+  gap: var(--JDS-TAG-CONTAINER-GAP, var(--GW-SPACING-3));
+  margin: var(--JDS-TAG-COLLECTION-MARGIN, 0);
+  overflow: hidden;
+}
+.collection.expanded {
+  flex-wrap: wrap;
+}
+
+.collectionTag {
+  gap: var(--JDS-TAG-COLLAPSED-GAP);
+  padding: var(--JDS-TAG-COLLAPSED-PADDING, var(--GW-SPACING-1) 0);
+}
+.collectionTag:last-of-type {
+  margin-right: var(--GW-SPACING-3);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../src/widgets/TagCollection/TagCollection.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAGA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;;;AAIJ;EACE;EAGA;;AAGA;EACE%22,%22file%22:%22TagCollection.module.css%22%7D */

@@ -1,0 +1,10 @@
+{{!-- {{Common js docs partial found in templates/common/jsDocsArray.ts.handlebars}} --}}
+{{> jsDocsArrayPartial }}
+{{!-- {{Common method partial found in templates/common/methodArray.ts.handlebars}} --}}
+{{> methodArrayPartial }} {
+        const { backendUrl, restService } = getSdkConfig();
+        const apiBaseUrl = getApiBaseUrl(backendUrl);
+        const getArrayUrl = `${apiBaseUrl}{{methodUrl}}`;
+
+        return apiGetArray<Array<{{resourceType}}>>(restService, getArrayUrl, opts, unwrapper, restService.anonymousTokenStorage?.getAccessToken());
+    }

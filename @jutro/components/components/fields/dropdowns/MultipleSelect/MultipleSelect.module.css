@@ -1,0 +1,6 @@
+.container {
+  height: auto;
+  min-height: var(--JDS-INPUT-FIELD-HEIGHT-INTERNAL);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../src/components/fields/dropdowns/MultipleSelect/MultipleSelect.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EACA%22,%22file%22:%22MultipleSelect.module.css%22%7D */

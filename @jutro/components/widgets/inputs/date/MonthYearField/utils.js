@@ -1,0 +1,1 @@
+const PART_TYPES_MAP={year:"y",month:"M"};export function getMonthDatePatternFromLocale(locale){return new Intl.DateTimeFormat(locale.code||"en",{month:"2-digit",year:"numeric"}).formatToParts(new Date("1970-01-02T00:00")).reduce(((acc,_ref)=>{let type=_ref.type,value=_ref.value;return type in PART_TYPES_MAP?acc+PART_TYPES_MAP[type].repeat(value.length):acc+value}),"")}

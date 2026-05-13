@@ -1,0 +1,1 @@
+Object.defineProperty(exports,"__esModule",{value:!0}),exports.shadow=void 0;exports.shadow=_ref=>"boxShadow"===_ref.type;

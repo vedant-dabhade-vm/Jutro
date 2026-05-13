@@ -1,0 +1,1 @@
+import{useContext}from"react";import{JutroThemeContext}from"../Contexts";export const useTheme=()=>useContext(JutroThemeContext);

@@ -1,0 +1,111 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.burgerMenu {
+  display: block;
+}
+
+.burgerButton {
+  width: var(--GW-BURGER-MENU-BUTTON-SIZE);
+  height: var(--GW-BURGER-MENU-BUTTON-SIZE);
+}
+
+.burgerButtonIcon {
+  font-size: calc(var(--GW-BURGER-MENU-BUTTON-SIZE) * 0.75);
+}
+
+.burgerSidebar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: all var(--GW-ANIMATION-DURATION) ease 0s;
+  height: var(--GW-BURGER-SIDEBAR-HEIGHT);
+  background: var(--GW-BURGER-SIDEBAR-BACKGROUND-COLOR);
+  z-index: var(--GW-BURGER-SIDEBAR-Z-INDEX);
+  width: var(--GW-BURGER-SIDEBAR-WIDTH);
+  overflow: auto;
+}
+.burgerSidebar.isClosed {
+  overflow: hidden;
+  visibility: hidden;
+  width: 0;
+}
+
+.backdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--GW-BURGER-SIDEBAR-BACKDROP-BACKGROUND-COLOR);
+  z-index: var(--GW-Z-INDEX-3);
+  transition: var(--GW-ANIMATION-DURATION);
+  opacity: 1;
+  visibility: visible;
+}
+.backdrop.isClosed {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.navigationContent .sidebarItem,
+.sidebarItem {
+  width: 100%;
+  padding: 0.5rem 1.5rem;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  color: var(--GW-BURGER-SIDEBAR-COLOR);
+  font-size: var(--GW-FONT-SIZE-BODY);
+  line-height: var(--GW-LINE-HEIGHT-BODY);
+}
+.navigationContent .sidebarItem.sidebarItemInteractive,
+.sidebarItem.sidebarItemInteractive {
+  cursor: pointer;
+}
+.navigationContent .sidebarItem.sidebarItemInteractive:hover,
+.sidebarItem.sidebarItemInteractive:hover {
+  background-color: var(--GW-BURGER-SIDEBAR-BACKGROUND-COLOR-HOVER);
+}
+.navigationContent .sidebarItem.sidebarItemInteractive:focus,
+.sidebarItem.sidebarItemInteractive:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-BURGER-SIDEBAR-FOCUS);
+  color: var(--GW-BURGER-SIDEBAR-COLOR);
+  background-color: var(--GW-BURGER-SIDEBAR-FOCUS);
+}
+.navigationContent .sidebarItem.sidebarItemInteractive:active,
+.sidebarItem.sidebarItemInteractive:active {
+  background-color: var(--GW-BURGER-SIDEBAR-BACKGROUND-COLOR-ACTIVE);
+}
+
+.sidebarSeparator {
+  border-top: 1px solid var(--GW-SEPARATOR-COLOR);
+  margin: 0.5rem 1.25rem;
+}
+
+.sidebarHeader {
+  padding-top: var(--GW-LAYOUT-4);
+  justify-content: space-between;
+}
+.sidebarHeader .menu {
+  font-size: var(--GW-FONT-SIZE-H3);
+  line-height: var(--GW-LINE-HEIGHT-H3);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+}
+
+.burgerAppSwitcherButtonTitle {
+  min-width: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-left: var(--GW-SPACING-4);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../src/BurgerMenu/BurgerMenu.module.scss%22,%22../../../../node_modules/@jutro/theme/assets/sass/mixins/typography-mixins.scss%22,%22../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EAEE;;;AAMF;EACE;EACA;;;AAIF;EACE;;;AASF;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;EACA;EACA;;;AAIJ;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;EACA;;;AAQJ;AAAA;EAEE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;ECrDA;EACA;;ADwDA;AAAA;EACE;;AAEA;AAAA;EACE;;AErFJ;AAAA;EAUA;EAKE,YAPU;EFiFR;EACA;;AAGF;AAAA;EACE;;;AAKN;EACE;EACA;;;AAGF;EACE;EACA;;AAEA;ECnGA;EACA;EDqGE;;;AAIJ;EACE;EACA;EACA;EACA;EACA%22,%22file%22:%22BurgerMenu.module.css%22%7D */

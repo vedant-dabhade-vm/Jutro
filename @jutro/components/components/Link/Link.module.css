@@ -1,0 +1,99 @@
+.link {
+  display: inline;
+  color: var(--JDS-COLOR-TEXT-LINK-DEFAULT-INTERNAL);
+  text-decoration: none;
+  border-radius: var(--JDS-LINK-BORDER-RADIUS, var(--JDS-BORDER-RADIUS-REGULAR-INTERNAL));
+  outline: none;
+  cursor: pointer;
+  vertical-align: baseline;
+  font-family: var(--JDS-FONT-LINK-DEFAULT-FONT-FAMILY-INTERNAL);
+  font-size: var(--JDS-FONT-LINK-DEFAULT-FONT-SIZE-INTERNAL);
+  font-weight: var(--JDS-FONT-LINK-DEFAULT-FONT-WEIGHT-INTERNAL);
+  letter-spacing: var(--JDS-FONT-LINK-DEFAULT-LETTER-SPACING-INTERNAL);
+  line-height: var(--JDS-FONT-LINK-DEFAULT-LINE-HEIGHT-INTERNAL);
+  text-decoration: var(--JDS-FONT-LINK-DEFAULT-TEXT-DECORATION-INTERNAL);
+  text-transform: var(--JDS-FONT-LINK-DEFAULT-TEXT-CASE-INTERNAL);
+}
+.link:focus {
+  outline: none;
+  box-shadow: var(--JDS-LINK-SHADOW-FOCUS, var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL));
+}
+.link:focus .text {
+  text-decoration: underline;
+}
+.link:visited {
+  color: var(--JDS-COLOR-TEXT-LINK-VISITED-INTERNAL);
+}
+.link:hover {
+  color: var(--JDS-COLOR-TEXT-LINK-HOVER-INTERNAL);
+}
+.link:active {
+  color: var(--JDS-COLOR-TEXT-LINK-ACTIVE-INTERNAL);
+}
+.link.disabled, .link.disabled:link, .link.disabled:visited, .link.disabled:hover, .link.disabled:active, .link.disabled:focus {
+  opacity: var(--JDS-LINK-OPACITY-DISABLED, var(--JDS-OPACITY-DISABLED-INTERNAL));
+  color: var(--JDS-COLOR-TEXT-LINK-DEFAULT-INTERNAL);
+  cursor: not-allowed;
+  user-select: none;
+  pointer-events: none;
+}
+.link.disabled .text, .link.disabled:link .text, .link.disabled:visited .text, .link.disabled:hover .text, .link.disabled:active .text, .link.disabled:focus .text {
+  text-decoration: none;
+}
+
+.icon {
+  margin: var(--JDS-LINK-ICON-MARGIN, 0 var(--JDS-SPACE-2-INTERNAL));
+  font-size: var(--JDS-LINK-ICON-SIZE, var(--GW-ICON-FONT-SIZE-1));
+  line-height: var(--JDS-LINK-ICON-SIZE, var(--JDS-ICON-SIZE-SMALL, var(--GW-ICON-LINE-HEIGHT)));
+  color: var(--JDS-COLOR-ICON-LINK-DEFAULT-INTERNAL);
+}
+.icon:active {
+  color: var(--JDS-COLOR-ICON-LINK-ACTIVE-INTERNAL);
+}
+.icon:hover {
+  color: var(--JDS-COLOR-ICON-LINK-HOVER-INTERNAL);
+}
+.icon:visited {
+  color: var(--JDS-COLOR-ICON-LINK-VISITED-INTERNAL);
+}
+
+.text {
+  text-decoration: none;
+}
+.text:hover {
+  font-family: var(--JDS-FONT-LINK-HOVER-FONT-FAMILY-INTERNAL);
+  font-size: var(--JDS-FONT-LINK-HOVER-FONT-SIZE-INTERNAL);
+  font-weight: var(--JDS-FONT-LINK-HOVER-FONT-WEIGHT-INTERNAL);
+  letter-spacing: var(--JDS-FONT-LINK-HOVER-LETTER-SPACING-INTERNAL);
+  line-height: var(--JDS-FONT-LINK-HOVER-LINE-HEIGHT-INTERNAL);
+  text-decoration: var(--JDS-FONT-LINK-HOVER-TEXT-DECORATION-INTERNAL);
+  text-transform: var(--JDS-FONT-LINK-HOVER-TEXT-CASE-INTERNAL);
+}
+.text:active {
+  font-family: var(--JDS-FONT-LINK-ACTIVE-FONT-FAMILY-INTERNAL);
+  font-size: var(--JDS-FONT-LINK-ACTIVE-FONT-SIZE-INTERNAL);
+  font-weight: var(--JDS-FONT-LINK-ACTIVE-FONT-WEIGHT-INTERNAL);
+  letter-spacing: var(--JDS-FONT-LINK-ACTIVE-LETTER-SPACING-INTERNAL);
+  line-height: var(--JDS-FONT-LINK-ACTIVE-LINE-HEIGHT-INTERNAL);
+  text-decoration: var(--JDS-FONT-LINK-ACTIVE-TEXT-DECORATION-INTERNAL);
+  text-transform: var(--JDS-FONT-LINK-ACTIVE-TEXT-CASE-INTERNAL);
+}
+.text:visited {
+  font-family: var(--JDS-FONT-LINK-VISITED-FONT-FAMILY-INTERNAL);
+  font-size: var(--JDS-FONT-LINK-VISITED-FONT-SIZE-INTERNAL);
+  font-weight: var(--JDS-FONT-LINK-VISITED-FONT-WEIGHT-INTERNAL);
+  letter-spacing: var(--JDS-FONT-LINK-VISITED-LETTER-SPACING-INTERNAL);
+  line-height: var(--JDS-FONT-LINK-VISITED-LINE-HEIGHT-INTERNAL);
+  text-decoration: var(--JDS-FONT-LINK-VISITED-TEXT-DECORATION-INTERNAL);
+  text-transform: var(--JDS-FONT-LINK-VISITED-TEXT-CASE-INTERNAL);
+}
+
+.left {
+  margin-left: 0;
+}
+
+.right {
+  margin-right: 0;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../src/components/Link/Link.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAgBA;EACE;EACA;EACA;EACA;EAIA;EACA;EACA;EAnBA;EACA;EACA;EACA;EACA;EACA;EACA;;AAiBA;EACE;EACA;;AAKA;EACE;;AAIJ;EACE;;AAGF;EACE;;AAGF;EACE;;AAIA;EAME;EAIA;EACA;EACA;EACA;;AAEA;EACE;;;AAMR;EACE;EACA;EACA;EAIA;;AAEA;EACE;;AAGF;EACE;;AAGF;EACE;;;AAIJ;EACE;;AAEA;EA/FA;EACA;EACA;EACA;EACA;EACA;EACA;;AA6FA;EAnGA;EACA;EACA;EACA;EACA;EACA;EACA;;AAiGA;EAvGA;EACA;EACA;EACA;EACA;EACA;EACA;;;AAsGF;EACE;;;AAGF;EACE%22,%22file%22:%22Link.module.css%22%7D */

@@ -1,0 +1,1 @@
+export const convertToNativeDate=value=>{const _value$year=value.year,year=void 0===_value$year?1970:_value$year,_value$month=value.month,month=void 0===_value$month?1:_value$month,_value$day=value.day;return new Date(year,month-1,void 0===_value$day?1:_value$day)};

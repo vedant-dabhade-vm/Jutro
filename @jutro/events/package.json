@@ -1,0 +1,22 @@
+{
+  "name": "@jutro/events",
+  "description": "Provides analytics utilities",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@datadog/browser-logs": "5.33.0",
+    "@jutro/config": "10.10.10",
+    "@jutro/logger": "10.10.10",
+    "lodash": "4.17.21"
+  },
+  "peerDependencies": {
+    "core-js": "3.39.0"
+  },
+  "sideEffects": false,
+  "engines": {},
+  "module": "./index.js"
+}

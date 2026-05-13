@@ -1,0 +1,143 @@
+.switchContainer {
+  position: relative;
+}
+
+.switch {
+  display: flex;
+  width: var(--JDS-SWITCH-WIDTH-INTERNAL);
+  height: var(--JDS-SWITCH-HEIGHT-INTERNAL);
+  border-radius: var(--JDS-SWITCH-TRACK-BORDER-RADIUS-INTERNAL);
+  border-width: var(--JDS-SWITCH-TRACK-BORDER-WIDTH, 0);
+  border-color: var(--JDS-SWITCH-TRACK-COLOR-BORDER, transparent);
+  border-style: solid;
+  padding: var(--JDS-SWITCH-PADDING-INTERNAL);
+  background-color: var(--JDS-SWITCH-TRACK-COLOR-BACKGROUND-OFF-INTERNAL);
+  transition: var(--JDS-SWITCH-TRANSITION-DURATION, var(--JDS-DURATION-MODERATE-INTERNAL)) background-color;
+  box-shadow: var(--JDS-SWITCH-TRACK-SHADOW-OFF);
+  user-select: none;
+  pointer-events: none;
+}
+.switchInput:focus + .switch {
+  border-color: var(--JDS-SWITCH-TRACK-COLOR-BORDER-OFF-FOCUS);
+  background-color: var(--JDS-SWITCH-TRACK-COLOR-BACKGROUND-OFF-FOCUS, var(--JDS-SWITCH-TRACK-COLOR-BACKGROUND-OFF-INTERNAL));
+  box-shadow: var(--JDS-SWITCH-TRACK-SHADOW-OFF-FOCUS, var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL));
+}
+.switchInput:hover + .switch {
+  border-color: var(--JDS-SWITCH-TRACK-COLOR-BORDER-OFF-HOVER);
+  background-color: var(--JDS-SWITCH-TRACK-COLOR-BACKGROUND-OFF-HOVER-INTERNAL);
+  box-shadow: var(--JDS-SWITCH-TRACK-SHADOW-OFF-HOVER, var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL));
+}
+.switchInput:active + .switch {
+  border-color: var(--JDS-SWITCH-TRACK-COLOR-BORDER-OFF-ACTIVE);
+  background-color: var(--JDS-SWITCH-TRACK-COLOR-BACKGROUND-OFF-ACTIVE-INTERNAL);
+  box-shadow: var(--JDS-SWITCH-TRACK-SHADOW-OFF-ACTIVE, var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL));
+}
+.switchInput:checked + .switch {
+  border-color: var(--JDS-SWITCH-TRACK-COLOR-BORDER-ON);
+  background-color: var(--JDS-SWITCH-TRACK-COLOR-BACKGROUND-ON-INTERNAL);
+  box-shadow: var(--JDS-SWITCH-TRACK-SHADOW-ON);
+}
+.switchInput:checked:focus + .switch {
+  border-color: var(--JDS-SWITCH-TRACK-COLOR-BORDER-ON-FOCUS);
+  background-color: var(--JDS-SWITCH-TRACK-COLOR-BACKGROUND-ON-FOCUS, var(--JDS-SWITCH-TRACK-COLOR-BACKGROUND-ON-INTERNAL));
+  box-shadow: var(--JDS-SWITCH-TRACK-SHADOW-ON-FOCUS, var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL));
+}
+.switchInput:checked:hover + .switch {
+  border-color: var(--JDS-SWITCH-TRACK-COLOR-BORDER-ON-HOVER);
+  background-color: var(--JDS-SWITCH-TRACK-COLOR-BACKGROUND-ON-HOVER-INTERNAL);
+  box-shadow: var(--JDS-SWITCH-TRACK-SHADOW-ON-HOVER, var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL));
+}
+.switchInput:checked:active + .switch {
+  border-color: var(--JDS-SWITCH-TRACK-COLOR-BORDER-ON-ACTIVE);
+  background-color: var(--JDS-SWITCH-TRACK-COLOR-BACKGROUND-ON-ACTIVE-INTERNAL);
+  box-shadow: var(--JDS-SWITCH-TRACK-SHADOW-ON-ACTIVE, var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL));
+}
+.switchInput:disabled + .switch {
+  opacity: var(--JDS-SWITCH-OPACITY-DISABLED, var(--JDS-OPACITY-DISABLED-INTERNAL));
+  box-shadow: none;
+  border-color: var(--JDS-SWITCH-TRACK-COLOR-BORDER);
+  background-color: var(--JDS-SWITCH-TRACK-COLOR-BACKGROUND-OFF-INTERNAL);
+}
+
+.switchInput {
+  position: absolute;
+  border: 0;
+  margin: 0;
+  opacity: 0;
+  padding: 0;
+  inset: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
+.switchInput:focus + .switch .handle {
+  border-color: var(--JDS-SWITCH-HANDLE-COLOR-BORDER-OFF-FOCUS);
+  background-color: var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND-OFF-FOCUS, var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND-INTERNAL));
+  box-shadow: var(--JDS-SWITCH-HANDLE-SHADOW-OFF-FOCUS);
+}
+.switchInput:hover + .switch .handle {
+  border-color: var(--JDS-SWITCH-HANDLE-COLOR-BORDER-OFF-HOVER);
+  background-color: var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND-OFF-HOVER, var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND-INTERNAL));
+  box-shadow: var(--JDS-SWITCH-HANDLE-SHADOW-OFF-HOVER);
+}
+.switchInput:active + .switch .handle {
+  border-color: var(--JDS-SWITCH-HANDLE-COLOR-BORDER-OFF-ACTIVE);
+  background-color: var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND-OFF-ACTIVE, var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND-INTERNAL));
+  box-shadow: var(--JDS-SWITCH-HANDLE-SHADOW-OFF-ACTIVE);
+}
+.switchInput:checked + .switch .handle {
+  border-color: var(--JDS-SWITCH-HANDLE-COLOR-BORDER-ON);
+  background-color: var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND-ON, var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND-INTERNAL));
+  box-shadow: var(--JDS-SWITCH-HANDLE-SHADOW-ON);
+}
+.switchInput:checked:focus + .switch .handle {
+  border-color: var(--JDS-SWITCH-HANDLE-COLOR-BORDER-ON-FOCUS);
+  background-color: var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND-ON-FOCUS, var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND-INTERNAL));
+  box-shadow: var(--JDS-SWITCH-HANDLE-SHADOW-ON-FOCUS);
+}
+.switchInput:checked:hover + .switch .handle {
+  border-color: var(--JDS-SWITCH-HANDLE-COLOR-BORDER-ON-HOVER);
+  background-color: var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND-ON-HOVER, var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND-INTERNAL));
+  box-shadow: var(--JDS-SWITCH-HANDLE-SHADOW-ON-HOVER);
+}
+.switchInput:checked:active + .switch .handle {
+  border-color: var(--JDS-SWITCH-HANDLE-COLOR-BORDER-ON-ACTIVE);
+  background-color: var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND-ON-ACTIVE, var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND-INTERNAL));
+  box-shadow: var(--JDS-SWITCH-HANDLE-SHADOW-ON-ACTIVE);
+}
+.switchInput:disabled {
+  cursor: not-allowed;
+}
+
+.handle {
+  width: var(--JDS-SWITCH-HANDLE-SIZE-INTERNAL);
+  height: var(--JDS-SWITCH-HANDLE-SIZE-INTERNAL);
+  border-width: var(--JDS-SWITCH-HANDLE-BORDER-WIDTH, 0);
+  border-color: var(--JDS-SWITCH-HANDLE-COLOR-BORDER, transparent);
+  border-style: solid;
+  border-radius: var(--JDS-SWITCH-HANDLE-BORDER-RADIUS-INTERNAL);
+  background-color: var(--JDS-SWITCH-HANDLE-COLOR-BACKGROUND-INTERNAL);
+  transition: var(--JDS-SWITCH-TRANSITION-DURATION, var(--JDS-DURATION-MODERATE-INTERNAL)) transform;
+}
+
+.handleChecked {
+  transform: translateX(calc(var(--JDS-SWITCH-WIDTH-INTERNAL) - var(--JDS-SWITCH-HANDLE-SIZE-INTERNAL) - var(--JDS-SWITCH-PADDING-INTERNAL) * 2));
+}
+
+.labelDisabled {
+  cursor: not-allowed;
+}
+
+.fieldLayoutLabel {
+  align-self: center;
+  min-height: initial;
+}
+
+.fieldLayoutLabelTop {
+  width: fit-content;
+}
+
+.fieldLayoutInputLabelLeft {
+  width: fit-content;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../src/components/Switch/Switch.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AA6CA;EACE;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EAKA;EACA;EACA;;AAEA;EACE;EACA;EAIA;;AAMF;EACE;EACA;EAGA;;AAMF;EACE;EACA;EAGA;;AAMF;EACE;EACA;EACA;;AAGF;EACE;EACA;EAIA;;AAMF;EACE;EACA;EAGA;;AAMF;EACE;EACA;EAGA;;AAMF;EACE;EAIA;EACA;EACA;;;AAIJ;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;EACA;EAIA;;AAGF;EACE;EACA;EAIA;;AAGF;EACE;EACA;EAIA;;AAGF;EACE;EACA;EAIA;;AAGF;EACE;EACA;EAIA;;AAGF;EACE;EACA;EAIA;;AAGF;EACE;EACA;EAIA;;AAGF;EACE;;;AAIJ;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;AAOF;EAOE;;;AAGF;EACE;;;AAGF;EACE;EACA;;;AAGF;EACE;;;AAGF;EACE%22,%22file%22:%22Switch.module.css%22%7D */

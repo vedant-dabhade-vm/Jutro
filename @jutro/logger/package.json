@@ -1,0 +1,21 @@
+{
+  "name": "@jutro/logger",
+  "description": "Provides logger for Jutro",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@jutro/config": "10.10.10",
+    "loglevel": "1.9.2",
+    "loglevel-plugin-prefix": "0.8.4"
+  },
+  "peerDependencies": {
+    "core-js": "3.39.0"
+  },
+  "sideEffects": false,
+  "engines": {},
+  "module": "./index.js"
+}

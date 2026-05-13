@@ -1,0 +1,54 @@
+.empty {
+  display: none !important;
+  margin: 0;
+}
+
+.svgIcon {
+  font-size: 1.25rem;
+  fill: currentcolor;
+  height: 1em;
+  width: 1em;
+  box-sizing: content-box;
+}
+
+:global(.mir).iconSize1 {
+  min-height: 1em;
+  min-width: 1em;
+  line-height: var(--JDS-ICON-SIZE-SMALL, var(--GW-ICON-LINE-HEIGHT));
+  font-size: var(--JDS-ICON-SIZE-SMALL, var(--GW-ICON-FONT-SIZE-1));
+}
+:global(.mir).iconSize2 {
+  min-height: 1em;
+  min-width: 1em;
+  line-height: var(--JDS-ICON-SIZE-MEDIUM, var(--GW-ICON-LINE-HEIGHT));
+  font-size: var(--JDS-ICON-SIZE-MEDIUM, var(--GW-ICON-FONT-SIZE-2));
+}
+:global(.mir).iconSize3 {
+  min-height: 1em;
+  min-width: 1em;
+  line-height: var(--JDS-ICON-SIZE-LARGE, var(--GW-ICON-LINE-HEIGHT));
+  font-size: var(--JDS-ICON-SIZE-LARGE, var(--GW-ICON-FONT-SIZE-3));
+}
+
+.iconSize1 {
+  min-height: 1em;
+  min-width: 1em;
+  line-height: var(--JDS-ICON-SIZE-SMALL, var(--GW-ICON-LINE-HEIGHT));
+  font-size: var(--JDS-ICON-SIZE-SMALL, var(--GW-ICON-FONT-SIZE-1));
+}
+
+.iconSize2 {
+  min-height: 1em;
+  min-width: 1em;
+  line-height: var(--JDS-ICON-SIZE-MEDIUM, var(--GW-ICON-LINE-HEIGHT));
+  font-size: var(--JDS-ICON-SIZE-MEDIUM, var(--GW-ICON-FONT-SIZE-2));
+}
+
+.iconSize3 {
+  min-height: 1em;
+  min-width: 1em;
+  line-height: var(--JDS-ICON-SIZE-LARGE, var(--GW-ICON-LINE-HEIGHT));
+  font-size: var(--JDS-ICON-SIZE-LARGE, var(--GW-ICON-FONT-SIZE-3));
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../src/widgets/Icon/Icon.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EAGE;EACA;;;AAKF;EACE,WAHU;EAIV;EACA;EACA;EACA;;;AAIA;EACE;EACA;EACA;EACA;;AAGF;EACE;EACA;EACA;EACA;;AAGF;EACE;EACA;EACA;EACA;;;AAIJ;EACE;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;EACA%22,%22file%22:%22Icon.module.css%22%7D */

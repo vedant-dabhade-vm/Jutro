@@ -1,0 +1,1 @@
+import{useEffect}from"react";import{logDeprecationMessage}from"@jutro/platform";export const useThemeDeprecationWarning=config=>{const _ref=config||{},name=_ref.name,dropTarget=_ref.dropTarget;useEffect((()=>{dropTarget&&logDeprecationMessage("ThemeProvider: ".concat(name," Theme"),void 0,void 0,dropTarget)}),[name,dropTarget])};

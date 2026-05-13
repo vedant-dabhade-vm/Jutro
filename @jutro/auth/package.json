@@ -1,0 +1,26 @@
+{
+  "name": "@jutro/auth",
+  "description": "Provides authentication components and context",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@axa-fr/oidc-client": "7.23.1",
+    "@jutro/config": "10.10.10",
+    "@jutro/logger": "10.10.10",
+    "@jutro/platform": "10.10.10",
+    "@okta/okta-auth-js": "7.8.1",
+    "lodash": "4.17.21"
+  },
+  "peerDependencies": {
+    "core-js": "3.39.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "sideEffects": false,
+  "engines": {},
+  "module": "./index.js"
+}

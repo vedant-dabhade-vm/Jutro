@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({expandButton:{id:"jutro-components.fields.ComboboxGeneric.expandButton",defaultMessage:"Expand button"}});

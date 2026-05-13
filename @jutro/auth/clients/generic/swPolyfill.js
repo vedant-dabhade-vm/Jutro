@@ -1,0 +1,1 @@
+export const swPolyfill=()=>{var _globalThis$window;if(!(null===(_globalThis$window=globalThis.window)||void 0===_globalThis$window||!_globalThis$window["%hammerhead%"])){const meta=document.createElement("meta");meta.setAttribute("name","referrer"),meta.setAttribute("content","unsafe-url"),document.head.appendChild(meta)}};

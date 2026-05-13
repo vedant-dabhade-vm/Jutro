@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({errorIcon:{id:"jutro-components.fields.FieldMessage.errorIcon",defaultMessage:"Error icon"}});

@@ -1,0 +1,69 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.currency {
+  position: relative;
+  display: flex;
+  outline: none;
+  height: 100%;
+  align-items: center;
+  background-color: transparent;
+  padding: var(--JDS-INPUT-FIELD-PADDING-INTERNAL);
+  padding-right: 0;
+  border: none;
+  border-radius: var(--JDS-INPUT-FIELD-BORDER-RADIUS-INTERNAL) 0 0 var(--JDS-INPUT-FIELD-BORDER-RADIUS-INTERNAL);
+  text-transform: uppercase;
+  font-family: var(--JDS-INPUT-FIELD-CURRENCY-FONT-FAMILY, var(--JDS-FONT-LABEL-MEDIUM-FONT-FAMILY-INTERNAL));
+  font-size: var(--JDS-INPUT-FIELD-CURRENCY-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE-INTERNAL));
+  font-weight: var(--JDS-INPUT-FIELD-CURRENCY-FONT-WEIGHT, var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT-INTERNAL));
+  line-height: var(--JDS-INPUT-FIELD-CURRENCY-LINE-HEIGHT, var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT-INTERNAL));
+  text-decoration: var(--JDS-INPUT-FIELD-CURRENCY-TEXT-DECORATION, var(--JDS-FONT-LABEL-MEDIUM-TEXT-DECORATION-INTERNAL));
+  letter-spacing: var(--JDS-INPUT-FIELD-CURRENCY-LETTER-SPACING, var(--JDS-FONT-LABEL-MEDIUM-LETTER-SPACING-INTERNAL));
+}
+
+.singleCurrency {
+  color: var(--JDS-INPUT-FIELD-CURRENCY-DROPDOWN-COLOR-TEXT, var(--JDS-INPUT-FIELD-CURRENCY-COLOR-TEXT-INTERNAL));
+}
+
+.dropdown {
+  cursor: pointer;
+  gap: var(--JDS-SPACE-1-INTERNAL);
+  box-sizing: content-box;
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT-INTERNAL);
+}
+.dropdown:focus, .dropdown[data-headlessui-state=open] {
+  box-shadow: var(--JDS-FOCUS-SHADOW-REGULAR-INTERNAL);
+  border-color: var(--JDS-COLOR-BORDER-FOCUS-INTERNAL);
+  border-width: var(--JDS-INPUT-FIELD-BORDER-WIDTH-FOCUS-INTERNAL);
+  border-style: solid;
+  margin: 0 -1px;
+}
+
+.right {
+  padding: var(--JDS-INPUT-FIELD-PADDING-INTERNAL);
+  padding-left: 0;
+  border-radius: 0 var(--JDS-INPUT-FIELD-BORDER-RADIUS-INTERNAL) var(--JDS-INPUT-FIELD-BORDER-RADIUS-INTERNAL) 0;
+}
+
+.icon {
+  transition: transform var(--JDS-DURATION-MODERATE-INTERNAL);
+}
+
+.iconOpen {
+  transform: rotate(180deg);
+}
+
+.error:not(.readOnly):focus, .error:not(.readOnly)[data-headlessui-state=open] {
+  box-shadow: var(--JDS-FOCUS-SHADOW-ERROR-INTERNAL);
+  border-color: var(--JDS-COLOR-BORDER-ERROR-INTERNAL);
+}
+
+.currencySymbolDisabled {
+  display: flex;
+  gap: var(--JDS-SPACE-1-INTERNAL);
+  align-items: center;
+  padding: var(--JDS-INPUT-FIELD-PADDING-INTERNAL);
+  padding-left: 0;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/components/fields/CurrencyInput/CurrencyDisplay.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACUA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EAEA;EACA;EAIA;EAIA;EAIA;EAIA;EAIA;;;AAMF;EACE;;;AAMF;EACE;EACA;EACA;EACA;;AAEA;EAEE;EACA;EACA;EACA;EACA;;;AAIJ;EACE;EACA;EACA;;;AAIF;EACE;;;AAGF;EACE;;;AAKE;EAEE;EACA;;;AAKN;EACE;EACA;EACA;EACA;EACA%22,%22file%22:%22CurrencyDisplay.module.css%22%7D */

@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({today:{id:"jutro-components.widgets.inputs.DatePicker.today",defaultMessage:"Today"}});

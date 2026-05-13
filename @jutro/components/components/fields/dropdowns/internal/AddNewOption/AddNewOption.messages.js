@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({addNew:{id:"jutro-components.fields.dropdowns.MultipleCombobox.addNew",defaultMessage:"Add new option: {newOption}"}});

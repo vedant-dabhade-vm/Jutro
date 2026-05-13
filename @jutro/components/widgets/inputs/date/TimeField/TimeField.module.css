@@ -1,0 +1,21 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  cursor: inherit;
+}
+
+.select:focus-within {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT);
+  border-color: var(--JDS-COLOR-BORDER-FOCUS, var(--GW-FIELD-COMPONENT-BORDER-COLOR-FOCUS));
+}
+
+.readOnly {
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../../src/widgets/inputs/date/TimeField/TimeField.module.scss%22,%22../../../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;EACA;EACA;EACA;;;AAIA;ECEA;EAKE,YAPU;EDGV;;;AAOJ;EACE%22,%22file%22:%22TimeField.module.css%22%7D */

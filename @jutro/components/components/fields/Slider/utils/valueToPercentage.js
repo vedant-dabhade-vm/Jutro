@@ -1,0 +1,1 @@
+import isNumber from"lodash/isNumber";export const valueToPercentage=(value,step,min,max)=>{if(!isNumber(value)||value<=min)return 0;if(value>=max)return 100;let nearestStep=value-min;return value%step&&(nearestStep=Math.round((value-min)/step)*step),parseFloat((nearestStep/(max-min)*100).toFixed(2))};

@@ -1,0 +1,1 @@
+export function isTruthyValue(value){return!!value}

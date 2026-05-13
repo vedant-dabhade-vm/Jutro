@@ -1,0 +1,12 @@
+.modalBody {
+  padding: var(--JDS-MODAL-BODY-PADDING, var(--GW-MODAL-BODY-PADDING));
+  background-color: var(--JDS-MODAL-BODY-COLOR-BACKGROUND, var(--JDS-MODAL-BODY-BACKGROUND-COLOR, var(--GW-MODAL-BACKGROUND-COLOR)));
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}
+.modalBody.hasVerticalScrollbar {
+  box-shadow: inset 0 1px 1px 0 rgba(50, 63, 79, 0.16), inset 0 -2px 4px 0 rgba(50, 63, 79, 0.16);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../src/widgets/modal-next/ModalBody/ModalBody.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAEA;EACE;EACA;EAIA;EACA;EACA;;AAEA;EACE,YACE%22,%22file%22:%22ModalBody.module.css%22%7D */

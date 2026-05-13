@@ -1,0 +1,1 @@
+import{consumerThemeConfig}from"./consumer/config";import{generalThemeConfig}from"./general/config";const defaultThemeConfig={name:"Enterprise"};export const themeList=[defaultThemeConfig,consumerThemeConfig,generalThemeConfig];export const themeNameList=themeList.map((theme=>theme.name));export default themeList;export{defaultThemeConfig,consumerThemeConfig,generalThemeConfig};

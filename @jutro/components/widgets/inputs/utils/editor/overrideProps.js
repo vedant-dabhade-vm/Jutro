@@ -1,0 +1,1 @@
+import _slicedToArray from"@babel/runtime-corejs3/helpers/slicedToArray";import set from"lodash/set";export const overrideProps=config=>Object.entries(config).reduce(((acc,_ref)=>{let _ref2=_slicedToArray(_ref,2),identifier=_ref2[0],handlersOverrides=_ref2[1];return set(acc.overrides,identifier,handlersOverrides),acc}),{overrides:{}});

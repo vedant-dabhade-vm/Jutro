@@ -1,0 +1,41 @@
+switch (edition) {
+    case null:
+        validateFunction = Validate{{this.products.[0]}}_{{this.schemaName}}_Schema;
+    {{#if this.baseSchemaHasRules}}
+        schema = applyRules({ schema: {{this.products.[0]}}_{{this.schemaName}}_Schema, data: entityData, jobState: jobState as JobState, pathToData, referencedSchemasWithRules: [{{#each this.referencesWithRules}}'{{this}}',{{/each}}] }) as {{this.schemaTsType}};
+    {{else}}
+        schema = {{this.products.[0]}}_{{this.schemaName}}_Schema
+    {{/if}}
+        break;
+    {{#each this.editions }}
+        {{#unless (eq this.editionName ../baseEdition.editionName)}}
+        {{#if (eq this.product ../products.[0])}}
+    case '{{this.editionName}}':
+        validateFunction = Validate{{this.product}}_{{../schemaName}}_{{this.editionName}}_Schema;
+            {{#if this.hasRules}}
+        schema = applyRules({ schema: {{this.product}}_{{../schemaName}}_{{this.editionName}}_Schema, data: entityData, jobState: jobState as JobState, pathToData, referencedSchemasWithRules: [{{#each this.referencesWithRules}}'{{this}}',{{/each}}] }) as {{../schemaTsType}};
+            {{else}}
+        schema = {{this.product}}_{{../schemaName}}_{{this.editionName}}_Schema
+            {{/if}}
+        break;
+        {{/if}}
+        {{/unless}}
+    {{/each}}
+    default:
+    {{#if this.baseEdition}}
+        validateFunction = Validate{{this.products.[0]}}_{{this.schemaName}}_BaseEdition_Schema;
+        {{#if this.baseEdition.hasRules}}
+        schema = applyRules({ schema: {{this.products.[0]}}_{{this.schemaName}}_BaseEdition_Schema, data: entityData, jobState: jobState as JobState, pathToData, referencedSchemasWithRules: [{{#each this.referencesWithRules}}'{{this}}',{{/each}}] }) as {{this.schemaTsType}};
+        {{else}}
+        schema = {{this.products.[0]}}_{{this.schemaName}}_BaseEdition_Schema
+        {{/if}}
+    {{else}}
+        validateFunction = Validate{{this.products.[0]}}_{{this.schemaName}}_Schema;
+        {{#if ../baseSchemaHasRules}}
+        schema = applyRules({ schema: {{this.products.[0]}}_{{this.schemaName}}_Schema, data: entityData, jobState: jobState as JobState, pathToData, referencedSchemasWithRules: [{{#each this.referencesWithRules}}'{{this}}',{{/each}}] }) as {{this.schemaTsType}};
+        {{else}}
+        schema = {{this.products.[0]}}_{{this.schemaName}}_Schema
+        {{/if}}
+    {{/if}}
+        break;
+}

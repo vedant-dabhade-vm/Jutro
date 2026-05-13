@@ -1,0 +1,1 @@
+import{useMemo}from"react";import{useDeepMemoize}from"./useDeepMemoize";export const useDeepMemo=function(factory){let dependencies=arguments.length>1&&void 0!==arguments[1]?arguments[1]:[];const depsMemo=useDeepMemoize(dependencies);return useMemo(factory,depsMemo)};

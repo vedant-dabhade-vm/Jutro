@@ -1,0 +1,15 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.chevron {
+  display: block;
+  transition: transform var(--GW-ANIMATION-DURATION);
+  transform-origin: center;
+  outline: none;
+}
+
+.open {
+  transform: rotate(90deg);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/widgets/chevron/Chevron.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;EACA;EACA;EACA;;;AAGF;EACE%22,%22file%22:%22Chevron.module.css%22%7D */

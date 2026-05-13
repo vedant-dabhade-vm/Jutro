@@ -1,0 +1,49 @@
+.wrapper {
+  display: flex;
+  align-items: flex-start;
+  cursor: pointer;
+  gap: var(--JDS-LABEL-GAP-SIDE-INTERNAL);
+  padding: 0;
+  width: fit-content;
+}
+
+.iconWrapper {
+  position: relative;
+  padding: calc((var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT-INTERNAL) * var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE-INTERNAL) - var(--JDS-CHECKBOX-SELECTOR-SIZE-INTERNAL)) / 2) 0;
+}
+
+.iconWrapperDisabled {
+  opacity: var(--JDS-OPACITY-DISABLED-INTERNAL);
+}
+
+.disabled {
+  cursor: not-allowed;
+}
+
+.icon {
+  height: var(--JDS-CHECKBOX-SELECTOR-ICON-SIZE-INTERNAL);
+  width: var(--JDS-CHECKBOX-SELECTOR-ICON-SIZE-INTERNAL);
+}
+
+.checkboxIcon {
+  background-color: var(--JDS-CHECKBOX-SELECTOR-COLOR-BACKGROUND-INTERNAL);
+  border-style: solid;
+  border-radius: var(--JDS-CHECKBOX-SELECTOR-BORDER-RADIUS-INTERNAL);
+  border-width: var(--JDS-CHECKBOX-SELECTOR-BORDER-WIDTH-INTERNAL);
+  border-color: var(--JDS-CHECKBOX-SELECTOR-COLOR-BORDER-INTERNAL);
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.25s;
+  height: var(--JDS-CHECKBOX-SELECTOR-SIZE-INTERNAL);
+  width: var(--JDS-CHECKBOX-SELECTOR-SIZE-INTERNAL);
+}
+
+.checkboxIconChecked {
+  border-color: var(--JDS-CHECKBOX-SELECTOR-COLOR-BORDER-SELECTED-INTERNAL);
+  color: var(--JDS-CHECKBOX-SELECTOR-ICON-COLOR-ICON-SELECTED-INTERNAL);
+  background-color: var(--JDS-CHECKBOX-SELECTOR-COLOR-BACKGROUND-SELECTED-INTERNAL);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../src/components/fields/internal/CheckboxView/CheckboxView.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;EACE;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA;;;AAWF;EACE;;;AAGF;EACE;;;AAGF;EACE;EACA;;;AAGF;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA%22,%22file%22:%22CheckboxView.module.css%22%7D */

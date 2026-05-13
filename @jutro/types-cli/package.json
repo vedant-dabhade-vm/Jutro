@@ -1,0 +1,20 @@
+{
+  "name": "@jutro/types-cli",
+  "version": "10.10.10",
+  "description": "Types for the Jutro Platform CLI",
+  "main": "src/index",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/api/npm/jutro-npm-dev"
+  },
+  "author": "Guidewire",
+  "license": "Guidewire Proprietary",
+  "dependencies": {
+    "@babel/core": "7.22.0",
+    "@babel/parser": "7.21.9",
+    "@babel/preset-env": "7.21.5",
+    "@babel/traverse": "7.23.2",
+    "jscodeshift": "0.13.1",
+    "postcss": "8.4.49",
+    "type-fest": "0.21.3"
+  }
+}

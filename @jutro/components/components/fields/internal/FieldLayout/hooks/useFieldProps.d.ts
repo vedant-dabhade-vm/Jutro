@@ -1,0 +1,2 @@
+import type { UseFieldCommonProps, UseFieldCommonResult } from '../types';
+export declare const useFieldProps: <T extends Record<string, unknown> = Record<string, unknown>>({ id, stateMessages, label, tooltip: tooltipProp, secondaryLabel, placeholder, hideLabel, disabled: disabledProp, labelPosition, displayOnly, readOnly: readOnlyProp, ...customComponentProps }: UseFieldCommonProps<T>) => UseFieldCommonResult<T>;

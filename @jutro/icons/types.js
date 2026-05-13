@@ -1,0 +1,1 @@
+export const iconSizes=["small","medium","large"];

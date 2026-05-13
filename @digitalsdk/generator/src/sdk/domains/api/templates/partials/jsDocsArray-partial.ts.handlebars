@@ -1,0 +1,23 @@
+    /**
+     * Retrieve an Array&#60;{{resourceType}}&#62;{{#if sinceVersion}} (Since {{sinceVersion}}){{/if}}
+     *
+     * `includeTotal` is ignored
+     *
+     * This function makes the same API call as {{methodName}}List simplifies the returned object into an array
+{{#each methodParams}}
+     * @param {{curly_bracket true}}{{this.type}}{{curly_bracket}} {{this.name}} {{this.description}}
+{{/each}}
+{{#if requestInfo}}
+     * @param {{curly_bracket true}}{{requestInfo.type}}{{curly_bracket}} {{requestInfo.name}} {{requestInfo.description}}
+{{/if}}
+{{#if docType}}
+     * @param {File} file The content of the Document
+{{/if}}
+{{#if optsParams}}
+     * @param {{curly_bracket true}}Omit<{{optsParams}}Options, "includeTotal">{{#if includedRequestInfo}} & {{curly_bracket true}}inclusions?: {{includedRequestInfo.type}}{{curly_bracket}}{{/if}}{{curly_bracket}} opts {{#if optsParamsRequired}}Query{{else}}Optional query{{/if}} parameters{{#if includedRequestInfo}} {{includedRequestInfo.description}}{{/if}}
+{{/if}}
+     * @returns {{curly_bracket true}}Array<{{resourceType}}>{{curly_bracket}} Matching Array&#60;{{resourceType}}&#62;
+     *
+     * @example
+     * "{{methodPath}}"
+     */

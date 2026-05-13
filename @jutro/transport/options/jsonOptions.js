@@ -1,0 +1,1 @@
+import{CONTENT_TYPE,JSON_CONTENT_TYPE}from"../common";export const jsonOptions={headers:{[CONTENT_TYPE]:"".concat(JSON_CONTENT_TYPE,"; charset=UTF-8")}};

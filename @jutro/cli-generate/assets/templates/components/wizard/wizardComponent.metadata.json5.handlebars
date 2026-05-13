@@ -1,0 +1,111 @@
+{{#templateConfig}}
+{
+    "filename": "{{upperFirst name}}/{{upperFirst name}}.metadata.json5"
+}
+{{/templateConfig}}
+
+{
+    "key.{{toLower name}}.wizard": {
+        "id": "wizard.id",
+        "type": "wizard",
+        "title": "{{upperFirst name}}",
+        "flow": [
+            "key.{{toLower name}}.step1", // components for these routes can be defined in App.config.json5
+            "key.{{toLower name}}.step2",
+            "key.{{toLower name}}.step3"
+        ],
+        "wizardProps": {
+            "cancelPath": "/cancel",
+            "finishPath": "/finish",
+            "knockoutPath": "/knockoutPage",
+            "buttonProps": {
+                "cancel": {},
+                "next": {},
+                "previous": {},
+                "finish": {}
+            },
+            "onFinish": {
+                "callback": "onFinishWizard", 
+                "callbackProps": {
+                    "message": "finishing"
+                }
+            },
+            "onStart": {
+                "callback": "onStartWizard",
+                "callbackProps": {
+                    "message": "starting"
+                }
+            },
+            "onCancel": "onCancelWizard"
+        }
+    },
+    "key.{{toLower name}}.step1": {
+        "type": "wizardpage",
+        "route": "step1",
+        "component": "{{upperFirst name}}Page",
+        "id": "step1",
+        "componentProps": {},
+        "content": [],
+        "wizardPageProps": {
+            "title": "Step #1",
+            "skipOnResume": false,
+            "onNext": "saveForm",
+            "onLoad": {
+                "callback": "loadPage",
+                "callbackProps": {
+                    "message": "loaded page 1"
+                }
+            },
+            "buttonProps": {
+                "next": {},
+                "previous": {}
+            }
+        }
+    },
+    "key.{{toLower name}}.step2": {
+		"type": "wizardpage",
+		"route": "step2",
+		"id": "step2",
+		"component": "{{upperFirst name}}Page",
+		"componentProps": {},
+		"content": [],
+		"wizardPageProps": {
+			"title": "Step #2",
+			"skipOnResume": false,
+			"onNext": "saveForm",
+			"onLoad": {
+				"callback": "loadPage",
+				"callbackProps": {
+					"message": "loaded page 2"
+				}
+			},
+			"onPrevious": "resumePage",
+			"buttonProps": {
+				"next": {},
+				"previous": {}
+			}
+		}
+    },
+    "key.{{toLower name}}.step3": {
+		"type": "wizardpage",
+		"route": "step3",
+		"id": "step3",
+		"component": "{{upperFirst name}}Page",
+		"componentProps": {},
+		"content": [],
+		"wizardPageProps": {
+			"title": "Step #3",
+			"onLoad": {
+			"callback": "loadPage",
+			"callbackProps": {
+				"message": "loaded page 3"
+			}
+			},
+			"onPrevious": "resumePage",
+			"buttonProps": {
+				"next": {},
+				"previous": {}
+			}
+		}
+    }
+}

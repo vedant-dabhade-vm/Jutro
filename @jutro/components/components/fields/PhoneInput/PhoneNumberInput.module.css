@@ -1,0 +1,64 @@
+.input {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  outline: none;
+}
+.input:focus {
+  box-shadow: none;
+}
+.input[disabled] {
+  cursor: not-allowed;
+}
+
+.withDropdown {
+  padding: 0;
+}
+
+.withoutLeftPadding {
+  padding-left: 0;
+}
+
+.inputOverrides {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--JDS-INPUT-FIELD-GAP-INTERNAL);
+}
+
+.itiOverrides {
+  width: 100%;
+  height: 100%;
+}
+.itiOverrides .input[type=tel] {
+  padding: 0;
+}
+
+.inputWrapper {
+  height: 100%;
+  width: 100%;
+}
+
+.prefix {
+  display: flex;
+  align-items: center;
+  font-family: var(--JDS-INPUT-FIELD-PHONE-PREFIX-FONT-FAMILY, var(--JDS-FONT-LABEL-MEDIUM-FONT-FAMILY-INTERNAL));
+  font-size: var(--JDS-INPUT-FIELD-PHONE-PREFIX-FONT-SIZE, var(--JDS-FONT-LABEL-MEDIUM-FONT-SIZE-INTERNAL));
+  font-weight: var(--JDS-INPUT-FIELD-PHONE-PREFIX-FONT-WEIGHT, var(--JDS-FONT-LABEL-MEDIUM-FONT-WEIGHT-INTERNAL));
+  line-height: var(--JDS-INPUT-FIELD-PHONE-PREFIX-LINE-HEIGHT, var(--JDS-FONT-LABEL-MEDIUM-LINE-HEIGHT-INTERNAL));
+  text-decoration: var(--JDS-INPUT-FIELD-PHONE-PREFIX-TEXT-DECORATION, var(--JDS-FONT-LABEL-MEDIUM-TEXT-DECORATION-INTERNAL));
+  letter-spacing: var(--JDS-INPUT-FIELD-PHONE-PREFIX-LETTER-SPACING, var(--JDS-FONT-LABEL-MEDIUM-LETTER-SPACING-INTERNAL));
+}
+
+.prefixColor {
+  color: var(--JDS-INPUT-FIELD-PHONE-PREFIX-TEXT-COLOR, var(--JDS-COLOR-TEXT-SUBTLE-INTERNAL));
+}
+
+.prefixColorDisabled {
+  color: var(--JDS-INPUT-FIELD-PHONE-PREFIX-TEXT-COLOR-DISABLED, var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT-INTERNAL));
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../src/components/fields/PhoneInput/PhoneNumberInput.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AASA;EACE;EACA;EACA;EACA;EACA;EACA;EACA;;AAEA;EACE;;AAGF;EACE;;;AAIJ;EACE;;;AAGF;EACE;;;AAGF;EACE;EACA;EACA;EACA;;;AAGF;EACE;EACA;;AAEA;EACE;;;AAIJ;EACE;EACA;;;AAGF;EACE;EACA;EACA;EAIA;EAIA;EAIA;EAIA;EAIA;;;AAMF;EACE;;;AAMF;EACE%22,%22file%22:%22PhoneNumberInput.module.css%22%7D */

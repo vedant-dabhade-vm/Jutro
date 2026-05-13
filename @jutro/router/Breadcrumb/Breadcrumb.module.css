@@ -1,0 +1,42 @@
+.breadcrumb {
+  display: inline-block;
+}
+.breadcrumb:empty {
+  display: none;
+}
+.breadcrumb ul {
+  padding: var(--JDS-BREADCRUMB-LIST-PADDING, 0);
+  margin: var(--JDS-BREADCRUMB-LIST-MARGIN, 0);
+}
+.breadcrumb li {
+  display: inline;
+}
+.breadcrumb .breadcrumbLink,
+.breadcrumb .currentLink {
+  vertical-align: middle;
+  padding: var(--JDS-BREADCRUMB-LINK-PADDING, var(--JDS-SPACE-1, var(--GW-SPACING-1)) var(--JDS-SPACE-2, var(--GW-SPACING-2)));
+  font-size: var(--JDS-BREADCRUMB-FONT-SIZE, var(--GW-FONT-SIZE-BODY));
+}
+.breadcrumb .breadcrumbLink:hover,
+.breadcrumb .currentLink:hover {
+  font-size: var(--JDS-BREADCRUMB-FONT-SIZE, var(--GW-FONT-SIZE-BODY));
+}
+.breadcrumb .breadcrumbLink span,
+.breadcrumb .currentLink span {
+  font-size: var(--JDS-BREADCRUMB-FONT-SIZE, var(--GW-FONT-SIZE-BODY));
+}
+.breadcrumb .breadcrumbLink span:hover,
+.breadcrumb .currentLink span:hover {
+  font-size: var(--JDS-BREADCRUMB-FONT-SIZE, var(--GW-FONT-SIZE-BODY));
+}
+.breadcrumb .readOnlyLink {
+  color: var(--JDS-BREADCRUMB-LAST-ITEM-INACTIVE-COLOR-TEXT);
+}
+.breadcrumb .divider {
+  vertical-align: middle;
+  font-size: var(--JDS-BREADCRUMB-DIVIDER-FONT-SIZE, var(--GW-FONT-SIZE-H4));
+  margin: var(--JDS-BREADCRUMB-DIVIDER-MARGIN, var(--JDS-SPACE-2, var(--GW-SPACING-2)));
+  color: var(--JDS-BREADCRUMB-DIVIDER-COLOR-TEXT, var(--GW-BREADCRUMB-DIVIDER-COLOR));
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../src/Breadcrumb/Breadcrumb.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAOA;EACE;;AAEA;EACE;;AAGF;EACE;EACA;;AAGF;EACE;;AAGF;AAAA;EAEE;EACA;EAKA;;AAEA;AAAA;EACE;;AAIF;AAAA;EACE;;AAEA;AAAA;EACE;;AAKN;EACE;;AAGF;EACE;EACA;EACA;EAIA%22,%22file%22:%22Breadcrumb.module.css%22%7D */

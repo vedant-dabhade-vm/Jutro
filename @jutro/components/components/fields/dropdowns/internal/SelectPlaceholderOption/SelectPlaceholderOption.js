@@ -1,0 +1,1 @@
+import React from"react";import{ListboxGenericOption}from"../../../internal/dropdowns/ListboxGeneric/ListboxGenericOption";export const SelectPlaceholderOption=_ref=>{let placeholder=_ref.placeholder;return React.createElement(ListboxGenericOption,{value:null},placeholder)};

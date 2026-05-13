@@ -1,0 +1,1 @@
+import{defineMessages}from"react-intl";export const messages=defineMessages({dismissButton:{id:"jutro-components.widgets.Toast.dismiss",defaultMessage:"Dismiss notification"}});

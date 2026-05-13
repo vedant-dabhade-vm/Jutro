@@ -1,0 +1,54 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.clickableCard {
+  display: flex;
+  flex-direction: column;
+  min-width: 14.5rem;
+  padding: var(--JDS-CARD-CLICKABLE-PADDING, var(--GW-CARD-PADDING));
+  border-width: var(--JDS-CARD-CLICKABLE-BORDER-WIDTH, 0);
+  border-color: var(--JDS-CARD-CLICKABLE-COLOR-BORDER, var(--JDS-CARD-CLICKABLE-BORDER-COLOR, none));
+  border-style: solid;
+  border-radius: var(--JDS-CARD-CLICKABLE-BORDER-RADIUS, var(--GW-BORDER-RADIUS));
+  background-color: var(--JDS-CARD-CLICKABLE-COLOR-BACKGROUND, var(--JDS-CARD-CLICKABLE-BACKGROUND-COLOR, var(--GW-CLICKABLE-ELEMENT-BACKGROUND-COLOR)));
+  color: var(--JDS-CARD-CLICKABLE-COLOR-TEXT, var(--GW-CLICKABLE-ELEMENT-COLOR));
+  box-shadow: var(--JDS-CARD-CLICKABLE-SHADOW, var(--GW-SHADOW-2));
+  font-family: var(--JDS-CARD-CLICKABLE-FONT-TEXT-FONT-FAMILY);
+  font-size: var(--JDS-CARD-CLICKABLE-FONT-TEXT-FONT-SIZE);
+  font-weight: var(--JDS-CARD-CLICKABLE-FONT-TEXT-FONT-WEIGHT);
+  line-height: var(--JDS-CARD-CLICKABLE-FONT-TEXT-LINE-HEIGHT, var(--GW-LINE-HEIGHT-BODY));
+  letter-spacing: var(--JDS-CARD-CLICKABLE-FONT-TEXT-LETTER-SPACING);
+  text-decoration: var(--JDS-CARD-CLICKABLE-FONT-TEXT-TEXT-DECORATION);
+  text-transform: var(--JDS-CARD-CLICKABLE-FONT-TEXT-TEXT-CASE);
+  outline: none;
+}
+.clickableCard:hover:not(.disabled) {
+  background-color: var(--JDS-CARD-CLICKABLE-COLOR-BACKGROUND-HOVER, var(--JDS-CARD-CLICKABLE-BACKGROUND-COLOR-HOVER, var(--GW-CLICKABLE-ELEMENT-BACKGROUND-COLOR-HOVER)));
+  color: var(--JDS-CARD-CLICKABLE-COLOR-TEXT-HOVER);
+  border-color: var(--JDS-CARD-CLICKABLE-COLOR-BORDER-HOVER);
+  box-shadow: var(--JDS-CARD-CLICKABLE-SHADOW-HOVER, var(--GW-SHADOW-2));
+  cursor: pointer;
+}
+.clickableCard:focus {
+  background-color: var(--JDS-CARD-CLICKABLE-COLOR-BACKGROUND-FOCUS, var(--JDS-CARD-CLICKABLE-BACKGROUND-COLOR-FOCUS, var(--GW-CLICKABLE-ELEMENT-BACKGROUND-COLOR)));
+  color: var(--JDS-CARD-CLICKABLE-COLOR-TEXT-FOCUS);
+  border-color: var(--JDS-CARD-CLICKABLE-COLOR-BORDER-FOCUS);
+  box-shadow: var(--JDS-CARD-CLICKABLE-SHADOW-FOCUS, 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT));
+}
+.clickableCard:active:not(:focus-within, .disabled), .clickableCard:active:focus {
+  background-color: var(--JDS-CARD-CLICKABLE-COLOR-BACKGROUND-ACTIVE, var(--JDS-CARD-CLICKABLE-BACKGROUND-COLOR-ACTIVE, var(--GW-CLICKABLE-ELEMENT-BACKGROUND-COLOR-ACTIVE)));
+  color: var(--JDS-CARD-CLICKABLE-COLOR-TEXT-ACTIVE);
+  border-color: var(--JDS-CARD-CLICKABLE-COLOR-BORDER-ACTIVE);
+  box-shadow: var(--JDS-CARD-CLICKABLE-SHADOW-ACTIVE, none);
+}
+.clickableCard .activeKeypress,
+.clickableCard .activeKeypress:focus {
+  background-color: var(--JDS-CARD-CLICKABLE-COLOR-BACKGROUND-ACTIVE, var(--JDS-CARD-CLICKABLE-BACKGROUND-COLOR-ACTIVE, var(--GW-CLICKABLE-ELEMENT-BACKGROUND-COLOR-ACTIVE)));
+  box-shadow: var(--JDS-CARD-CLICKABLE-SHADOW-ACTIVE, none);
+}
+.clickableCard.disabled {
+  opacity: var(--JDS-OPACITY-DISABLED, var(--GW-OPACITY-DISABLED));
+  cursor: not-allowed;
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/widgets/ClickableCard/ClickableCard.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACQA;EACE;EACA;EACA;EACA;EACA;EACA;EAIA;EACA;EAIA;EAOA;EAIA;EACA;EACA;EACA;EACA;EAIA;EACA;EACA;EACA;;AAEA;EACE;EAOA;EACA;EACA;EACA;;AAGF;EACE;EAOA;EACA;EACA;;AAMF;EAEE;EAOA;EACA;EACA;;AAGF;AAAA;EAEE;EAOA;;AAGF;EACE;EACA%22,%22file%22:%22ClickableCard.module.css%22%7D */

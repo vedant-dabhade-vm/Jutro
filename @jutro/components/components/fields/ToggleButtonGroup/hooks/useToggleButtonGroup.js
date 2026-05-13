@@ -1,0 +1,1 @@
+import React,{useContext}from"react";const ToggleButtonGroupContext=React.createContext({});export const ToggleButtonGroupProvider=ToggleButtonGroupContext.Provider;export const useToggleButtonGroup=()=>useContext(ToggleButtonGroupContext);

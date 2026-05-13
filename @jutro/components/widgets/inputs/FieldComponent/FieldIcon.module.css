@@ -1,0 +1,40 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.fieldWithIcon {
+  position: relative;
+  width: 100%;
+}
+.fieldWithIcon input:not(:first-child) {
+  padding-left: calc(0.75rem + var(--GW-ICON-FONT-SIZE-1) + var(--GW-SPACING-3));
+}
+.fieldWithIcon input:not(:last-child) {
+  padding-right: calc(var(--GW-SPACING-3) + var(--GW-ICON-FONT-SIZE-1) + 0.75rem);
+}
+
+svg.iconWrapper,
+.iconWrapper {
+  position: absolute;
+  text-align: inherit;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 0.75rem;
+}
+svg.iconWrapper:last-child,
+.iconWrapper:last-child {
+  left: auto;
+  right: 0.75rem;
+}
+
+svg.icon,
+.icon {
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT, var(--GW-FIELD-COMPONENT-COLOR));
+  vertical-align: middle;
+  pointer-events: none;
+}
+svg.icon:global(.disabled),
+.icon:global(.disabled) {
+  opacity: var(--GW-OPACITY-DISABLED);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../../src/widgets/inputs/FieldComponent/FieldIcon.module.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACIA;EACE;EACA;;AAGE;EACE;;AAKF;EACE;;;AAON;AAAA;EAEE;EACA;EACA;EACA;EACA,MA3BU;;AA6BV;AAAA;EACE;EACA,OA/BQ;;;AAmCZ;AAAA;EAEE;EAIA;EACA;;AAEA;AAAA;EACE%22,%22file%22:%22FieldIcon.module.css%22%7D */

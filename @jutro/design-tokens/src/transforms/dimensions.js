@@ -1,0 +1,1 @@
+Object.defineProperty(exports,"__esModule",{value:!0}),exports.dimensions=void 0;var _helpers=require("../helpers");exports.dimensions=_ref=>_ref.value.split(" ").map((singleValue=>(0,_helpers.extendValueWithUnit)(singleValue))).join(" ");

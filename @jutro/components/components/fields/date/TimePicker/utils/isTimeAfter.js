@@ -1,0 +1,1 @@
+import{isAfter}from"date-fns";import isNil from"lodash/isNil";export function isTimeAfter(time,maxTime){if(isNil(maxTime))return!1;const hour=time.hour,minute=time.minute,maxHour=maxTime.hour,maxMinute=maxTime.minute;return isAfter(new Date(1970,0,1,hour,minute),new Date(1970,0,1,maxHour,maxMinute))}

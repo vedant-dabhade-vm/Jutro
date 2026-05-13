@@ -1,0 +1,1 @@
+Object.defineProperty(exports,"__esModule",{value:!0}),exports.borderWidth=void 0;exports.borderWidth=_ref=>{let type=_ref.type,value=_ref.value;return"composition"===type&&void 0!==value&&Object.keys(value).length>0&&Object.keys(value).every((key=>key.startsWith("borderWidth")))};

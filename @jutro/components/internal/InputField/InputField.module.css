@@ -1,0 +1,55 @@
+/* ------------------------------------*\
+   CSS Custom Properties to define base breakpoints
+\*------------------------------------ */
+.input {
+  width: 100%;
+  height: var(--JDS-INPUT-FIELD-HEIGHT, var(--GW-FIELD-COMPONENT-HEIGHT));
+  font-weight: var(--GW-FONT-WEIGHT-REGULAR);
+  color: var(--JDS-INPUT-FIELD-TEXT-COLOR-TEXT, var(--GW-FIELD-COMPONENT-COLOR));
+  background-color: var(--JDS-INPUT-FIELD-COLOR-BACKGROUND, var(--GW-FIELD-COMPONENT-BACKGROUND-COLOR));
+  border: 1px solid var(--GW-BORDER-COLOR);
+  border-radius: var(--GW-BORDER-RADIUS);
+  box-shadow: none;
+  display: block;
+  padding: var(--GW-SPACING-2) 0.75rem;
+  margin: 0;
+  transition-duration: var(--GW-ANIMATION-DURATION);
+  transition-property: color, background-color, border-color, box-shadow;
+  white-space: nowrap;
+  appearance: none;
+  caret-color: currentcolor;
+  text-align: inherit;
+  font-size: var(--GW-FONT-SIZE-INPUT);
+  line-height: var(--GW-LINE-HEIGHT-INPUT);
+}
+.input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-COLOR-LIGHT);
+  border-color: var(--JDS-COLOR-BORDER-FOCUS, var(--GW-FIELD-COMPONENT-BORDER-COLOR-FOCUS));
+}
+.input[disabled], .input:global(.disabled) {
+  opacity: var(--GW-OPACITY-DISABLED);
+  cursor: not-allowed;
+}
+.input:global(.invalid) {
+  color: var(--GW-COLOR-ERROR);
+  border-color: var(--GW-COLOR-ERROR);
+}
+.input:global(.invalid):focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FIELD-COMPONENT-SHADOW-COLOR-FOCUS-ERROR, var(--GW-FOCUS-ERROR-COLOR-DARK));
+}
+.input:global(.warning) {
+  color: var(--GW-COLOR-WARNING);
+  border-color: var(--GW-COLOR-WARNING);
+}
+.input:global(.warning):focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--GW-FOCUS-WARNING-COLOR-LIGHT);
+}
+
+.labpreviewBorder {
+  border: 2px solid var(--GW-COLOR-ERROR);
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8,%7B%22version%22:3,%22sourceRoot%22:%22%22,%22sources%22:%5B%22../../../../../node_modules/@jutro/theme/assets/sass/variables/breakpoints-vars.scss%22,%22../../../src/internal/InputField/InputField.module.scss%22,%22../../../../../node_modules/@jutro/theme/assets/sass/mixins/typography-mixins.scss%22,%22../../../../../node_modules/@jutro/theme/assets/sass/mixins/common-mixins.scss%22%5D,%22names%22:%5B%5D,%22mappings%22:%22AAAA;AAAA;AAAA;ACEA;EACE;EACA;EACA;EACA;EAIA;EAIA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;ECqBA;EACA;;AC7CA;EAUA;EAKE,YAPU;EFoBV;;AAMF;EAEE;EACA;;AAGF;EACE;EACA;;AE1CF;EAUA;EAKE,YAPU;;AF4CZ;EACE;EACA;;AEtDF;EAUA;EAKE,YAPU;;;AFoDd;EACE%22,%22file%22:%22InputField.module.css%22%7D */

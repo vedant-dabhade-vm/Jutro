@@ -1,0 +1,42 @@
+import React from 'react';
+import type { EditorComponentConfig } from '../../jutro-editor-types';
+import { AlertModal } from './AlertModal/AlertModal';
+import { ConfirmationModal } from './ConfirmationModal/ConfirmationModal';
+import { ModalBody } from './ModalBody/ModalBody';
+import { ModalFooter } from './ModalFooter/ModalFooter';
+import { ModalHeader } from './ModalHeader/ModalHeader';
+import { ModalNext as CoreModalNext } from './ModalNext';
+type AlertModalProps = React.ComponentProps<typeof AlertModal>;
+type ConfirmationModalProps = React.ComponentProps<typeof ConfirmationModal>;
+type ModalNextProps = React.ComponentProps<typeof CoreModalNext>;
+type ModalHeaderProps = React.ComponentProps<typeof ModalHeader>;
+type ModalBodyProps = React.ComponentProps<typeof ModalBody>;
+type ModalFooterProps = React.ComponentProps<typeof ModalFooter>;
+type CustomModalProps = ModalNextProps & ModalHeaderProps & ModalBodyProps & ModalFooterProps & {
+    footer: React.ReactNode;
+};
+export declare const ModalNextConfirmationEditorConfig: EditorComponentConfig<ConfirmationModalProps>;
+export declare const ModalNextAlertEditorConfig: EditorComponentConfig<AlertModalProps>;
+export declare const ModalNextCustomEditorConfig: EditorComponentConfig<CustomModalProps>;
+export declare const ModalNextConfirmation: React.FC<import("prop-types").InferProps<{
+    isOpen: import("prop-types").Requireable<boolean>;
+    onResolve: import("prop-types").Validator<(...args: any[]) => any>;
+    parentSelector: import("prop-types").Requireable<(...args: any[]) => any>;
+    icon: import("prop-types").Requireable<NonNullable<import("prop-types").ReactComponentLike | import("prop-types").ReactElementLike | null | undefined>>;
+    title: import("prop-types").Validator<NonNullable<import("@jutro/prop-types").IntlMessageShape>>;
+    message: import("prop-types").Requireable<import("@jutro/prop-types").IntlMessageShape>;
+    status: import("prop-types").Requireable<string>;
+    confirmButtonText: import("prop-types").Requireable<import("@jutro/prop-types").IntlMessageShape>;
+}>>;
+export declare const ModalNextAlert: React.FC<import("prop-types").InferProps<{
+    isOpen: import("prop-types").Requireable<boolean>;
+    onResolve: import("prop-types").Validator<(...args: any[]) => any>;
+    parentSelector: import("prop-types").Requireable<(...args: any[]) => any>;
+    icon: import("prop-types").Requireable<NonNullable<import("prop-types").ReactComponentLike | import("prop-types").ReactElementLike | null | undefined>>;
+    title: import("prop-types").Validator<NonNullable<import("@jutro/prop-types").IntlMessageShape>>;
+    message: import("prop-types").Requireable<import("@jutro/prop-types").IntlMessageShape>;
+    status: import("prop-types").Requireable<string>;
+    confirmButtonText: import("prop-types").Requireable<import("@jutro/prop-types").IntlMessageShape>;
+}>>;
+export declare const ModalNextCustom: React.FunctionComponent<CustomModalProps>;
+export {};

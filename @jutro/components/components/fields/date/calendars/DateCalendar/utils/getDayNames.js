@@ -1,0 +1,1 @@
+import"core-js/modules/web.dom-collections.iterator.js";export const getDayNames=(locale,weekStartsOn)=>{const formatter=new Intl.DateTimeFormat(locale,{weekday:"short"});return Array.from(Array(7).keys()).map((day=>{const date=new Date(2017,4,day+weekStartsOn);return formatter.format(date)}))};

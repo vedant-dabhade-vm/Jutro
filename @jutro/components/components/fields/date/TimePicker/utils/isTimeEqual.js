@@ -1,0 +1,1 @@
+import isNil from"lodash/isNil";export const isTimeEqual=(first,second)=>!isNil(first)&&!isNil(second)&&(first.hour===second.hour&&first.minute===second.minute);

@@ -1,0 +1,25 @@
+{
+  "name": "@jutro/validation",
+  "description": "Provides validation functionality for forms",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "license": "Guidewire proprietary",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/artifactory/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@jutro/locale": "10.10.10",
+    "@jutro/platform": "10.10.10",
+    "@jutro/prop-types": "10.10.10",
+    "date-fns": "2.30.0",
+    "lodash": "4.17.21"
+  },
+  "peerDependencies": {
+    "core-js": "3.39.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-intl": "6.8.6"
+  },
+  "engines": {},
+  "module": "./index.js"
+}

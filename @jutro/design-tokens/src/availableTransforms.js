@@ -1,0 +1,1 @@
+Object.defineProperty(exports,"__esModule",{value:!0}),exports.availableTransforms=void 0,require("core-js/modules/web.dom-collections.iterator.js");var _registerTransforms=require("./register/registerTransforms");exports.availableTransforms=[..._registerTransforms.allExternalTransformNames];

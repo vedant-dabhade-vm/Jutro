@@ -1,0 +1,30 @@
+{
+  "name": "@jutro/cli-plugin-generate-digital-sdk",
+  "description": "The digital Jutro SDK generator command for Jutro Platform CLI",
+  "version": "10.10.10",
+  "author": "Guidewire",
+  "publishConfig": {
+    "registry": "https://artifactory.guidewire.com/api/npm/jutro-npm-dev"
+  },
+  "dependencies": {
+    "@digitalsdk/internal": "10.10.10",
+    "@jutro/cli-common": "10.10.10",
+    "@jutro/sdk-generator": "10.10.10",
+    "@oclif/command": "1.8.36",
+    "@oclif/config": "1.18.17",
+    "@oclif/core": "1.26.2",
+    "fs-extra": "10.1.0",
+    "lodash": "4.17.21"
+  },
+  "engines": {
+    "node": ">=8.0.0"
+  },
+  "files": [
+    "*"
+  ],
+  "license": "Guidewire Proprietary",
+  "main": "src/index",
+  "oclif": {
+    "commands": "./src/commands"
+  }
+}

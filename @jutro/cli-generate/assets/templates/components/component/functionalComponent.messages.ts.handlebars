@@ -1,0 +1,14 @@
+{{#templateConfig}}
+{
+    "filename": "{{ upperFirst name }}/{{upperFirst name}}.messages.ts"
+}
+{{/templateConfig}}
+
+import { defineMessages } from 'react-intl';
+
+export default defineMessages({
+    label: {
+        id: 'jutro-app.components.{{ upperFirst name }}.label',
+        defaultMessage: '{{lowerCase name}}Label',
+    },
+});
