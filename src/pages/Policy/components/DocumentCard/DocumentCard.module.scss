@@ -1,0 +1,74 @@
+.documentCardContainer {
+  grid-column: span 12 / span 12;
+}
+
+@media (min-width: 768px) {
+  .documentCardContainer {
+    grid-column: span 4 / span 4;
+  }
+}
+
+.documentCardContent {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.documentCardHeader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: var(--GW-LAYOUT-3) var(--GW-LAYOUT-4);
+  background-color: var(--GW-BACKGROUND-COLOR);
+  border-bottom: 1px solid var(--GW-BORDER-COLOR);
+}
+
+.documentCardFooter {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: var(--GW-LAYOUT-3);
+  background-color: var(--GW-BACKGROUND-COLOR);
+  border-top: 1px solid var(--GW-BORDER-COLOR);
+}
+
+.documentCardHeaderLeft {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-LAYOUT-4);
+}
+
+.documentCardIcon {
+  width: 36px;
+  height: 36px;
+  color: var(--GW-TEXT-COLOR-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--JDS-COLOR-GRAY-30-INTERNAL);
+  border-radius: var(--GW-PROGRESS-STEP-CURRENT-MARKER-RING-WIDTH);
+}
+
+.documentCardBody {
+  width: 100%;
+  padding: var(--GW-LAYOUT-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--GW-LAYOUT-4);
+
+  h4 {
+    color: var(--GW-TEXT-COLOR-2);
+  }
+}
+
+.documentCardDescription {
+  display: flex;
+  overflow: hidden;
+  text-align: left;
+  width: 100%;
+}
+
+.documentCardDownload {
+  color: var(--GW-BRAND-COLOR-1);
+  cursor: pointer;
+}

@@ -1,0 +1,117 @@
+.policySummaryCardContent {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.policySummaryHeader {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--GW-LAYOUT-3) var(--GW-LAYOUT-4);
+  background-color: var(--GW-BACKGROUND-COLOR);
+  border-bottom: 1px solid var(--GW-BORDER-COLOR);
+}
+
+.policySummaryBodyWrapper {
+  padding: var(--GW-LAYOUT-4);
+  background-color: var(--GW-BACKGROUND-COLOR);
+  display: flex;
+  flex-direction: column;
+  gap: var(--GW-LAYOUT-4);
+}
+
+.policySummaryGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--GW-LAYOUT-4);
+
+  h4 {
+    font-weight: var(--GW-FONT-WEIGHT-REGULAR);
+  }
+
+  p {
+    font-size: var(--GW-FONT-SIZE-H4);
+    font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  }
+}
+
+@media (min-width: 1280px) {
+  .policySummaryGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--GW-LAYOUT-3); /* tighter like screenshot */
+  }
+}
+
+.policySummaryCoverageList {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--GW-LAYOUT-4);
+}
+
+.policySummaryLobGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--GW-LAYOUT-3);
+}
+
+@media (min-width: 768px) {
+  .policySummaryLobGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.policySummarySpan2 {
+  grid-column: span 2;
+}
+
+.policySummaryFooter {
+  background-color: var(--JDS-COLOR-GRAY-20-INTERNAL);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  padding: var(--GW-LAYOUT-3) var(--GW-LAYOUT-4);
+  border-top: 1px solid var(--GW-BORDER-COLOR);
+}
+
+.policySummaryUpdate {
+  font-style: italic;
+  display: flex;
+  align-items: center;
+  gap: var(--GW-LAYOUT-2);
+  color: var(--GW-TEXT-COLOR-2);
+  white-space: nowrap;
+
+  h5 {
+    color: var(--GW-TEXT-COLOR-2);
+  }
+}
+
+.policySummaryToggle {
+  flex-wrap: nowrap;
+}
+
+.policySummaryToggle:hover {
+  background-color: var(--GW-BACKGROUND-COLOR-HOVER);
+}
+
+.policyCoverageSummarySectionHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-LAYOUT-2);
+  margin-bottom: var(--GW-LAYOUT-3);
+}
+
+.policySummarySectionIcon {
+  color: var(--GW-BRAND-COLOR-1);
+  display: flex;
+  align-items: center;
+}
+
+.textFormat {
+  p {
+    font-size: var(--GW-FONT-SIZE-H4);
+  }
+}

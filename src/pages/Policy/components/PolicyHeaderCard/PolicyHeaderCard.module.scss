@@ -1,0 +1,55 @@
+.policyHeaderCard {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  min-height: auto !important;
+}
+
+.policyHeaderCardContent {
+  padding: var(--GW-LAYOUT-1) var(--GW-LAYOUT-3);
+}
+
+/* Main layout */
+.policyHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Left column */
+.policyHeaderLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* Right column (actions) */
+.policyHeaderRight {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-LAYOUT-3);
+}
+
+.policyStatusLine {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-LAYOUT-2);
+  margin-bottom: 2px;
+}
+
+.policyStatusBadge {
+  padding: 1px var(--GW-LAYOUT-2);
+  background-color: var(--JDS-COLOR-GREEN-40-INTERNAL);
+  color: var(--GW-TEXT-COLOR-2);
+  border-radius: var(--GW-BORDER-RADIUS-FULL);
+  font-size: var(--GW-FONT-SIZE-SUBTEXT);
+  font-weight: var(--GW-FONT-WEIGHT-MEDIUM);
+  display: inline-flex;
+  align-items: center;
+}
+
+.buttonContent {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--GW-LAYOUT-2);
+}

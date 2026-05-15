@@ -1,0 +1,142 @@
+.tabularCardContent {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.tabularCardHeader {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--GW-LAYOUT-3) var(--GW-LAYOUT-4);
+  background-color: var(--GW-BACKGROUND-COLOR);
+  border-bottom: 1px solid var(--GW-BORDER-COLOR);
+}
+
+.tabularCardTableWrapper {
+  background-color: var(--GW-BACKGROUND-COLOR);
+  display: flex;
+  flex-direction: column;
+  gap: var(--GW-LAYOUT-4);
+}
+
+.tabularCardTable th {
+  padding: var(--GW-LAYOUT-3) var(--GW_LAYOUT-4) !important;
+  font-size: var(--GW-FONT-SIZE-H4) !important;
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD) !important;
+  background-color: var(--JDS-COLOR-GRAY-30-INTERNAL) !important;
+  color: var(--GW-TEXT-COLOR-2) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-align: left !important;
+  border-bottom: 1px solid var(--GW-BORDER-COLOR);
+}
+
+.tabularCardTable td {
+  text-align: left !important;
+  border-bottom: 1px solid var(--GW-BORDER-COLOR) !important;
+  padding: var(--GW-LAYOUT-3) var(--GW-LAYOUT-4);
+  font-size: var(--GW-FONT-SIZE-H5);
+}
+
+.tabularCardTable table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.statusBadge {
+  margin: 0;
+  padding: 0 var(--GW-LAYOUT-2);
+  min-width: 70px;
+  text-align: left !important;
+  height: 22px;
+  line-height: 22px;
+  border-radius: var(--GW-BORDER-RADIUS-FULL);
+  font-size: var(--GW-FONT-SIZE-H5);
+  font-weight: var(--GW-FONT-WEIGHT-MEDIUM);
+}
+
+.pending {
+  background-color: var(--GW-FOCUS-WARNING-COLOR-LIGHT);
+  color: var(--GW-COLOR-WARNING);
+}
+
+.in-review {
+  background-color: var(--JDS-COLOR-BLUE-30-INTERNAL);
+  color: var(--GW-COLOR-INFO);
+}
+
+.completed {
+  background-color: var(--JDS-COLOR-GREEN-30-INTERNAL);
+  color: var(--GW-COLOR-SUCCESS);
+}
+
+.active {
+  background-color: var(--JDS-COLOR-GREEN-30-INTERNAL);
+  color: var(--GW-COLOR-SUCCESS);
+}
+
+.expired {
+  background-color: var(--JDS-COLOR-GRAY-40-INTERNAL);
+  color: var(--GW-TEXT-COLOR-2);
+}
+
+.claimsDanger {
+  color: var(--GW-COLOR-ERROR) !important;
+  font-size: var(--GW-FONT-SIZE-H4) !important;
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+}
+
+.claimsNormal {
+  font-size: var(--GW-FONT-SIZE-H4) !important;
+}
+
+.recordCountPill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 22px;
+  padding: 0 var(--GW-LAYOUT-3);
+  border-radius: var(--GW-BORDER-RADIUS-FULL);
+  background-color: var(--JDS-COLOR-GRAY-40-INTERNAL);
+  color: var(--GW-TEXT-COLOR-1);
+  font-size: var(--GW-FONT-SIZE-SECONDARY-LABEL);
+  font-weight: var(--GW-FONT-WEIGHT-MEDIUM);
+}
+
+.termPeriodText {
+  color: var(--GW-TEXT-COLOR-1) !important;
+  font-size: var(--GW-FONT-SIZE-H4) !important;
+}
+
+.policyTypeText {
+  color: var(--GW-TEXT-COLOR-2) !important;
+  font-size: var(--GW-FONT-SIZE-H4) !important;
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD) !important;
+}
+
+.premiumText {
+  color: var(--GW-TEXT-COLOR-1) !important;
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD) !important;
+  font-size: var(--GW-FONT-SIZE-H4) !important;
+}
+
+.requestDateText {
+  margin: 0;
+  color: var(--GW-TEXT-COLOR-1) !important;
+  font-size: var(--GW-FONT-SIZE-H4) !important;
+}
+
+.changeTypeText {
+  margin: 0;
+  color: var(--GW-TEXT-COLOR-1) !important;
+  font-size: var(--GW-FONT-SIZE-H4) !important;
+}
+
+.estimatedCompletionText {
+  margin: 0;
+  color: var(--GW-TEXT-COLOR-1) !important;
+  font-size: var(--GW-FONT-SIZE-H4) !important;
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD) !important;
+}
