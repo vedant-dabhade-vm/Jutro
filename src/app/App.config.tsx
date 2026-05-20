@@ -1,13 +1,14 @@
 import React from 'react';
 import { HelpPopoverItems } from '../components/HelpPopoverItems/HelpPopoverItems';
 import { Settings } from '../pages/Settings/Settings';
+import { Policy } from '../pages/Policy/Policy';
 import messages from './App.messages';
 
 export default {
     'floorplan.default': {
         type: 'floorplan',
         scrollContent: false,
-        showLeftSide: false,
+        showLeftSide: true,
         showRightSide: false,
         showFooter: false,
         routes: [
@@ -22,6 +23,13 @@ export default {
                 path: '/settings',
                 exact: true,
                 component: Settings,
+            },
+            {
+                title: 'Policy',
+                path: '/Policy',
+                exact: true,
+                component: Policy,
+                icon: 'mi-insert-drive-file',
             },
         ],
         header: {

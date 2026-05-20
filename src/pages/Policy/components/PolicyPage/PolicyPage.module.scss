@@ -1,0 +1,71 @@
+.policyPage {
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--GW-BACKGROUND-COLOR-BODY);
+  padding: var(--GW-LAYOUT-4);
+}
+
+/* ============================
+   Inner Container
+============================ */
+.policyContainer {
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--GW-LAYOUT-6);
+}
+
+/* ============================
+   Main Grid Layout
+============================ */
+.policyGrid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--GW-LAYOUT-6);
+}
+
+/* ============================
+   LEFT COLUMN
+============================ */
+
+.policyLeft {
+  grid-column: span 12;
+  display: flex;
+  flex-direction: column;
+  gap: var(--GW-LAYOUT-6);
+}
+
+@media (min-width: 768px) {
+  .policyLeft {
+    grid-column: span 4;
+  }
+}
+
+/* ============================
+   RIGHT COLUMN
+============================ */
+.policyRight {
+  grid-column: span 12;
+  display: flex;
+  flex-direction: column;
+  gap: var(--GW-LAYOUT-6);
+}
+
+@media (min-width: 768px) {
+  .policyRight {
+    grid-column: span 8;
+  }
+}
+
+/* ============================
+   DOCUMENT ROW
+============================ */
+.policyFullRow {
+  grid-column: span 12;
+}
+
+.policyDocumentsGrid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--GW-LAYOUT-6);
+}

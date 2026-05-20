@@ -1,0 +1,44 @@
+.awaitingSignatureCard {
+  border-left: 4px solid var(--GW-FOCUS-ERROR-COLOR-LIGHT) !important;
+}
+
+.awaitingSignatureCardContent {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.awaitingSignatureCardHeader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--GW-LAYOUT-4);
+  padding: var(--GW-LAYOUT-3) var(--GW-LAYOUT-4);
+  background-color: var(--GW-BACKGROUND-COLOR);
+  border-bottom: 1px solid var(--GW-BORDER-COLOR);
+}
+
+.awaitingSignatureIcon {
+  width: 36px;
+  height: 36px;
+  color: var(--GW-COLOR-ERROR);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--JDS-COLOR-RED-30-INTERNAL);
+  border-radius: var(--GW-PROGRESS-STEP-CURRENT-MARKER-RING-WIDTH);
+}
+
+.awaitingSignatureCardBodyWrapper {
+  padding-top: var(--GW-LAYOUT-4);
+  background-color: var(--GW-BACKGROUND-COLOR);
+  display: flex;
+  flex-direction: column;
+  gap: var(--GW-LAYOUT-4);
+}
+
+.awaitingSignatureSignNow {
+  width: 100%;
+  background-color: var(--GW-COLOR-ERROR);
+  margin-top: var(--GW-LAYOUT-2);
+}
