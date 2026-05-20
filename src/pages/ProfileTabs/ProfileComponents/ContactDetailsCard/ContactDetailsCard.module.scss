@@ -1,0 +1,95 @@
+.card {
+    height: 100%;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--GW-LAYOUT-4);
+    margin-bottom: var(--GW-LAYOUT-8);
+}
+
+.titleWrapper {
+    display: flex;
+    align-items: center;
+    gap: var(--GW-SPACING-4);
+    min-width: 0;
+}
+
+.contactIcon {
+    flex-shrink: 0;
+    color: var(--GW-BRAND-COLOR-1);
+    font-size: var(--GW-ICON-FONT-SIZE-3);
+}
+
+.cardTitle {
+    color: var(--GW-TEXT-COLOR-1);
+    font-size: var(--GW-FONT-SIZE-H2);
+    line-height: var(--GW-LINE-HEIGHT-H2);
+
+    
+}
+
+.editButton {
+    flex-shrink: 0;
+    padding: var(--GW-SPACING-2);
+
+    :global(.MuiSvgIcon-root) {
+        font-size: 1.25rem;
+    }
+}
+
+.content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--GW-LAYOUT-8);
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--GW-SPACING-2);
+    min-width: 0;
+}
+
+.label {
+    font-size: var(--GW-FONT-SIZE-H4);
+    line-height: var(--GW-LINE-HEIGHT-H4);
+
+   
+}
+
+.value {
+    font-size: var(--GW-FONT-SIZE-BODY);
+    line-height: var(--GW-LINE-HEIGHT-BODY);
+    word-break: break-word;
+}
+
+@media (max-width: 768px) {
+    .content {
+        gap: var(--GW-LAYOUT-6);
+    }
+}
+
+
+@media (max-width: 580px) {
+    .header {
+        margin-bottom: var(--GW-LAYOUT-6);
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+        gap: var(--GW-LAYOUT-5);
+    }
+
+    .cardTitle {
+        font-size: var(--GW-FONT-SIZE-H3);
+        line-height: var(--GW-LINE-HEIGHT-H3);
+    }
+
+    .value {
+        font-size: var(--GW-FONT-SIZE-BODY);
+        line-height: var(--GW-LINE-HEIGHT-BODY);
+    }
+}

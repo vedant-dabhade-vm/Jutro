@@ -1,0 +1,35 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--GW-LAYOUT-6);
+    width: 100%;
+}
+
+.topSection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--GW-LAYOUT-4);
+    width: 100%;
+    margin-top: var(--GW-LAYOUT-6);
+}
+
+.personalCard,
+.contactCard {
+    min-width: 0;
+}
+
+@media (max-width: 1024px) {
+    .topSection {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 580px) {
+    .container {
+        gap: var(--GW-LAYOUT-5);
+    }
+
+    .topSection {
+        gap: var(--GW-LAYOUT-5);
+    }
+}

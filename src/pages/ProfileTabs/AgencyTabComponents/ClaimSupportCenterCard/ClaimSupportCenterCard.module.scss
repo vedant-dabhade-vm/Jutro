@@ -1,0 +1,91 @@
+.card {
+    width: 100%;
+    min-height: 12rem;
+    padding: var(--GW-LAYOUT-8);
+    background-color: var(--JDS-COLOR-BACKGROUND-INFORMATION-INTERNAL);
+    border-radius: calc(var(--GW-BORDER-RADIUS) * 2);
+    box-shadow: var(--GW-SHADOW-2);
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.title {
+    color: var(--GW-TEXT-COLOR-3);
+    font-size: calc(var(--GW-FONT-SIZE-H2) + 0.5rem);
+    line-height: 1.3;
+    font-weight: var(--GW-FONT-WEIGHT-BOLD);
+}
+
+.description {
+    margin-top: var(--GW-LAYOUT-4);
+    max-width: 62rem;
+    color: var(--GW-TEXT-COLOR-3);
+    font-size: calc(var(--GW-FONT-SIZE-BODY) + 0.125rem);
+    line-height: 1.7;
+    font-weight: var(--GW-FONT-WEIGHT-REGULAR);
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--GW-SPACING-4);
+    margin-top: var(--GW-LAYOUT-6);
+}
+
+.primaryButton,
+.secondaryButton {
+    min-width: 12rem;
+min-height: 2.3rem;
+    flex-shrink: 0;
+    border: 1px solid var(--GW-BORDER-COLOR-LIGHT); border-radius: calc(var(--GW-BORDER-RADIUS) * 2);
+
+}
+
+.secondaryButton{
+    background-color: var(--JDS-COLOR-BACKGROUND-INFORMATION-INTERNAL);
+}
+
+
+@media (max-width: 768px) {
+    .card {
+        padding: var(--GW-LAYOUT-6);
+    }
+
+    .title {
+        font-size: var(--GW-FONT-SIZE-H2);
+    }
+}
+
+
+@media (max-width: 580px) {
+    .card {
+        padding: var(--GW-LAYOUT-5);
+    }
+
+    .title {
+        font-size: var(--GW-FONT-SIZE-H3);
+    }
+
+    .description {
+        font-size: var(--GW-FONT-SIZE-BODY);
+    }
+
+    .actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .primaryButton,
+    .secondaryButton {
+        width: 100%;
+        min-width: 100%;
+
+    }
+}
