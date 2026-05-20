@@ -37,7 +37,7 @@ export const useFloorPlansWithNavigationPlacement = (): FloorPlans => {
         () =>
             updateNavigationPlacementConfig(
                 Object.values(floorPlanConfig),
-                currentNavigationPlacement
+                currentNavigationPlacement ?? 'left'
             ),
         [currentNavigationPlacement]
     );

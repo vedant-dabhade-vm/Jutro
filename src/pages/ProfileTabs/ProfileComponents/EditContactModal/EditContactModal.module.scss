@@ -1,0 +1,326 @@
+.modal {
+    width: 80vw;
+
+    min-height: 72vh;
+
+    max-height: 92vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    padding: 0 !important;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+
+
+.modal :global(.jut__ModalBody),
+.modal :global(.jut__ModalFooter),
+.modal :global(.jut__ModalHeader) {
+    padding: 0;
+
+    margin: 0;
+
+    border: none;
+}
+
+
+
+.container {
+    display: flex;
+
+    flex-direction: column;
+
+    min-height: 82vh;
+
+    background: var(--GW-CARD-BACKGROUND-COLOR);
+}
+
+
+
+.header {
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 24px;
+
+    border-bottom: 1px solid
+        var(--GW-BORDER-COLOR-LIGHT);
+}
+
+.headerLeft {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.backIcon {
+    cursor: pointer;
+
+    font-size: 20px;
+
+    transition: opacity
+        var(--GW-ANIMATION-DURATION) ease;
+}
+
+.backIcon:hover {
+    opacity: 0.7;
+}
+
+.headerTitle {
+    font-size: 18px;
+
+    font-weight:
+        var(--GW-FONT-WEIGHT-MEDIUM);
+}
+
+
+
+.closeButton {
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    font-size: 24px;
+
+    padding: 0;
+
+    line-height: 1;
+
+    color: var(--GW-TEXT-COLOR-1);
+}
+
+
+
+.content {
+    flex: 1;
+
+    background-color:
+        var(--GW-BACKGROUND-COLOR-ELEMENT);
+
+    padding: 30px 38px 24px;
+}
+
+
+
+.profileSection {
+    margin-bottom: 28px;
+}
+
+.profileName {
+    font-size: 32px;
+
+    font-weight:
+        var(--GW-FONT-WEIGHT-BOLD);
+
+    line-height: 40px;
+
+    margin-bottom: 4px;
+}
+
+.profileSubtitle {
+    font-size: 14px;
+
+    line-height: var(--GW-LINE-HEIGHT-BODY);
+}
+
+
+
+.confirmationModal {
+    width: 420px;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    background: var(--GW-CARD-BACKGROUND-COLOR);
+}
+
+.confirmationContainer {
+    padding: 24px;
+
+    background: var(--GW-CARD-BACKGROUND-COLOR);
+}
+
+.confirmationTitle {
+    font-size: 20px;
+
+    font-weight:
+        var(--GW-FONT-WEIGHT-BOLD);
+
+    margin-bottom: 12px;
+
+    color: var(--GW-TEXT-COLOR-1);
+}
+
+.confirmationText {
+    font-size: 14px;
+
+    line-height: 22px;
+
+    margin-bottom: 24px;
+
+    color: var(--GW-TEXT-COLOR-2);
+}
+
+.confirmationFooter {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 12px;
+}
+
+
+
+.formGrid {
+    display: grid;
+
+    grid-template-columns: repeat(
+        3,
+        minmax(0, 1fr)
+    );
+
+    column-gap: 22px;
+
+    row-gap: 18px;
+}
+
+
+
+.formGrid :global(.jut__TextInput),
+.formGrid :global(.jut__Select),
+.formGrid :global(.jut__DatePicker) {
+    width: 100%;
+}
+
+
+
+.formGrid :global(.jut__FieldLabel) {
+    margin-bottom: 5px;
+
+    font-size:
+        var(--GW-FONT-SIZE-SUBTEXT);
+
+    color: var(--GW-TEXT-COLOR-1);
+
+    font-weight:
+        var(--GW-FONT-WEIGHT-MEDIUM);
+}
+
+
+
+.footer {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 14px;
+
+    padding: 18px 38px 24px;
+
+    border-top: 1px solid
+        var(--GW-BORDER-COLOR-LIGHT);
+
+    background: var(--GW-CARD-BACKGROUND-COLOR);
+}
+
+.cancelButton,
+.saveButton {
+    width: 100%;
+
+    min-height: 2.5rem;
+
+    font-weight:
+        var(--GW-FONT-WEIGHT-SEMI-BOLD);
+}
+
+
+
+@media (max-width: 900px) {
+    .modal {
+        width: 98vw;
+    }
+
+    .content {
+        padding: 24px;
+    }
+
+    .footer {
+        padding: 18px 24px 24px;
+    }
+
+    .formGrid {
+        grid-template-columns: repeat(
+            2,
+            minmax(0, 1fr)
+        );
+    }
+}
+
+
+
+@media (max-width: 640px) {
+    .modal {
+        width: 100vw;
+
+        height: 100vh;
+
+        max-width: 100%;
+
+        border-radius: 0;
+    }
+
+    .container {
+        min-height: 100vh;
+    }
+
+    .header {
+        padding: 0 16px;
+    }
+
+    .content {
+        padding: 18px 16px;
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+
+        padding: 16px;
+    }
+
+    .formGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .profileName {
+        font-size: 24px;
+
+        line-height: 32px;
+    }
+
+    .confirmationModal {
+        width: 100%;
+    }
+
+    .confirmationContainer {
+        padding: 20px;
+    }
+
+    .confirmationFooter {
+        flex-direction: column;
+    }
+}

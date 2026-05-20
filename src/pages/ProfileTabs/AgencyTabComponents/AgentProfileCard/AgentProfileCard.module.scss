@@ -1,0 +1,205 @@
+.card {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    height: 100%;
+}
+
+.profileSection {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    width: 100%;
+}
+
+.avatar {
+    width: 7.5rem;
+    height: 7.5rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background-color: var(--GW-BACKGROUND-COLOR-ELEMENT);
+
+    color: var(--GW-TEXT-COLOR-1);
+
+    font-size: calc(var(--GW-FONT-SIZE-H1) + 1rem);
+
+    font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+}
+
+.name {
+    margin-top: var(--GW-LAYOUT-5);
+
+    text-align: center;
+
+    color: var(--GW-TEXT-COLOR-1);
+
+    font-size: var(--GW-FONT-SIZE-H2);
+
+    line-height: var(--GW-LINE-HEIGHT-H2);
+
+    font-weight: var(--GW-FONT-WEIGHT-BOLD);
+}
+
+.role {
+    margin-top: var(--GW-SPACING-1);
+
+    text-align: center;
+
+    color: var(--GW-TEXT-COLOR-2);
+
+    font-size: var(--GW-FONT-SIZE-BODY);
+
+    line-height: var(--GW-LINE-HEIGHT-BODY);
+
+    font-weight: var(--GW-FONT-WEIGHT-REGULAR);
+}
+
+.badges {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: var(--GW-SPACING-3);
+
+    width: 100%;
+
+    margin-top: var(--GW-LAYOUT-5);
+}
+
+.ratingBadge,
+.topRatedBadge {
+    padding: var(--GW-SPACING-2) var(--GW-SPACING-4);
+
+    border-radius: var(--GW-BORDER-RADIUS-FULL);
+
+    font-size: var(--GW-FONT-SIZE-SUBTEXT);
+
+    font-weight: var(--GW-FONT-WEIGHT-BOLD);
+
+    white-space: nowrap;
+}
+
+.ratingBadge {
+    background-color: var( --JDS-COLOR-GREEN-40-INTERNAL);
+
+    color: var(--JDS-COLOR-GREEN-90-INTERNAL);
+}
+
+.topRatedBadge {
+    background-color: var(--GW-BACKGROUND-COLOR-ELEMENT);
+
+    color: var(--GW-TEXT-COLOR-1);
+}
+
+.contactList {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: var(--GW-SPACING-4);
+
+    width: 100%;
+
+    margin-top: var(--GW-LAYOUT-6);
+}
+
+.contactItem {
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--GW-SPACING-4);
+
+    width: 100%;
+
+    padding: var(--GW-LAYOUT-4);
+
+    border-radius: var(--GW-BORDER-RADIUS);
+
+    background-color: var(--GW-BACKGROUND-COLOR-ELEMENT);
+
+    transition: background-color var(--GW-ANIMATION-DURATION);
+   
+
+}
+
+
+.icon {
+    flex-shrink: 0;
+
+  
+
+    font-size: var(--GW-ICON-FONT-SIZE-2);
+}
+
+.contactText {
+    color: var(--GW-TEXT-COLOR-1);
+
+    font-size: var(--GW-FONT-SIZE-BODY);
+
+    line-height: var(--GW-LINE-HEIGHT-BODY);
+
+    font-weight: var(--GW-FONT-WEIGHT-REGULAR);
+
+    word-break: break-word;
+}
+
+.bookButton {
+    width: 100%;
+      min-height: 2.5rem;
+
+    font-size: var(--GW-FONT-SIZE-H4);
+background-color: var(--JDS-COLOR-BACKGROUND-INFORMATION-INTERNAL);
+   
+    margin-top:8.5rem;
+   
+}
+
+
+@media (max-width: 768px) {
+    .avatar {
+        width: 6rem;
+        height: 6rem;
+
+        font-size: var(--GW-FONT-SIZE-H1);
+    }
+
+    .name {
+        font-size: var(--GW-FONT-SIZE-H3);
+
+        line-height: var(--GW-LINE-HEIGHT-H3);
+    }
+
+    .contactItem {
+        padding: var(--GW-LAYOUT-3);
+    }
+}
+
+
+@media (max-width: 580px) {
+    .badges {
+        gap: var(--GW-SPACING-2);
+    }
+
+    .ratingBadge,
+    .topRatedBadge {
+        width: 100%;
+
+        text-align: center;
+    }
+}
