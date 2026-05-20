@@ -5,11 +5,8 @@
 
 .sectionTitle {
     margin-bottom: var(--GW-LAYOUT-5);
-
     color: var(--GW-TEXT-COLOR-1);
-
     font-size: var(--GW-FONT-SIZE-H2);
-
     line-height: var(--GW-LINE-HEIGHT-H2);
 
    
@@ -21,41 +18,29 @@
 
 .activityList {
     display: flex;
-
     flex-direction: column;
 }
 
 .activityItem {
     display: flex;
-
     align-items: center;
-
     justify-content: space-between;
-
     gap: var(--GW-LAYOUT-5);
-
     padding: var(--GW-LAYOUT-3) 0;
 }
 
 .activityInfo {
     display: flex;
-
     align-items: flex-start;
-
     gap: var(--GW-LAYOUT-5);
-
     min-width: 0;
-
     flex: 1;
 }
 
 .icon {
     flex-shrink: 0;
-
     margin-top: 0.125rem;
-
     color: var(--GW-TEXT-COLOR-2);
-
     font-size: 2rem;
 }
 
@@ -65,9 +50,7 @@
 
 .title {
     color: var(--GW-TEXT-COLOR-1);
-
     font-size: var(--GW-FONT-SIZE-H3);
-
     line-height: var(--GW-LINE-HEIGHT-H3);
 
    
@@ -75,21 +58,15 @@
 
 .date {
     margin-top: var(--GW-SPACING-1);
-
     color: var(--GW-TEXT-COLOR-2);
-
     font-size: var(--GW-FONT-SIZE-BODY);
-
     line-height: var(--GW-LINE-HEIGHT-BODY);
-
     font-weight: var(--GW-FONT-WEIGHT-REGULAR);
 }
 
 .divider {
     width: 100%;
-
     height: 1px;
-
     background-color: var(--GW-BORDER-COLOR-LIGHT);
 }
 
@@ -103,7 +80,6 @@
 @media (max-width: 580px) {
     .activityItem {
         flex-direction: column;
-
         align-items: flex-start;
     }
 
@@ -113,19 +89,16 @@
 
     .sectionTitle {
         font-size: var(--GW-FONT-SIZE-H3);
-
         line-height: var(--GW-LINE-HEIGHT-H3);
     }
 
     .title {
         font-size: var(--GW-FONT-SIZE-BODY);
-
         line-height: var(--GW-LINE-HEIGHT-BODY);
     }
 
     .date {
         font-size: var(--GW-FONT-SIZE-SUBTEXT);
-
         line-height: var(--GW-LINE-HEIGHT-SUBTEXT);
     }
 }

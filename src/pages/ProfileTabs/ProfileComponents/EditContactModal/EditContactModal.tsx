@@ -80,7 +80,7 @@ export const EditContactModal = ({
                             }
                             onClick={onClose}
                         >
-                            {'X'}
+                            X
                         </button>
                     </div>
 
@@ -95,7 +95,7 @@ export const EditContactModal = ({
                                     styles.profileName
                                 }
                             >
-                                {'John Michael Smith'}
+                                John Michael Smith
                             </div>
 
                             <div
@@ -247,7 +247,7 @@ export const EditContactModal = ({
                                 styles.confirmationTitle
                             }
                         >
-                            {'Confirm Changes'}
+                            Confirm Changes
                         </div>
 
                         <div
@@ -255,9 +255,7 @@ export const EditContactModal = ({
                                 styles.confirmationText
                             }
                         >
-                            {
-                                'Are you sure you want to save these changes?'
-                            }
+                            Are you sure you want to save these changes?
                         </div>
 
                         <div

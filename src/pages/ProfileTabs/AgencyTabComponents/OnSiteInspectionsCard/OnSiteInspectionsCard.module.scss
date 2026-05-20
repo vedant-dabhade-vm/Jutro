@@ -4,64 +4,45 @@
 
 .contentWrapper {
     display: flex;
-
     align-items: flex-start;
-
     gap: var(--GW-LAYOUT-5);
 }
 
 .iconContainer {
     width: 3rem;
     height: 3rem;
-
     display: flex;
-
     align-items: center;
-
     justify-content: center;
-
     flex-shrink: 0;
-
     border-radius: var(--GW-BORDER-RADIUS);
-
     background-color: var(--JDS-COLOR-BACKGROUND-INFORMATION-INTERNAL);
 }
 
 .icon {
     color: var(--GW-TEXT-COLOR-3);
-
     font-size: var(--GW-ICON-FONT-SIZE-3);
 }
 
 .content {
     display: flex;
-
     flex-direction: column;
-
     gap: var(--GW-SPACING-2);
-
     min-width: 0;
-
     flex: 1;
 }
 
 .title {
     color: var(--GW-TEXT-COLOR-1);
-
     font-size: var(--GW-FONT-SIZE-H2);
-
     line-height: var(--GW-LINE-HEIGHT-H2);
-
     font-weight: var(--GW-FONT-WEIGHT-BOLD);
 }
 
 .description {
     color: var(--GW-TEXT-COLOR-2);
-
     font-size: var(--GW-FONT-SIZE-BODY);
-
     line-height: var(--GW-LINE-HEIGHT-BODY);
-
     font-weight: var(--GW-FONT-WEIGHT-REGULAR);
 }
 
@@ -81,13 +62,11 @@
 @media (max-width: 580px) {
     .title {
         font-size: var(--GW-FONT-SIZE-H3);
-
         line-height: var(--GW-LINE-HEIGHT-H3);
     }
 
     .description {
         font-size: var(--GW-FONT-SIZE-SUBTEXT);
-
         line-height: var(--GW-LINE-HEIGHT-SUBTEXT);
     }
 

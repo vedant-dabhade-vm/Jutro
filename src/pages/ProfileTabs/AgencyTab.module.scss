@@ -1,42 +1,30 @@
 .dashboard {
     display: grid;
-
-  
     grid-template-columns: 20rem 1fr;
-
     gap: var(--GW-LAYOUT-5);
-
     width: 100%;
-
     padding: var(--GW-LAYOUT-5);
-
     background-color: var(--GW-BACKGROUND-COLOR-BODY);
 }
 
 .leftSection {
     display: flex;
     flex-direction: column;
-
     gap: var(--GW-LAYOUT-5);
-
     width: 100%;
 }
 
 .rightSection {
     display: flex;
     flex-direction: column;
-
     gap: var(--GW-LAYOUT-5);
-
     min-width: 0;
 }
 
 .infoCards {
     display: grid;
     grid-template-columns: 1fr 1fr;
-
     gap: var(--GW-LAYOUT-5);
-
     width: 100%;
 }
 
@@ -64,7 +52,6 @@
 @media (max-width: 580px) {
     .dashboard {
         gap: var(--GW-LAYOUT-4);
-
         padding: var(--GW-LAYOUT-3);
     }
 

@@ -1,18 +1,11 @@
 .modal {
     width: 80vw;
-
     min-height: 72vh;
-
     max-height: 92vh;
-
     display: flex;
-
     flex-direction: column;
-
     padding: 0 !important;
-
     border-radius: 8px;
-
     overflow: hidden;
 }
 
@@ -22,9 +15,7 @@
 .modal :global(.jut__ModalFooter),
 .modal :global(.jut__ModalHeader) {
     padding: 0;
-
     margin: 0;
-
     border: none;
 }
 
@@ -32,11 +23,8 @@
 
 .container {
     display: flex;
-
     flex-direction: column;
-
     min-height: 87vh;
-
     background: var(--GW-CARD-BACKGROUND-COLOR);
 }
 
@@ -44,30 +32,22 @@
 
 .header {
     height: 58px;
-
     display: flex;
-
     align-items: center;
-
     justify-content: space-between;
-
     padding: 0 24px;
-
     border-bottom: 1px solid
         var(--GW-BORDER-COLOR-LIGHT);
 }
 
 .headerLeft {
     display: flex;
-
     align-items: center;
-
     gap: 10px;
 }
 
 .backIcon {
     cursor: pointer;
-
     font-size: 20px;
 
  
@@ -77,10 +57,8 @@
 
 .headerTitle {
     font-size: 18px;
-
     font-weight:
         var(--GW-FONT-WEIGHT-MEDIUM);
-
     color: var(--GW-TEXT-COLOR-1);
 }
 
@@ -88,17 +66,11 @@
 
 .closeButton {
     border: none;
-
     background: transparent;
-
     cursor: pointer;
-
     font-size: 24px;
-
     padding: 0;
-
     line-height: 1;
-
     color: var(--GW-TEXT-COLOR-1);
 }
 
@@ -106,10 +78,8 @@
 
 .content {
     flex: 1;
-
     background-color:
         var(--GW-BACKGROUND-COLOR-ELEMENT);
-
     padding: 30px 38px 24px;
 }
 
@@ -121,22 +91,16 @@
 
 .profileName {
     font-size: 32px;
-
     font-weight:
         var(--GW-FONT-WEIGHT-BOLD);
-
     line-height: 40px;
-
     color: var(--GW-TEXT-COLOR-1);
-
     margin-bottom: 4px;
 }
 
 .profileSubtitle {
     font-size: 14px;
-
     color: var(--GW-TEXT-COLOR-2);
-
     line-height: var(--GW-LINE-HEIGHT-BODY);
 }
 
@@ -144,15 +108,11 @@
 
 .formGrid {
     display: grid;
-
     grid-template-columns: repeat(
         3,
         minmax(0, 1fr)
     );
-
-    column-gap: 22px;
-
-    row-gap: 18px;
+    gap: 18px 22px;
 }
 
 
@@ -167,12 +127,9 @@
 
 .formGrid :global(.jut__FieldLabel) {
     margin-bottom: 5px;
-
     font-size:
         var(--GW-FONT-SIZE-SUBTEXT);
-
     color: var(--GW-TEXT-COLOR-1);
-
     font-weight:
         var(--GW-FONT-WEIGHT-MEDIUM);
 }
@@ -181,25 +138,18 @@
 
 .footer {
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     gap: 14px;
-
     padding: 18px 38px 24px;
-
     border-top: 1px solid
         var(--GW-BORDER-COLOR-LIGHT);
-
     background: var(--GW-CARD-BACKGROUND-COLOR);
 }
 
 .cancelButton,
 .saveButton {
     width: 100%;
-
     min-height: 2.5rem;
-
     font-weight:
         var(--GW-FONT-WEIGHT-SEMI-BOLD);
 }
@@ -207,48 +157,36 @@
 
 .confirmationModal {
     width: 420px;
-
     border-radius: 8px;
-
     overflow: hidden;
-
     background:
         var(--GW-CARD-BACKGROUND-COLOR);
 }
 
 .confirmationContainer {
     padding: 24px;
-
     background:
         var(--GW-CARD-BACKGROUND-COLOR);
 }
 
 .confirmationTitle {
     font-size: 20px;
-
     font-weight:
         var(--GW-FONT-WEIGHT-BOLD);
-
     color: var(--GW-TEXT-COLOR-1);
-
     margin-bottom: 12px;
 }
 
 .confirmationText {
     font-size: 14px;
-
     line-height: 22px;
-
     color: var(--GW-TEXT-COLOR-2);
-
     margin-bottom: 24px;
 }
 
 .confirmationFooter {
     display: flex;
-
     justify-content: flex-end;
-
     gap: 12px;
 }
 
@@ -279,11 +217,8 @@
 @media (max-width: 640px) {
     .modal {
         width: 100vw;
-
         height: 100vh;
-
         max-width: 100%;
-
         border-radius: 0;
     }
 
@@ -301,7 +236,6 @@
 
     .footer {
         grid-template-columns: 1fr;
-
         padding: 16px;
     }
 
@@ -311,7 +245,6 @@
 
     .profileName {
         font-size: 24px;
-
         line-height: 32px;
     }
 
