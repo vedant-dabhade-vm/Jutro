@@ -1,0 +1,95 @@
+.card {
+  width: 300px;
+  // height: 450px;
+  background-color: var(--GW-BACKGROUND-COLOR);
+  border: 1px solid var(--GW-BORDER-COLOR);
+  border-radius: 8px;
+  padding: var(--GW-LAYOUT-5);
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  // margin-bottom: var(--GW-LAYOUT-2);
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-SPACING-2);
+  font-size: var(--GW-FONT-SIZE-H3);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  color: var(--GW-TEXT-COLOR-1);
+}
+
+.icon {
+  color: var(--GW-COLOR-SUCCESS);
+}
+
+.claimId {
+  font-size: var(--GW-FONT-SIZE-BODY);
+  color: var(--GW-TEXT-COLOR-1);
+  // margin-bottom: var(--GW-LAYOUT-3);
+}
+
+.claimStatus {
+  text-align: right;
+  margin-bottom: var(--GW-LAYOUT-3);
+}
+
+.statusProcessing {
+  background-color: var(--GW-COLOR-SUCCESS);
+  color: var(--GW-COLOR-SUCCESS-CONTRAST);
+  font-size: var(--GW-FONT-SIZE-SECONDARY-LABEL);
+  font-weight: var(--GW-FONT-WEIGHT-MEDIUM);
+  border-radius: 4px;
+  padding: 2px 8px;
+  display: inline-block;
+}
+
+.progressBar {
+  flex: 1;
+  height: 6px;
+  background-color: #e1e6ec;
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: var(--GW-LAYOUT-3);
+}
+
+.progressFill {
+  width: 60%;
+  height: 100%;
+  background-color: var(--GW-COLOR-SUCCESS);
+}
+
+.arrivalText {
+  font-size: var(--GW-FONT-SIZE-BODY);
+  color: var(--GW-TEXT-COLOR-2);
+  margin-bottom: var(--GW-LAYOUT-3);
+}
+
+.divider {
+  border-bottom: 1px solid var(--GW-BORDER-COLOR);
+  margin: var(--GW-LAYOUT-3) 0;
+}
+
+.methodRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.methodLabel {
+  font-size: var(--GW-FONT-SIZE-BODY);
+  color: var(--GW-TEXT-COLOR-1);
+}
+
+.changeLink {
+  color: #1d70bb;
+  font-size: var(--GW-FONT-SIZE-BODY);
+  font-weight: var(--GW-FONT-WEIGHT-MEDIUM);
+  cursor: pointer;
+}

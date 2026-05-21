@@ -1,0 +1,86 @@
+.billingHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--GW-LAYOUT-6) var(--GW-LAYOUT-6) 0;
+  background-color: transparent;
+  border: none;
+}
+
+.headerLeft {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: var(--GW-FONT-SIZE-H2);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  color: var(--GW-TEXT-COLOR-1);
+  margin: 0;
+}
+
+.subtitle {
+  font-size: var(--GW-FONT-SIZE-BODY);
+  color: var(--GW-TEXT-COLOR-2);
+  margin-top: 4px;
+}
+
+.downloadBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--GW-BORDER-COLOR);
+  background-color: var(--GW-BACKGROUND-COLOR);
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: var(--GW-FONT-SIZE-BODY);
+  color: var(--GW-TEXT-COLOR-1);
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.downloadBtn:hover {
+  background-color: var(--GW-COLOR-PRIMARY-LIGHT);
+  border-color: var(--GW-COLOR-PRIMARY);
+}
+
+.downloadIcon {
+  font-size: var(--GW-FONT-SIZE-BODY);
+}
+
+.billingRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: var(--GW-LAYOUT-6);
+  width: 100%;
+  padding-top: var(--GW-LAYOUT-6);
+  padding-bottom: var(--GW-LAYOUT-6);
+}
+
+.billingRow > * {
+  flex: 1;
+  min-width: 300px;
+  height: 250px;
+}
+
+.billingRowTall {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: var(--GW-LAYOUT-6);
+  width: 100%;
+  padding-bottom: var(--GW-LAYOUT-6);
+}
+
+.billingRowTall > * {
+  flex: 1;
+  min-width: 300px;
+}
+
+.billingHistorySection {
+  margin-top: var(--GW-LAYOUT-6);
+}
+
