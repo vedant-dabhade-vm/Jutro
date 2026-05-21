@@ -1,0 +1,92 @@
+.notificationCard {
+  padding-bottom: var(--GW-LAYOUT-3) !important;
+}
+
+
+.notificationHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--GW-SPACING-2);
+    border-bottom: 1px solid var(--GW-SEPARATOR-COLOR);
+}
+
+.cardTitle {
+    margin: 0;
+    color: var(--GW-TEXT-COLOR-1);
+    font-family: var(--GW-FONT-FAMILY);
+    font-size: var(--GW-FONT-SIZE-H4);
+    line-height: var(--GW-LINE-HEIGHT-H4);
+    font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+}
+
+.cardSubtitle {
+    margin: var(--GW-SPACING-2) 0 0;
+    color: var(--GW-TEXT-COLOR-1);
+    font-size: var(--GW-FONT-SIZE-BODY);
+    line-height: var(--GW-LINE-HEIGHT-BODY);
+}
+
+.settingsIcon {
+    width: 20px;
+    height: 20px;
+    color: var(--GW-TEXT-COLOR-2);
+    flex-shrink: 0;
+}
+
+.notificationRow {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--GW-LAYOUT-6);
+    padding: var(--GW-LAYOUT-5) 0;
+    border-bottom: 1px solid var(--GW-SEPARATOR-COLOR);
+}
+
+.notificationRow:last-child {
+    border-bottom: 0;
+}
+
+.notificationInfo {
+    display: grid;
+    grid-template-columns: 20px minmax(0, 1fr);
+    align-items: center;
+    gap: var(--GW-LAYOUT-4);
+}
+
+.notificationIcon {
+    width: 28px;
+    height: 28px;
+    color: var(--GW-TEXT-COLOR-2);
+}
+
+.notificationInfo h4 {
+    margin: 0;
+    color: var(--GW-TEXT-COLOR-1);
+    font-size: var(--GW-FONT-SIZE-H4);
+    line-height: var(--GW-LINE-HEIGHT-H4);
+    font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+}
+
+.notificationInfo p {
+    margin: var(--GW-SPACING-2) 0 0;
+    color: var(--GW-TEXT-COLOR-1);
+    font-size: var(--GW-FONT-SIZE-SECONDARY-LABEL);
+    line-height: var(--GW-LINE-HEIGHT-SECONDARY-LABEL);
+}
+
+.notificationActions {
+    display: flex;
+    align-items: center;
+    gap: var(--GW-LAYOUT-4);
+}
+
+@media (max-width: 768px) {
+    .notificationRow {
+        grid-template-columns: 1fr;
+    }
+
+    .notificationActions {
+        flex-wrap: wrap;
+    }
+}

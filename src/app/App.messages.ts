@@ -14,4 +14,8 @@ export default defineMessages({
         id: 'jutro-app.Pages.Settings.title',
         defaultMessage: 'Settings',
     },
+    pagesProfileTitle: {
+    id: 'app.pages.profile',
+    defaultMessage: 'Profile',
+},
 });

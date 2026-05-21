@@ -1,0 +1,107 @@
+.paperlessCard {
+  padding-bottom: var(--GW-LAYOUT-5);
+  margin-top: var(--GW-LAYOUT-2);
+}
+
+.paperlessHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--GW-LAYOUT-4);
+}
+
+.paperlessTitleWrap {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-SPACING-4);
+}
+
+.paperlessIconBox {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--GW-BORDER-RADIUS);
+  background: var(--GW-COLOR-SUCCESS);
+  color: var(--GW-TEXT-COLOR-3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.paperlessTitle {
+  margin: 0;
+  color: var(--GW-TEXT-COLOR-1);
+  font-family: var(--GW-FONT-FAMILY);
+  font-size: var(--GW-FONT-SIZE-H3);
+  line-height: var(--GW-LINE-HEIGHT-H3);
+  font-weight: var(--GW-FONT-WEIGHT-BOLD);
+}
+
+.mainToggle {
+  min-width: 50px;
+}
+
+.paperlessBody {
+  margin-top: var(--GW-LAYOUT-6);
+}
+
+.paperlessBody p {
+  margin: 0 0 var(--GW-SPACING-3);
+  color: var(--GW-TEXT-COLOR-1);
+  font-size: var(--GW-FONT-SIZE-BODY);
+  line-height: var(--GW-LINE-HEIGHT-BODY);
+}
+
+.successBox {
+  margin-top: var(--GW-LAYOUT-6);
+  max-width: 760px;
+  padding: var(--GW-LAYOUT-4);
+  border: 1px solid var(--GW-COLOR-SUCCESS);
+  border-radius: var(--GW-BORDER-RADIUS);
+  background: var(--GW-COLOR-SUCCESS-BACKGROUND-TINT);
+  color: var(--GW-COLOR-SUCCESS);
+  display: flex;
+  align-items: center;
+  gap: var(--GW-SPACING-3);
+}
+
+.preferenceGrid {
+  margin-top: var(--GW-LAYOUT-6);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--GW-LAYOUT-8);
+}
+
+.preferenceItem {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: var(--GW-SPACING-6);
+}
+
+.preferenceItem p {
+  margin: 0;
+  min-height: 24px;
+  color: var(--GW-TEXT-COLOR-1);
+  font-size: var(--GW-FONT-SIZE-BODY);
+  line-height: var(--GW-LINE-HEIGHT-BODY);
+  font-weight: var(--GW-FONT-WEIGHT-MEDIUM);
+}
+
+.preferenceItem :global(.jut__Switch-root) {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .paperlessHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .mainToggle {
+    width: 100%;
+  }
+
+  .preferenceGrid {
+    grid-template-columns: 1fr;
+  }
+}

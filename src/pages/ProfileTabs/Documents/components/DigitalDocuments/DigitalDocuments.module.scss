@@ -1,0 +1,202 @@
+.digitalCard {
+  overflow: hidden;
+}
+
+.digitalCard :global(.jut__Card-content) {
+  padding: 0;
+}
+
+.digitalHeader {
+  min-height: 56px;
+  width: 100%;
+  padding: var(--GW-LAYOUT-4);
+  border-bottom: 1px solid var(--GW-SEPARATOR-COLOR);
+  background-color: var(--GW-BACKGROUND-COLOR-ELEMENT);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.digitalHeader h2 {
+  margin: 0;
+  color: var(--GW-TEXT-COLOR-1);
+  font-family: var(--GW-FONT-FAMILY);
+  font-size: var(--GW-FONT-SIZE-H3);
+  line-height: var(--GW-LINE-HEIGHT-H3);
+  font-weight: var(--GW-FONT-WEIGHT-BOLD);
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-SPACING-3);
+}
+
+.actionButton {
+  border: 1px solid var(--GW-TEXT-COLOR-1);
+  color: var(--GW-TEXT-COLOR-1);
+  background-color: var(--GW-CARD-BACKGROUND-COLOR);
+  box-shadow: none;
+}
+
+.actionButton:hover,
+.actionButton:focus,
+.actionButton:active {
+  border: 1px solid var(--GW-TEXT-COLOR-1);
+  color: var(--GW-TEXT-COLOR-1);
+  background-color: transparent;
+}
+
+.actionButton :global(svg) {color: var(--GW-TEXT-COLOR-1);
+}
+
+.actionButton :global(.jut__Button-label) {
+  color: var(--GW-TEXT-COLOR-1);
+}
+.actionButton {
+  border: 1px solid var(--GW-TEXT-COLOR-1);
+  color: var(--GW-TEXT-COLOR-1);
+  background-color: var(--GW-CARD-BACKGROUND-COLOR);
+  box-shadow: none;
+}
+
+.actionButton:hover,
+.actionButton:focus,
+.actionButton:active {
+  border: 1px solid var(--GW-TEXT-COLOR-1);
+  color: var(--GW-TEXT-COLOR-1);
+  background-color: transparent;
+}
+
+.actionButton :global(.jut__Button-label) {
+  color: var(--GW-TEXT-COLOR-1);
+}
+
+.actionButton :global(.jut__Button-icon) {
+  color: var(--GW-TEXT-COLOR-1);
+}
+
+.actionButton :global(.jut__Button-icon svg) {
+  color: var(--GW-TEXT-COLOR-1);
+}
+
+.documentList {
+  display: flex;
+  flex-direction: column;
+}
+
+.documentRow {
+  min-height: 90px;
+  padding: var(--GW-LAYOUT-4);
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.3fr)
+    minmax(170px, 1fr)
+    auto;
+  align-items: center;
+  gap: var(--GW-LAYOUT-5);
+  border-bottom: 1px solid var(--GW-SEPARATOR-COLOR);
+}
+
+.documentInfo {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-LAYOUT-4);
+  min-width: 0;
+}
+
+.documentIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--GW-BORDER-RADIUS);
+  background-color: rgba(0, 120, 212, 0.08);
+  color: var(--JDS-COLOR-BACKGROUND-INFORMATION-INTERNAL);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.documentIcon svg {
+  color: var(--JDS-COLOR-BACKGROUND-INFORMATION-INTERNAL);
+}
+
+.documentInfo h3 {
+  margin: 0;
+  color: var(--GW-TEXT-COLOR-1);
+  font-size: var(--GW-FONT-SIZE-BODY);
+  line-height: var(--GW-LINE-HEIGHT-BODY);
+  font-weight: var(--GW-FONT-WEIGHT-BOLD);
+}
+
+.documentInfo p {
+  margin: var(--GW-SPACING-1) 0 0;
+  color: var(--GW-TEXT-COLOR-2);
+  font-size: var(--GW-FONT-SIZE-SECONDARY-LABEL);
+  line-height: var(--GW-LINE-HEIGHT-SECONDARY-LABEL);
+}
+
+.modifiedText {
+  color: var(--GW-TEXT-COLOR-2);
+  font-size: var(--GW-FONT-SIZE-SECONDARY-LABEL);
+  line-height: var(--GW-LINE-HEIGHT-SECONDARY-LABEL);
+}
+
+.rowActions {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-SPACING-3);
+}
+
+.linkButton {
+  color: var(--JDS-COLOR-BACKGROUND-INFORMATION-INTERNAL);
+}
+
+.linkButton:hover,
+.linkButton:focus,
+.linkButton:active {
+  color: var(--JDS-COLOR-BACKGROUND-INFORMATION-INTERNAL);
+  background-color: transparent;
+}
+
+.archiveButton {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--JDS-COLOR-BACKGROUND-INFORMATION-INTERNAL);
+  background: transparent;
+}
+
+.archiveButton:hover,
+.archiveButton:focus,
+.archiveButton:active {
+  background: transparent;
+  color: var(--JDS-COLOR-BACKGROUND-INFORMATION-INTERNAL);
+}
+
+.archiveButton :global(.jut__Button-content) {
+  justify-content: center;
+}
+
+.archiveButton :global(.jut__Button-label) {
+  text-align: center;
+  font-size: var(--GW-FONT-SIZE-BODY);
+  line-height: var(--GW-LINE-HEIGHT-BODY);
+  font-weight: var(--GW-FONT-WEIGHT-MEDIUM);
+}
+
+@media (max-width: 768px) {
+  .digitalHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .documentRow {
+    grid-template-columns: 1fr;
+  }
+
+  .rowActions {
+    flex-wrap: wrap;
+  }
+}

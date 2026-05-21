@@ -1,0 +1,76 @@
+.displayCard {
+  padding-bottom: var(--GW-LAYOUT-5) !important;
+  margin-top: var(--GW-LAYOUT-2);
+}
+
+.displayHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-SPACING-3);
+  margin-bottom: var(--GW-LAYOUT-4);
+}
+
+.displayIcon {
+  color: var(--GW-TEXT-COLOR-1);
+  flex-shrink: 0;
+}
+
+.displayTitle {
+  margin: 0;
+  color: var(--GW-TEXT-COLOR-1);
+  font-family: var(--GW-FONT-FAMILY);
+  font-size: var(--GW-FONT-SIZE-H3);
+  line-height: var(--GW-LINE-HEIGHT-H3);
+  font-weight: var(--GW-FONT-WEIGHT-BOLD);
+}
+
+.languageSection {
+  margin-bottom: var(--GW-LAYOUT-3);
+}
+
+.languageLabel,
+.themeLabel {
+  display: block;
+  margin-bottom: var(--GW-SPACING-3);
+  color: var(--GW-TEXT-COLOR-1);
+  font-size: var(--GW-FONT-SIZE-H4);
+  line-height: var(--GW-LINE-HEIGHT-H4);
+  font-weight: var(--GW-FONT-WEIGHT-MEDIUM);
+}
+
+.themeSection {
+  margin-top: var(--GW-LAYOUT-4);
+}
+
+.themeGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--GW-SPACING-3);
+  margin-top: var(--GW-LAYOUT-3);
+}
+
+.themeBtn {
+  min-height: 60px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  border: 1px solid var(--GW-BRAND-COLOR-1);
+  background: var(--GW-CARD-BACKGROUND-COLOR);
+  box-shadow: none;
+}
+
+.themeBtn svg {
+  margin: 0;
+}
+
+.activeTheme {
+  border: 3px solid var(--GW-BRAND-COLOR-1);
+}
+
+.themeBtn span {
+  margin: 0;
+}
