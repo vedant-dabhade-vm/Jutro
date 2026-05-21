@@ -2,6 +2,7 @@ import React from 'react';
 import { HelpPopoverItems } from '../components/HelpPopoverItems/HelpPopoverItems';
 import { Settings } from '../pages/Settings/Settings';
 import messages from './App.messages';
+import ClaimTab from 'src/pages/claims/ClaimTab';
 
 export default {
     'floorplan.default': {
@@ -22,6 +23,12 @@ export default {
                 path: '/settings',
                 exact: true,
                 component: Settings,
+            },
+            {
+                title: 'claims',
+                path: '/claims',
+                exact: true,
+                component: ClaimTab,
             },
         ],
         header: {

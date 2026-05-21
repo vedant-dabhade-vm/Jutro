@@ -1,0 +1,71 @@
+.card {
+    background: var(--GW-BACKGROUND-COLOR);
+    border: 1px solid var(--GW-BORDER-COLOR-LIGHT);
+    border-radius: 0.5rem;
+    padding: 1.35rem !important;
+    box-shadow: none !important;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+}
+
+.title {
+    color: var(--GW-TEXT-COLOR-1);
+    font-size: 1.75rem;
+    line-height: 2.3rem;
+    font-weight: var(--GW-FONT-WEIGHT-BOLD);
+}
+
+.badge {
+    background: #59b83f;
+    color: #041b47;
+    border-radius: 999px;
+    padding: 0.65rem 1.2rem;
+    font-size: 0.95rem;
+    font-weight: var(--GW-FONT-WEIGHT-BOLD);
+    white-space: nowrap;
+}
+
+.description {
+    color: var(--GW-TEXT-COLOR-1);
+    font-size: 0.98rem;
+    line-height: 1.7rem;
+    margin-bottom: 3rem;
+}
+
+.billing {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: auto;
+}
+
+.billingIcon {
+    color: #59b83f;
+    font-size: 1.2rem;
+}
+
+.billingText {
+    color: #59b83f;
+    font-size: 0.98rem;
+    font-weight: var(--GW-FONT-WEIGHT-BOLD);
+}
+
+.buttonWrapper {
+    margin-top: 1.3rem;
+}
+
+.button {
+    height: 3.3rem !important;
+    border-radius: 0.6rem !important;
+    font-size: 0.95rem !important;
+    font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD) !important;
+}
