@@ -2,6 +2,7 @@ import React from 'react';
 import { HelpPopoverItems } from '../components/HelpPopoverItems/HelpPopoverItems';
 import { Settings } from '../pages/Settings/Settings';
 import messages from './App.messages';
+import { BillingPage } from 'src/pages/Billing/Billing';
 
 export default {
     'floorplan.default': {
@@ -19,9 +20,9 @@ export default {
             },
             {
                 title: messages.pagesSettingsTitle,
-                path: '/settings',
+                path: '/billing',
                 exact: true,
-                component: Settings,
+                component: BillingPage,
             },
         ],
         header: {

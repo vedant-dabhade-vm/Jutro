@@ -1,0 +1,81 @@
+.card {
+  width: 100%;
+  background-color: var(--GW-BACKGROUND-COLOR);
+  border: 1px solid var(--GW-BORDER-COLOR);
+  border-radius: 8px;
+  padding: var(--GW-LAYOUT-5);
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: var(--GW-LAYOUT-4);
+  border-bottom: 1px solid var(--GW-BORDER-COLOR);
+}
+
+.title {
+  font-size: var(--GW-FONT-SIZE-H3);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  color: var(--GW-TEXT-COLOR-1);
+}
+
+.addMethod {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-SPACING-2);
+  color: #1d70bb;
+  font-size: var(--GW-FONT-SIZE-BODY);
+  font-weight: var(--GW-FONT-WEIGHT-MEDIUM);
+  cursor: pointer;
+}
+
+.methodList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--GW-LAYOUT-4);
+  margin-top: var(--GW-LAYOUT-4);
+}
+
+.methodItem {
+  border: 1px solid var(--GW-BORDER-COLOR);
+  border-radius: 6px;
+  padding: var(--GW-LAYOUT-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.methodLeft {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-SPACING-3);
+}
+
+.methodLogo {
+  background-color: #f2f4f7;
+  color: var(--GW-TEXT-COLOR-1);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  font-size: var(--GW-FONT-SIZE-BODY);
+  border-radius: 4px;
+  padding: 6px 10px;
+}
+
+.methodDetails {
+  display: flex;
+  flex-direction: column;
+  gap: var(--GW-SPACING-1);
+}
+
+.methodName {
+  font-size: var(--GW-FONT-SIZE-BODY);
+  font-weight: var(--GW-FONT-WEIGHT-MEDIUM);
+  color: var(--GW-TEXT-COLOR-1);
+}
+
+.methodSubtext {
+  font-size: var(--GW-FONT-SIZE-SECONDARY-LABEL);
+  color: var(--GW-TEXT-COLOR-2);
+}

@@ -1,0 +1,57 @@
+.card {
+  // width: 300px;
+  // height: 250px;
+  background-color: #1d70bb !important;
+  color: var(--GW-TEXT-COLOR-3);
+  padding: var(--GW-LAYOUT-5);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 6px;
+}
+
+.header {
+  text-align: left;
+}
+
+.title {
+  font-size: var(--GW-FONT-SIZE-SECONDARY-LABEL);
+  letter-spacing: 0.5px;
+  font-weight: var(--GW-FONT-WEIGHT-MEDIUM);
+  opacity: 0.9;
+}
+
+.amount {
+  font-size: var(--GW-FONT-SIZE-H1);
+  font-weight: var(--GW-FONT-WEIGHT-BOLD);
+  margin-top: var(--GW-SPACING-2);
+}
+
+.due {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-SPACING-2);
+  font-size: var(--GW-FONT-SIZE-BODY);
+  margin-top: var(--GW-SPACING-2);
+}
+
+.buttonWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--GW-LAYOUT-4);
+}
+
+.payButton {
+  background-color: var(--GW-BACKGROUND-COLOR);
+  color: var(--GW-BRAND-COLOR-1);
+  height: var(--GW-BUTTON-HEIGHT);
+  width: 100%;
+  border-radius: 4px;
+}
+
+.iconRow {
+  display: flex;
+  justify-content: center;
+  gap: var(--GW-SPACING-4);
+  margin-top: var(--GW-SPACING-3);
+}
