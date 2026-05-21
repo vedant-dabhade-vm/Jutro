@@ -1,0 +1,45 @@
+.securityCard {
+  padding: var(--GW-LAYOUT-6);
+  border-radius: var(--GW-BORDER-RADIUS);
+  background-color: var(--GW-COLOR-WARNING-CONTRAST);
+  display: flex;
+  flex-direction: column;
+  gap: var(--GW-LAYOUT-6);
+  box-shadow: var(--GW-SHADOW-2);
+}
+
+.securityHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-SPACING-6);
+}
+
+.securityIcon {
+  width: 28px;
+  height: 28px;
+  color: var(--GW-TEXT-COLOR-3);
+}
+
+.securityTitle {
+  margin: 0;
+  color: var(--GW-TEXT-COLOR-3) !important;
+}
+
+.securityButton {
+  height: 45px;
+  border-radius: var(--GW-BORDER-RADIUS);
+  background-color: var(--JDS-COLOR-BACKGROUND-BRAND, #00739d);
+  color: var(--GW-TEXT-COLOR-3);
+  border: 0;
+  font-size: var(--GW-FONT-SIZE-H4);
+}
+
+.securityButton:hover {
+  background-color: var(--JDS-COLOR-BACKGROUND-BRAND, #00739d);
+}
+
+.securityButton :global(svg) {
+  color: var(--GW-TEXT-COLOR-3);
+  width: 20px;
+  height: 20px;
+}

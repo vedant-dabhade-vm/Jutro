@@ -1,0 +1,129 @@
+.vaultSection {
+  margin-bottom: var(--GW-LAYOUT-8);
+}
+
+.vaultHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--GW-LAYOUT-4);
+  margin-bottom: var(--GW-LAYOUT-5);
+}
+
+.uploadButton {
+  background-color: var(--JDS-COLOR-BACKGROUND-INFORMATION-INTERNAL);
+
+  border: 0;
+
+  color: var(--GW-TEXT-COLOR-3);
+
+  box-shadow: none;
+}
+
+.uploadButton:hover,
+.uploadButton:focus,
+.uploadButton:active {
+  background-color: var(--JDS-COLOR-BACKGROUND-INFORMATION-INTERNAL);
+
+  color: var(--GW-TEXT-COLOR-3);
+}
+
+.vaultHeader h2 {
+  margin: 0;
+  color: var(--GW-TEXT-COLOR-1);
+  font-size: var(--GW-FONT-SIZE-H3);
+  line-height: var(--GW-LINE-HEIGHT-H3);
+  font-weight: var(--GW-FONT-WEIGHT-BOLD);
+}
+
+.vaultHeader p {
+  margin: var(--GW-SPACING-1) 0 0;
+  color: var(--GW-TEXT-COLOR-1);
+  font-size: var(--GW-FONT-SIZE-BODY);
+}
+
+.secureTitle {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-SPACING-3);
+  margin-bottom: var(--GW-SPACING-3);
+  color: var(--GW-TEXT-COLOR-1);
+  font-size: var(--GW-FONT-SIZE-BODY);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+}
+
+.secureTitle svg {
+  color: var(--GW-BRAND-COLOR-1);
+}
+
+.categoryGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--GW-LAYOUT-5);
+}
+
+.categoryCard :global(.jut__Card-content) {
+  padding: 0 !important;
+}
+
+.iconBox {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--GW-BORDER-RADIUS);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--GW-SPACING-3);
+}
+
+.blue {
+  color: var(--JDS-COLOR-BACKGROUND-INFORMATION-INTERNAL);
+  background: var(--GW-HIGHLIGHT-COLOR-1);
+}
+
+.green {
+  color: var(--GW-COLOR-SUCCESS);
+  background: var(--GW-COLOR-SUCCESS-BACKGROUND-TINT);
+}
+
+.red {
+  color: var(--GW-COLOR-ERROR);
+  background: var(--GW-COLOR-ERROR-BACKGROUND-TINT);
+}
+
+.categoryCard h3 {
+  margin: 0;
+  color: var(--GW-TEXT-COLOR-1);
+  font-size: var(--GW-FONT-SIZE-BODY);
+  font-weight: var(--GW-FONT-WEIGHT-BOLD);
+}
+
+.categoryCard p {
+  margin: var(--GW-SPACING-3) 0 var(--GW-LAYOUT-4);
+  color: var(--GW-TEXT-COLOR-1);
+  font-size: var(--GW-FONT-SIZE-BODY);
+  line-height: var(--GW-LINE-HEIGHT-BODY);
+}
+
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  color: var(--GW-TEXT-COLOR-2);
+  font-size: var(--GW-FONT-SIZE-SECONDARY-LABEL);
+}
+
+.chevron {
+  background: transparent;
+}
+
+@media (max-width: 768px) {
+  .vaultHeader {
+    flex-direction: column;
+  }
+
+  .categoryGrid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,58 @@
+.smsCard {
+  min-height: var(--GW-LAYOUT-6);
+  padding-bottom: var(--GW-LAYOUT-6);
+}
+
+.smsHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--GW-LAYOUT-6);
+}
+
+.smsTitle {
+  margin: 0;
+  color: var(--GW-TEXT-COLOR-1);
+  font-family: var(--GW-FONT-FAMILY);
+  font-size: var(--GW-FONT-SIZE-H3);
+  line-height: var(--GW-LINE-HEIGHT-H3);
+  font-weight: var(--GW-FONT-WEIGHT-BOLD);
+}
+
+.settingsIcon {
+  width: 22px;
+  height: 22px;
+  color: var(--GW-TEXT-COLOR-2);
+}
+
+.smsContent {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-SPACING-4);
+}
+
+.switchWrapper {
+  display: inline-flex;
+  align-items: center;
+}
+
+.switchWrapper :global(.jut__Switch-root) {
+  width: 96px;
+  height: 46px;
+}
+
+.switchWrapper :global(.jut__Switch-switchBase) {
+  padding: 4px;
+}
+
+.switchWrapper :global(.jut__Switch-thumb) {
+  width: 38px;
+  height: 38px;
+  background: var(--GW-CARD-BACKGROUND-COLOR);
+}
+
+.switchWrapper :global(.jut__Switch-track) {
+  border-radius: 999px;
+  background-color: var(--JDS-COLOR-BACKGROUND-INFORMATION-INTERNAL);
+  opacity: 1;
+}

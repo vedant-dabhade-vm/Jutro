@@ -1,6 +1,7 @@
 import React from 'react';
 import { HelpPopoverItems } from '../components/HelpPopoverItems/HelpPopoverItems';
 import { Settings } from '../pages/Settings/Settings';
+import { ProfileTabs } from '../pages/ProfileTabs';
 import messages from './App.messages';
 
 export default {
@@ -22,6 +23,12 @@ export default {
                 path: '/settings',
                 exact: true,
                 component: Settings,
+            },
+            {
+                title: messages.pagesProfileTitle,
+                path: '/profile',
+                exact: true,
+                component: ProfileTabs,
             },
         ],
         header: {

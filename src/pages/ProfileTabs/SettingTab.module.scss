@@ -1,0 +1,55 @@
+.settingsTabPage {
+    width: 100%;
+}
+
+.settingsGrid {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+    gap: var(--GW-LAYOUT-5);
+}
+
+.settingsLeftColumn,
+.settingsRightColumn {
+    display: flex;
+    flex-direction: column;
+    gap: var(--GW-LAYOUT-5);
+}
+
+.settingsFooter {
+    margin-top: var(--GW-LAYOUT-5);
+    padding-top: var(--GW-LAYOUT-5);
+    border-top: 1px solid var(--GW-SEPARATOR-COLOR);
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--GW-SPACING-4);
+}
+
+.successMessage {
+    margin-top: var(--GW-LAYOUT-3);
+
+    text-align: right;
+
+    color: var(--GW-COLOR-SUCCESS);
+
+    font-size: var(
+        --GW-FONT-SIZE-BODY
+    );
+
+    line-height: var(
+        --GW-LINE-HEIGHT-BODY
+    );
+
+    font-weight: var(
+        --GW-FONT-WEIGHT-MEDIUM
+    );
+}
+
+@media (max-width: 768px) {
+    .settingsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .settingsFooter {
+        flex-direction: column;
+    }
+}

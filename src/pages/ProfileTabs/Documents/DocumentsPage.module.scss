@@ -1,0 +1,26 @@
+.documentsPage {
+    margin-top: var(--GW-LAYOUT-2);
+    width: 100%;
+    padding: var(--GW-LAYOUT-6);
+    background: var(--GW-BACKGROUND-COLOR);
+}
+
+.pageHeader {
+    margin-bottom: var(--GW-LAYOUT-8);
+}
+
+.pageHeader h1 {
+    margin: 0;
+    color: var(--GW-TEXT-COLOR-1);
+    font-family: var(--GW-FONT-FAMILY);
+    font-size: var(--GW-FONT-SIZE-H2);
+    line-height: var(--GW-LINE-HEIGHT-H2);
+    font-weight: var(--GW-FONT-WEIGHT-BOLD);
+}
+
+.pageHeader p {
+    margin: var(--GW-SPACING-2) 0 0;
+    color: var(--GW-TEXT-COLOR-1);
+    font-size: var(--GW-FONT-SIZE-BODY);
+    line-height: var(--GW-LINE-HEIGHT-BODY);
+}
