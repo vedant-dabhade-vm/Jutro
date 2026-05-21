@@ -1,0 +1,79 @@
+.feedbackCard {
+  min-height: 17.9rem;
+  width: 122%;
+  margin-left: -6rem;
+  padding: var(--GW-SPACING-6);
+  background: var(--GW-BRAND-COLOR-1);
+  border: none;
+  border-radius: 8px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--GW-SPACING-4);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--GW-FONT-SIZE-H2);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  color: #fff !important;
+  padding: var(--GW-SPACING-3);
+}
+
+.subtitle {
+  font-size: var(--GW-FONT-SIZE-BODY);
+  color: #fff;
+  padding: var(--GW-SPACING-3);
+}
+
+.starsContainer {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: var(--GW-SPACING-10);
+  padding-left: 0.5rem;
+}
+
+.starFilled,
+.starEmpty {
+  font-size: 1.5rem;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.starFilled {
+  color: #f5c518;
+}
+
+.starEmpty {
+  color: #fff;
+  opacity: 0.5;
+}
+
+.feedbackLink {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.linkText {
+  font-size: var(--GW-FONT-SIZE-BODY);
+  color: #fff;
+  text-decoration: underline;
+  padding: var(--GW-SPACING-10);
+  padding-left: 0.5rem;
+}
+
+.arrowIcon {
+  font-size: var(--GW-FONT-SIZE-BODY);
+  color: #fff;
+  text-decoration: underline;
+  margin-left: -2rem;
+}

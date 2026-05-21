@@ -1,0 +1,70 @@
+.safetyTipsCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--GW-SPACING-6);
+  padding: var(--GW-SPACING-6);
+  background: var(--GW-BACKGROUND-COLOR);
+  min-height: 18rem;
+  width: 85%;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.titleSection {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-SPACING-4);
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  color: rgb(2, 99, 2);
+}
+
+.titleSection h2 {
+  font-size: var(--GW-FONT-SIZE-H2);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  color: var(--GW-TEXT-COLOR-1);
+  margin: 0;
+}
+
+.titleSection > div > span {
+  font-size: var(--GW-FONT-SIZE-BODY);
+  color: var(--GW-TEXT-COLOR-2);
+}
+
+.tipContent {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.tipImage {
+  width: 80px;
+  height: 80px;
+  min-width: 80px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.textContent {
+  display: flex;
+  flex-direction: column;
+  font-size: var(--GW-FONT-SIZE-BODY);
+  color: var(--GW-TEXT-COLOR-2);
+}
+
+.textContent h2 {
+  margin: 0 0 0.25rem;
+}
+
+.textContent span {
+  color: var(--GW-TEXT-COLOR-SECONDARY);
+  font-size: var(--GW-FONT-SIZE-CAPTION);
+}

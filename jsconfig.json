@@ -1,7 +1,9 @@
 {
   "compilerOptions": {
-    "baseUrl": ".",
     "jsx": "react",
-    "resolveJsonModule": true
+    "resolveJsonModule": true,
+    "paths": {
+      "*": ["./*"]
+    }
   }
 }
