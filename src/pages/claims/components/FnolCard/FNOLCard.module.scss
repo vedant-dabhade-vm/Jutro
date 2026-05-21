@@ -1,0 +1,40 @@
+.card {
+    background: var(--GW-BACKGROUND-COLOR);
+    border: 1px solid var(--GW-BORDER-COLOR-LIGHT);
+    border-radius: 0.5rem;
+    padding: 1.1rem !important;
+    box-shadow: none !important;
+    height: 100%;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.4rem;
+}
+
+.title {
+    color: var(--GW-TEXT-COLOR-1);
+    font-size: 1.6rem;
+    line-height: 2.1rem;
+    font-weight: var(--GW-FONT-WEIGHT-BOLD);
+    margin-bottom: 0.35rem;
+}
+
+.description {
+    color: var(--GW-TEXT-COLOR-1);
+    font-size: 0.95rem;
+    line-height: 1.5rem;
+    font-weight: var(--GW-FONT-WEIGHT-REGULAR);
+}
+
+.badge {
+    background: #0a6ed1;
+    color: #ffffff;
+    border-radius: 999px;
+    padding: 0.62rem 1.15rem;
+    font-size: 0.92rem;
+    font-weight: var(--GW-FONT-WEIGHT-BOLD);
+    white-space: nowrap;
+}

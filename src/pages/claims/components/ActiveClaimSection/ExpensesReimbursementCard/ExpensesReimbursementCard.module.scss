@@ -1,0 +1,60 @@
+.card {
+    padding: 1.0rem;
+    border-radius: 0.6rem;
+    background: white;
+    border: 1px solid var(--GW-BORDER-COLOR-LIGHT);
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--GW-TEXT-COLOR-1);
+    margin-bottom: 1.0rem;
+}
+
+.topRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.0rem;
+}
+
+.status {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--GW-TEXT-COLOR-2);
+}
+
+.amount {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1664c0;
+}
+
+.progress {
+    width: 100%;
+    height: 0.6rem;
+    margin-bottom: 0.6rem;
+    border-radius: 999px;
+    background: #dfe5ec;
+    overflow: hidden;
+}
+
+.fill {
+    width: 75%;
+    height: 100%;
+    background: #61b44a;
+    border-radius: 999px;
+}
+
+.text {
+    margin-bottom: 1.2rem;
+    font-size: 1rem;
+    color: var(--GW-TEXT-COLOR-1);
+    font-weight: 500;
+}
+
+.button {
+    margin-top: 1.1rem !important;
+}
+

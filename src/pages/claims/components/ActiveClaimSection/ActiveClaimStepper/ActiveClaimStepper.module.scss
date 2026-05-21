@@ -1,0 +1,139 @@
+/* ActiveClaimStepper.module.scss */
+
+.stepper {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 100%;
+    min-width: 100%;
+    gap: 0;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+.circle,
+.activeCircle {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.circle {
+    border: 2px solid #d6e4f7;
+    background: #ffffff;
+}
+
+.activeCircle {
+    background: #1565c0;
+    border: 4px solid #d6e4f7;
+}
+
+.icon {
+    color: #bcc5d0;
+    font-size: 1.6rem;
+}
+
+.activeIcon {
+    color: #ffffff;
+    font-size: 1.6rem;
+}
+
+.lineActive,
+.lineInactive {
+    flex: 1;
+    min-width: 30px;
+    height: 2px;
+    margin-top: 1.5rem;
+    border-radius: 999px;
+}
+
+.lineActive {
+    background: #1565c0;
+}
+
+.lineInactive {
+    background: #d6e4f7;
+}
+
+.stepTitle,
+.activeStepTitle,
+.inactiveTitle {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.stepTitle {
+    color: #021639;
+}
+
+.activeStepTitle {
+    color: #021639;
+}
+
+.inactiveTitle {
+    color: #667085;
+}
+
+.stepDate {
+    margin-top: 0.6rem;
+    color: #667085;
+    font-size: 0.85rem;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+    .stepper {
+        min-width: 100%;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .stepper {
+        min-width: 100%;
+    }
+
+    .circle,
+    .activeCircle {
+        width: 3rem;
+        height: 3rem;
+    }
+
+    .icon,
+    .activeIcon {
+        font-size: 1.4rem;
+    }
+
+    .lineActive,
+    .lineInactive {
+        min-width: 20px;
+        margin-top: 1.2rem;
+    }
+
+    .stepTitle,
+    .activeStepTitle,
+    .inactiveTitle {
+        font-size: 0.85rem;
+    }
+
+    .stepDate {
+        font-size: 0.75rem;
+    }
+}

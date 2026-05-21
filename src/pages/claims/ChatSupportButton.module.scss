@@ -1,0 +1,123 @@
+.wrapper {
+    position: fixed;
+
+    right: var(--GW-SPACING-6);
+
+    bottom: var(--GW-SPACING-6);
+
+    z-index: var(--GW-Z-INDEX-4);
+}
+
+.chatButton {
+    width: 70px;
+
+    height: 300px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: var(--GW-BRAND-COLOR-1);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-shadow: var(--GW-SHADOW-3);
+
+    cursor: pointer;
+
+    transition: transform var(--GW-ANIMATION-DURATION) ease;
+}
+
+.chatButton:hover {
+    transform: scale(1.04);
+
+    background: var(--GW-BRAND-COLOR-1-HOVER);
+}
+
+.icon {
+    color: var(--GW-TEXT-COLOR-3);
+
+    font-size: 60px;
+}
+
+.badge {
+    position: absolute;
+
+    top: -2px;
+
+    right: -2px;
+
+    width: 20px;
+
+    height: 20px;
+
+    border-radius: 50%;
+
+    background: var(--GW-COLOR-ERROR);
+
+    border: 4px solid var(--GW-BACKGROUND-COLOR);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: var(--GW-TEXT-COLOR-3);
+
+    font-size: var(--GW-FONT-SIZE-LABEL);
+
+    font-weight: var(--GW-FONT-WEIGHT-BOLD);
+
+    line-height: 1;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+    .wrapper {
+        right: var(--GW-SPACING-5);
+
+        bottom: var(--GW-SPACING-5);
+    }
+
+    .chatButton {
+        width: 88px;
+
+        height: 78px;
+    }
+
+    .icon {
+        font-size: 36px;
+    }
+
+    .badge {
+        width: 30px;
+
+        height: 30px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+    .wrapper {
+        right: var(--GW-SPACING-4);
+
+        bottom: var(--GW-SPACING-4);
+    }
+
+    .chatButton {
+        width: 70px;
+
+        height: 70px;
+    }
+
+    .icon {
+        font-size: 32px;
+    }
+}

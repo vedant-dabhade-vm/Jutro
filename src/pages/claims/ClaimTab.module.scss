@@ -1,0 +1,70 @@
+.topSection {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.9fr);
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    align-items: start;
+}
+
+.leftTop {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.bottomSection {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(0, 0.85fr);
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    align-items: stretch;
+}
+
+.roadsideWrapper {
+    margin-bottom: 1.25rem;
+}
+
+.claimSection {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(0, 0.85fr);
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    align-items: start;
+}
+
+.leftSection {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.rightSection {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+@media (max-width: 1200px) {
+    .topSection,
+    .bottomSection,
+    .claimSection {
+        grid-template-columns: 1fr;
+    }
+
+    .rightSection {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .page {
+        padding: 0.85rem;
+    }
+
+    .topSection,
+    .bottomSection,
+    .claimSection {
+        gap: 0.85rem;
+    }
+}

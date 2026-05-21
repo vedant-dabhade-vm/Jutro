@@ -1,0 +1,49 @@
+.card {
+    padding: 1.0rem;
+    border-radius: 0.6rem;
+    background: white;
+    border: 1px solid var(--GW-BORDER-COLOR-LIGHT);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 1.0rem;
+}
+
+.icon {
+    color: var(--GW-BRAND-COLOR-1);
+    font-size: 1.6rem;
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--GW-TEXT-COLOR-1);
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.0rem;
+    gap: 1rem;
+}
+
+.label {
+    font-size: 1rem;
+    color: var(--GW-TEXT-COLOR-2);
+    min-width: 80px;
+}
+
+.value {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--GW-TEXT-COLOR-1);
+    text-align: right;
+}
+
+.button {
+    margin-top: 1.7rem !important;
+}

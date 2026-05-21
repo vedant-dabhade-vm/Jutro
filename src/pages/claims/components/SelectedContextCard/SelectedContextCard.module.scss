@@ -1,0 +1,44 @@
+.card {
+    width: 100%;
+    background: var(--GW-BACKGROUND-COLOR);
+    border: 1px solid var(--GW-BORDER-COLOR-LIGHT);
+    border-radius: 0.45rem;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+.content {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    min-height: 3.2rem;
+    padding: 0.85rem 1rem;
+}
+
+.label {
+    color: var(--GW-TEXT-COLOR-2);
+    font-size: 0.92rem;
+    font-weight: var(--GW-FONT-WEIGHT-REGULAR);
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.value {
+    color: var(--GW-TEXT-COLOR-1);
+    font-size: 0.98rem;
+    font-weight: var(--GW-FONT-WEIGHT-BOLD);
+    flex: 1;
+}
+
+.changeButton {
+    border: none;
+    background: transparent;
+    color: var(--GW-LINK-COLOR);
+    font-size: 0.95rem;
+    font-weight: var(--GW-FONT-WEIGHT-REGULAR);
+    cursor: pointer;
+    padding: 0;
+}
+.changeButton:hover {
+    color: var(--GW-LINK-COLOR-HOVER);
+}

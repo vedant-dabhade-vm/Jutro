@@ -1,0 +1,315 @@
+.card {
+    width: 100%;
+
+    min-width: 0;
+
+    padding: var(--GW-SPACING-6);
+
+    border: 1px solid var(--GW-BORDER-COLOR);
+
+    border-radius: 16px;
+
+    background: var(--GW-BACKGROUND-COLOR);
+
+    box-shadow: var(--GW-SHADOW-1);
+
+    overflow: hidden;
+}
+
+.header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: var(--GW-SPACING-4);
+
+    padding-bottom: var(--GW-SPACING-5);
+
+    margin-bottom: var(--GW-SPACING-5);
+
+    border-bottom: 1px solid #e4e7ec;
+
+    min-width: 0;
+}
+
+.headerTitle {
+    color: #021639;
+
+    font-size: 2rem;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    min-width: 0;
+}
+
+.timelineButton {
+    border: none;
+
+    background: transparent;
+
+    color: #1d4f91;
+
+    font-size: 1.1rem;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+
+    flex-shrink: 0;
+}
+
+.content {
+    width: 100%;
+
+    min-width: 0;
+
+    padding: var(--GW-SPACING-7);
+
+    border-radius: 24px;
+
+    background: #f5f7fa;
+
+    margin-bottom: var(--GW-SPACING-5);
+
+    overflow: hidden;
+}
+
+.topSection {
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    gap: var(--GW-SPACING-5);
+
+    margin-bottom: 48px;
+
+    min-width: 0;
+}
+
+.claimTitle {
+    color: #021639;
+
+    font-size: 3rem;
+
+    font-weight: 700;
+
+    line-height: 1.1;
+
+    margin-bottom: 12px;
+
+    word-break: break-word;
+}
+
+.claimDate {
+    color: #667085;
+
+    font-size: 1.4rem;
+}
+
+.statusBadge {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 140px;
+
+    height: 56px;
+
+    padding: 0 28px;
+
+    border-radius: 999px;
+
+    background: #1565c0;
+
+    color: #ffffff;
+
+    font-size: 1.1rem;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    flex-shrink: 0;
+}
+
+.stepperWrapper {
+    width: 100%;
+
+    overflow-x: auto;
+
+    overflow-y: hidden;
+
+    padding-bottom: 6px;
+
+    min-width: 0;
+}
+
+.bottomCards {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: var(--GW-SPACING-5);
+
+    width: 100%;
+
+    min-width: 0;
+}
+
+.infoCard {
+    min-width: 0;
+
+    padding: 32px;
+
+    border: 1px solid #d9dee7;
+
+    border-radius: 18px;
+
+    background: #ffffff;
+
+    min-height: 140px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.infoLabel {
+    color: #667085;
+
+    font-size: 16px;
+
+    font-weight: 500;
+
+    margin-bottom: 14px;
+
+    text-transform: uppercase;
+
+    line-height: 1.3;
+}
+
+.infoValue {
+    color: #021639;
+
+    font-size: 2rem;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    word-break: break-word;
+}
+@media (max-width: 1200px) {
+    .claimTitle {
+        font-size: 2.5rem;
+    }
+
+    .content {
+        padding: 32px;
+    }
+}
+@media (max-width: 1024px) {
+    .topSection {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        margin-bottom: 40px;
+    }
+
+    .bottomCards {
+        grid-template-columns: 1fr;
+    }
+
+    .claimTitle {
+        font-size: 2.3rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .card {
+        padding: 20px;
+    }
+
+    .header {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .content {
+        padding: 24px;
+
+        border-radius: 20px;
+    }
+
+    .claimTitle {
+        font-size: 2rem;
+    }
+
+    .claimDate {
+        font-size: 1rem;
+    }
+
+    .timelineButton {
+        font-size: 1rem;
+    }
+
+    .statusBadge {
+        height: 48px;
+
+        min-width: 120px;
+
+        font-size: 1rem;
+    }
+
+    .infoCard {
+        padding: 24px;
+
+        min-height: 120px;
+    }
+
+    .infoValue {
+        font-size: 1.7rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 16px;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+    .claimTitle {
+        font-size: 1.7rem;
+    }
+
+    .headerTitle {
+        font-size: 1.5rem;
+    }
+
+    .statusBadge {
+        width: 100%;
+    }
+
+    .infoValue {
+        font-size: 1.4rem;
+    }
+}
