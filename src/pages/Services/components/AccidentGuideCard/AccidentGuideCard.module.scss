@@ -1,0 +1,129 @@
+.accidentGuideCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 0 !important;
+  background: var(--GW-BACKGROUND-COLOR);
+  min-height: 20rem;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--GW-SPACING-5);
+  padding: var(--GW-SPACING-6);
+  border-bottom: 1px solid var(--GW-BORDER-COLOR-LIGHT);
+  background-color: #f7f8f9;
+  margin: 0;
+}
+
+.title {
+  font-size: var(--GW-FONT-SIZE-H4);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  color: var(--GW-TEXT-COLOR-1);
+  margin: 0;
+}
+
+.icon {
+  color: #d32f2f;
+  font-size: var(--GW-FONT-SIZE-H3);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  margin-right: var(--GW-SPACING-2);
+}
+
+.titleContainer {
+  display: flex;
+  align-items: flex-start;
+}
+
+.titleContainer h3 {
+  font-size: var(--GW-FONT-SIZE-H4);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  color: var(--GW-TEXT-COLOR-1);
+  margin: 0;
+}
+
+.titleContainer > div > span {
+  font-size: var(--GW-FONT-SIZE-BODY);
+  color: var(--GW-TEXT-COLOR-2);
+}
+
+.footer {
+  width: 100%;
+  padding: var(--GW-SPACING-5);
+  border-top: 1px solid var(--GW-BORDER-COLOR-LIGHT);
+  background-color: #f7f8f9;
+}
+
+.claimButton {
+  width: 100%;
+}
+
+.stepsContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: var(--GW-SPACING-6);
+}
+
+.stepCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.stepTop {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--GW-SPACING-4);
+}
+
+.stepNumber {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.5rem;
+  height: 2.5rem;
+  padding: 0 var(--GW-SPACING-3);
+
+  border-radius: 0.75rem;
+
+  background: var(--GW-BRAND-COLOR-1);
+  color: var(--GW-TEXT-COLOR-3);
+
+  font-size: var(--GW-FONT-SIZE-BODY);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+
+  z-index: 2;
+}
+
+.connectorLine {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 1px;
+  background: var(--GW-BORDER-COLOR-LIGHT);
+  height: 0.125rem;
+  z-index: 1;
+}
+
+.stepTitle {
+  margin: 0 0 var(--GW-SPACING-4);
+  font-size: var(--GW-FONT-SIZE-BODY);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  color: var(--GW-TEXT-COLOR-1);
+}
+
+.stepDescription {
+  max-width: 10rem;
+  font-size: var(--GW-FONT-SIZE-BODY);
+  color: var(--GW-TEXT-COLOR-2);
+  line-height: 1.4;
+}

@@ -1,0 +1,66 @@
+.helpSupportCard {
+  padding: var(--GW-SPACING-6);
+  background: var(--GW-BACKGROUND-COLOR);
+  border-radius: var(--GW-BORDER-RADIUS);
+  min-height: 16rem;
+}
+
+.topSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--GW-SPACING-6);
+  gap: var(--GW-SPACING-5);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--GW-FONT-SIZE-H2);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  color: var(--GW-TEXT-COLOR-1);
+}
+
+.searchContainer :global(input) {
+  border: none;
+  box-shadow: none;
+  width: 24rem;
+  background-color: #f7f8f9;
+}
+
+.optionsContainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--GW-SPACING-4);
+}
+
+.optionCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--GW-SPACING-3);
+  min-height: 10rem;
+  padding: var(--GW-SPACING-5);
+  background: var(--GW-BACKGROUND-COLOR);
+  border: 1px solid var(--GW-BORDER-COLOR-LIGHT);
+  border-radius: var(--GW-BORDER-RADIUS);
+  text-align: center;
+}
+
+.icon {
+  font-size: 1.5rem;
+  color: var(--GW-BRAND-COLOR-1);
+  line-height: 1;
+}
+
+.optionTitle {
+  margin: 0;
+  font-size: var(--GW-FONT-SIZE-BODY);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  color: var(--GW-TEXT-COLOR-1);
+}
+
+.optionSubtitle {
+  font-size: var(--GW-FONT-SIZE-SECONDARY-LABEL);
+  color: var(--GW-TEXT-COLOR-2);
+}

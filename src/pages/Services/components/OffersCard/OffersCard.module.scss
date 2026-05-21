@@ -1,0 +1,105 @@
+.offersCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--GW-SPACING-5);
+  padding: var(--GW-SPACING-5);
+  background: rgba(237, 236, 238, 0.959) !important;
+  border-radius: var(--GW-BORDER-RADIUS);
+  min-height: 25.5rem;
+  margin-top: -8.5rem;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--GW-SPACING-2);
+}
+
+.header h2 {
+  margin: 0;
+  font-size: var(--GW-FONT-SIZE-H2);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  color: var(--GW-TEXT-COLOR-1);
+}
+
+.header > span {
+  font-size: var(--GW-FONT-SIZE-BODY);
+  color: var(--GW-TEXT-COLOR-2);
+}
+
+.offersContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--GW-SPACING-6);
+}
+
+.offerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--GW-SPACING-6);
+  background: var(--GW-BACKGROUND-COLOR);
+  border: 1px solid var(--GW-BORDER-COLOR-LIGHT);
+  border-radius: var(--GW-BORDER-RADIUS);
+}
+
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: var(--GW-SPACING-3);
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.glassIcon {
+  background: #e8efff;
+  color: #2563eb;
+}
+
+.roadsideIcon {
+  background: #e7f7ea;
+  color: #16a34a;
+}
+
+.bundleIcon {
+  background: #fff1e6;
+  color: #ea580c;
+}
+
+.offerContent {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.offerContent h3 {
+  margin: 0;
+  font-size: var(--GW-FONT-SIZE-H4);
+  font-weight: var(--GW-FONT-WEIGHT-SEMI-BOLD);
+  color: var(--GW-TEXT-COLOR-1);
+}
+
+.offerContent > span {
+  font-size: var(--GW-FONT-SIZE-SMALL);
+  color: var(--GW-TEXT-COLOR-2);
+}
+
+.addButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: var(--GW-BRAND-COLOR-1);
+  cursor: pointer;
+  padding: 0;
+  font-size: 2rem;
+}
